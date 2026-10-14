@@ -1,0 +1,11 @@
+{
+ "repo": "Core-blueprint-game",
+ "ref": "HEAD",
+ "commit": "4f052eb73d9a023e85be54621f66a3b2a93beba6",
+ "generated_at": "2026-10-08T00:29:48-0400",
+ "default_license": "PROPRIETARY-TRIPPEDD",
+ "counts_by_type": {},
+ "lfs_patterns": [],
+ "note": "repo-original media contributed to the shared TRIPPEDD-Animation-Studio index; sha256 UNKNOWN until verified",
+ "assets": []
+}

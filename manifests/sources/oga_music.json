@@ -1,0 +1,139 @@
+{
+ "description": "OpenGameArt music (CC0 search, verified per page)",
+ "items": [
+  {
+   "source": "oga",
+   "asset_id": "faq",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "metal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/faq"
+  },
+  {
+   "source": "oga",
+   "asset_id": "free-music-pack",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "metal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/free-music-pack"
+  },
+  {
+   "source": "oga",
+   "asset_id": "boss-battle-2-symphonic-metal",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "metal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/boss-battle-2-symphonic-metal"
+  },
+  {
+   "source": "oga",
+   "asset_id": "5-chiptunes-action",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "action"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/5-chiptunes-action"
+  },
+  {
+   "source": "oga",
+   "asset_id": "battle-theme-a",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "action"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/battle-theme-a"
+  },
+  {
+   "source": "oga",
+   "asset_id": "chill-lofi-inspired",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "hip",
+    "hop"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/chill-lofi-inspired"
+  },
+  {
+   "source": "oga",
+   "asset_id": "lofi-hip-hop",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "hip",
+    "hop"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/lofi-hip-hop"
+  },
+  {
+   "source": "oga",
+   "asset_id": "the-field-of-dreams",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "cinematic"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/the-field-of-dreams"
+  },
+  {
+   "source": "oga",
+   "asset_id": "town-theme-rpg",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "dark",
+    "ambient"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/town-theme-rpg"
+  },
+  {
+   "source": "oga",
+   "asset_id": "loading-screen-loop",
+   "kind": "music",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "dark",
+    "ambient"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/loading-screen-loop"
+  }
+ ]
+}

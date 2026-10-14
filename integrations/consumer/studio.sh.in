@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# @REPO@ wrapper around TRIPPEDD Animation Studio (vendor/animation-studio).
+#   studio.sh setup | validate <spec> | render <spec> [render_shot args] | find [find_asset args] | retarget [args] | index [--hash] | fetch [args]
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+STUDIO="$ROOT/vendor/animation-studio"
+export @ENV@="$ROOT"
+PY="$STUDIO/.venv/bin/python"; [ -x "$PY" ] || PY=python3
+cmd="${1:-help}"; shift || true
+need() { [ -f "$STUDIO/render_shot.py" ] || { echo "studio not initialised: run scripts/setup-animation.sh"; exit 1; }; }
+case "$cmd" in
+  setup)    bash "$ROOT/scripts/setup-animation.sh" "$@" ;;
+  validate) need; "$PY" "$STUDIO/render_shot.py" "$@" --validate ;;
+  render)   need; "$PY" "$STUDIO/render_shot.py" "$@" ;;
+  find)     need; "$PY" "$STUDIO/find_asset.py" "$@" ;;
+  retarget) need; "$PY" "$STUDIO/retarget/retarget.py" "$@" ;;
+  fetch)    need; "$PY" "$STUDIO/fetch_assets.py" "$@" ;;
+  index)    need; "$PY" "$STUDIO/tools/build_repo_index.py" "$ROOT" --repo "@REPO@" --out "$ROOT/tools/studio-pipeline/repo_assets.json" "$@" ;;
+  *) sed -n '2,3p' "$0" ;;
+esac

@@ -1,0 +1,5653 @@
+{
+ "repo": "TRIPPEDD-Production-studios-",
+ "ref": "HEAD",
+ "commit": "61c4fbd2925c77a1241a47f256f99eb04c9f0c23",
+ "generated_at": "2026-10-08T00:29:23-0400",
+ "default_license": "PROPRIETARY-TRIPPEDD",
+ "counts_by_type": {
+  "stage": 17,
+  "video": 106,
+  "sfx": 143,
+  "music": 7
+ },
+ "lfs_patterns": [],
+ "note": "repo-original media contributed to the shared TRIPPEDD-Animation-Studio index; sha256 UNKNOWN until verified",
+ "assets": [
+  {
+   "path": "assets/checkpoints/before-mouth-retopo/assets/rigs/MARS_FACE.blend",
+   "type": "stage",
+   "name": "MARS_FACE",
+   "bytes": 14382305,
+   "git_blob_sha1": "6df5e4baa05b0c4dd7f9f5a0fd07184ba844ec45",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "before",
+    "checkpoints",
+    "mouth",
+    "retopo",
+    "rigs",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6df5e4baa05b0c4dd7f9f5a0fd07184ba844ec45"
+   }
+  },
+  {
+   "path": "assets/checkpoints/before-mouth-retopo/assets/rigs/MARS_FACE.glb",
+   "type": "stage",
+   "name": "MARS_FACE",
+   "bytes": 20049212,
+   "git_blob_sha1": "14617b9e65b61e6d70193e779aded0bf4a634413",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "before",
+    "checkpoints",
+    "mouth",
+    "retopo",
+    "rigs",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "14617b9e65b61e6d70193e779aded0bf4a634413"
+   }
+  },
+  {
+   "path": "assets/checkpoints/before-mouth-retopo/assets/rigs/MARS_ORAL.blend",
+   "type": "stage",
+   "name": "MARS_ORAL",
+   "bytes": 5032009,
+   "git_blob_sha1": "596ceba5123d5001e57c8435964dd695b0355b36",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "before",
+    "checkpoints",
+    "mouth",
+    "retopo",
+    "rigs",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "596ceba5123d5001e57c8435964dd695b0355b36"
+   }
+  },
+  {
+   "path": "assets/checkpoints/mouth-7of8-corners-trimmed/assets/rigs/MARS_FACE.blend",
+   "type": "stage",
+   "name": "MARS_FACE",
+   "bytes": 14386157,
+   "git_blob_sha1": "da815651bfd303b76dd5d3a161184c47dee1a3bc",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "7of8",
+    "assets",
+    "checkpoints",
+    "corners",
+    "mouth",
+    "rigs",
+    "stage",
+    "trimmed"
+   ],
+   "metrics": {
+    "git_blob_sha1": "da815651bfd303b76dd5d3a161184c47dee1a3bc"
+   }
+  },
+  {
+   "path": "assets/checkpoints/mouth-7of8-corners-trimmed/assets/rigs/MARS_FACE.glb",
+   "type": "stage",
+   "name": "MARS_FACE",
+   "bytes": 20049212,
+   "git_blob_sha1": "14617b9e65b61e6d70193e779aded0bf4a634413",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "7of8",
+    "assets",
+    "checkpoints",
+    "corners",
+    "mouth",
+    "rigs",
+    "stage",
+    "trimmed"
+   ],
+   "metrics": {
+    "git_blob_sha1": "14617b9e65b61e6d70193e779aded0bf4a634413"
+   }
+  },
+  {
+   "path": "assets/checkpoints/mouth-7of8-corners-trimmed/assets/rigs/MARS_ORAL.blend",
+   "type": "stage",
+   "name": "MARS_ORAL",
+   "bytes": 5032009,
+   "git_blob_sha1": "596ceba5123d5001e57c8435964dd695b0355b36",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "7of8",
+    "assets",
+    "checkpoints",
+    "corners",
+    "mouth",
+    "rigs",
+    "stage",
+    "trimmed"
+   ],
+   "metrics": {
+    "git_blob_sha1": "596ceba5123d5001e57c8435964dd695b0355b36"
+   }
+  },
+  {
+   "path": "assets/rigs/MARS_FACE.blend",
+   "type": "stage",
+   "name": "MARS_FACE",
+   "bytes": 14386157,
+   "git_blob_sha1": "da815651bfd303b76dd5d3a161184c47dee1a3bc",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "rigs",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "da815651bfd303b76dd5d3a161184c47dee1a3bc"
+   }
+  },
+  {
+   "path": "assets/rigs/MARS_FACE.glb",
+   "type": "stage",
+   "name": "MARS_FACE",
+   "bytes": 20049212,
+   "git_blob_sha1": "14617b9e65b61e6d70193e779aded0bf4a634413",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "rigs",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "14617b9e65b61e6d70193e779aded0bf4a634413"
+   }
+  },
+  {
+   "path": "assets/rigs/MARS_ORAL.blend",
+   "type": "stage",
+   "name": "MARS_ORAL",
+   "bytes": 5032009,
+   "git_blob_sha1": "596ceba5123d5001e57c8435964dd695b0355b36",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "rigs",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "596ceba5123d5001e57c8435964dd695b0355b36"
+   }
+  },
+  {
+   "path": "assets/rigs/MARS_rigged.blend",
+   "type": "stage",
+   "name": "MARS_rigged",
+   "bytes": 13951949,
+   "git_blob_sha1": "5556fd50cab1fdef34358276fe4973a9e4a53db0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "rigs",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5556fd50cab1fdef34358276fe4973a9e4a53db0"
+   }
+  },
+  {
+   "path": "assets/rigs/MARS_rigged.glb",
+   "type": "stage",
+   "name": "MARS_rigged",
+   "bytes": 4931768,
+   "git_blob_sha1": "bb11c00548c19997bafc00741ddcc08f3e786b7a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "rigs",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bb11c00548c19997bafc00741ddcc08f3e786b7a"
+   }
+  },
+  {
+   "path": "assets/source_models/MARS_LOD1.glb",
+   "type": "stage",
+   "name": "MARS_LOD1",
+   "bytes": 7217916,
+   "git_blob_sha1": "5064a24185650ec06249ef071e1f7ed2518129e9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "models",
+    "source",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5064a24185650ec06249ef071e1f7ed2518129e9"
+   }
+  },
+  {
+   "path": "assets/source_models/MARS_LOD2.glb",
+   "type": "stage",
+   "name": "MARS_LOD2",
+   "bytes": 2083420,
+   "git_blob_sha1": "817efc93211e3cc325912f92f9e904cb9510bf88",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "models",
+    "source",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "817efc93211e3cc325912f92f9e904cb9510bf88"
+   }
+  },
+  {
+   "path": "assets/source_models/MARS_LOD3.glb",
+   "type": "stage",
+   "name": "MARS_LOD3",
+   "bytes": 1833384,
+   "git_blob_sha1": "4406dfd15abbb40c43816398339756ad860b5b21",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "models",
+    "source",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4406dfd15abbb40c43816398339756ad860b5b21"
+   }
+  },
+  {
+   "path": "assets/source_models/MARS_source.glb",
+   "type": "stage",
+   "name": "MARS_source",
+   "bytes": 61846048,
+   "git_blob_sha1": "219c0f0e914788cef6375671a2aa4c6030045aec",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "models",
+    "source",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "219c0f0e914788cef6375671a2aa4c6030045aec"
+   }
+  },
+  {
+   "path": "assets/variants/MARS_FACE_REMESHED_DISTORTED.blend",
+   "type": "stage",
+   "name": "MARS_FACE_REMESHED_DISTORTED",
+   "bytes": 20045334,
+   "git_blob_sha1": "8f36643ea86efbb8f23e5ea4ee32307000ddda62",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "stage",
+    "variants"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8f36643ea86efbb8f23e5ea4ee32307000ddda62"
+   }
+  },
+  {
+   "path": "assets/variants/MARS_FACE_REMESHED_D_DISTORTED.blend",
+   "type": "stage",
+   "name": "MARS_FACE_REMESHED_D_DISTORTED",
+   "bytes": 19992286,
+   "git_blob_sha1": "09e3188273eeabcfd086bb306480849b010da709",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "stage",
+    "variants"
+   ],
+   "metrics": {
+    "git_blob_sha1": "09e3188273eeabcfd086bb306480849b010da709"
+   }
+  },
+  {
+   "path": "docs/evidence/perform/MARS_perform_ALL.mp4",
+   "type": "video",
+   "name": "MARS_perform_ALL",
+   "bytes": 3467745,
+   "git_blob_sha1": "9480a03ee7df8fff1397791c5924039c13ce0f7f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "perform",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9480a03ee7df8fff1397791c5924039c13ce0f7f"
+   }
+  },
+  {
+   "path": "docs/evidence/perform/MARS_perform_FRONT.mp4",
+   "type": "video",
+   "name": "MARS_perform_FRONT",
+   "bytes": 1085589,
+   "git_blob_sha1": "07e045b1403da1722bf4aadcaa3171338795e214",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "perform",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "07e045b1403da1722bf4aadcaa3171338795e214"
+   }
+  },
+  {
+   "path": "docs/evidence/perform/MARS_perform_SIDE.mp4",
+   "type": "video",
+   "name": "MARS_perform_SIDE",
+   "bytes": 1640407,
+   "git_blob_sha1": "3841f0e52e5b9948c4c7809c0f12dd26c055732a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "perform",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3841f0e52e5b9948c4c7809c0f12dd26c055732a"
+   }
+  },
+  {
+   "path": "docs/evidence/perform/MARS_perform_THREEQ.mp4",
+   "type": "video",
+   "name": "MARS_perform_THREEQ",
+   "bytes": 1115256,
+   "git_blob_sha1": "b56de40a38362a3ca8299180effec642c7ad24d3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "perform",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b56de40a38362a3ca8299180effec642c7ad24d3"
+   }
+  },
+  {
+   "path": "docs/wave26/proofs/meyda-smoke/test-440.wav",
+   "type": "sfx",
+   "name": "test-440",
+   "bytes": 176444,
+   "git_blob_sha1": "d7212bad3c5026e45d341cac5e1990b24122c14d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "meyda",
+    "proofs",
+    "sfx",
+    "smoke",
+    "wave26"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d7212bad3c5026e45d341cac5e1990b24122c14d"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio-orig.m4a",
+   "type": "sfx",
+   "name": "audio-orig",
+   "bytes": 4638402,
+   "git_blob_sha1": "75c790eabd934b9cd9b60576db432fd87cbc41e9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "75c790eabd934b9cd9b60576db432fd87cbc41e9"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/ep01_full_mix_0050-0500.wav",
+   "type": "sfx",
+   "name": "ep01_full_mix_0050-0500",
+   "bytes": 44124740,
+   "git_blob_sha1": "1766b53b78b5a521e219da761254fed4d2ce7649",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1766b53b78b5a521e219da761254fed4d2ce7649"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s10_the_summons.wav",
+   "type": "sfx",
+   "name": "s10_the_summons",
+   "bytes": 2116844,
+   "git_blob_sha1": "74939847d6903399f621b152f1a38fe509dd9c25",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "74939847d6903399f621b152f1a38fe509dd9c25"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s11_the_meeting.wav",
+   "type": "sfx",
+   "name": "s11_the_meeting",
+   "bytes": 2822444,
+   "git_blob_sha1": "ebed8849d0908d3a274a6bd9cb3b1259a4f8eb2b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ebed8849d0908d3a274a6bd9cb3b1259a4f8eb2b"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s12_order_of_business.wav",
+   "type": "sfx",
+   "name": "s12_order_of_business",
+   "bytes": 3528044,
+   "git_blob_sha1": "05d9452db348bb886f445c1b35e35573aaa61eb1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "05d9452db348bb886f445c1b35e35573aaa61eb1"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s13_the_derail_begins.wav",
+   "type": "sfx",
+   "name": "s13_the_derail_begins",
+   "bytes": 5644844,
+   "git_blob_sha1": "1bed1267bed57b8e14e034f984f18e14890607e3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1bed1267bed57b8e14e034f984f18e14890607e3"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s14_dice_game.wav",
+   "type": "sfx",
+   "name": "s14_dice_game",
+   "bytes": 1764044,
+   "git_blob_sha1": "269b1fc91e9d138f0e6774ea7ca5c2d5236b0ea2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "269b1fc91e9d138f0e6774ea7ca5c2d5236b0ea2"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s15_arcade.wav",
+   "type": "sfx",
+   "name": "s15_arcade",
+   "bytes": 1764044,
+   "git_blob_sha1": "ef2658e9f673d7cdaaf8e735d008fad04fc36a26",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ef2658e9f673d7cdaaf8e735d008fad04fc36a26"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s16_basketball.wav",
+   "type": "sfx",
+   "name": "s16_basketball",
+   "bytes": 1587644,
+   "git_blob_sha1": "b8e326633623e9abfdf90866bdde4613e42b0276",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b8e326633623e9abfdf90866bdde4613e42b0276"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s17_bodega.wav",
+   "type": "sfx",
+   "name": "s17_bodega",
+   "bytes": 1587644,
+   "git_blob_sha1": "d7828e6f055f418f9ef4bbc26059b6e1deb170bd",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d7828e6f055f418f9ef4bbc26059b6e1deb170bd"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s18_night_market.wav",
+   "type": "sfx",
+   "name": "s18_night_market",
+   "bytes": 1764044,
+   "git_blob_sha1": "42538be7ac0e6467ec1a1d35e899958f101eb4b0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "42538be7ac0e6467ec1a1d35e899958f101eb4b0"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s19_subway.wav",
+   "type": "sfx",
+   "name": "s19_subway",
+   "bytes": 1587644,
+   "git_blob_sha1": "6098d828b0387a5fea7133f8c2816a1d74b78c66",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6098d828b0387a5fea7133f8c2816a1d74b78c66"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s20_bridge.wav",
+   "type": "sfx",
+   "name": "s20_bridge",
+   "bytes": 1411244,
+   "git_blob_sha1": "c26b4b3a1a7d953449754402a14dd3ba02e37c17",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c26b4b3a1a7d953449754402a14dd3ba02e37c17"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s21_parking_garage.wav",
+   "type": "sfx",
+   "name": "s21_parking_garage",
+   "bytes": 1411244,
+   "git_blob_sha1": "45875742358b3af4409c0f4bad171b7fa16f9803",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "45875742358b3af4409c0f4bad171b7fa16f9803"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s22_skate_park.wav",
+   "type": "sfx",
+   "name": "s22_skate_park",
+   "bytes": 1587644,
+   "git_blob_sha1": "034638c6e517853024aae0942db837c0d045be4a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "034638c6e517853024aae0942db837c0d045be4a"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s23_studio.wav",
+   "type": "sfx",
+   "name": "s23_studio",
+   "bytes": 1587644,
+   "git_blob_sha1": "53c74cdc1cb593bbe3223559226e826fec440d47",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "53c74cdc1cb593bbe3223559226e826fec440d47"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s24_carnival.wav",
+   "type": "sfx",
+   "name": "s24_carnival",
+   "bytes": 1764044,
+   "git_blob_sha1": "714d8c46c06bc4eaf4c9c68b8b9f8adcf0bc5cdb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "714d8c46c06bc4eaf4c9c68b8b9f8adcf0bc5cdb"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s25_grill_incident.wav",
+   "type": "sfx",
+   "name": "s25_grill_incident",
+   "bytes": 1058444,
+   "git_blob_sha1": "48fe73833f1cc2f225f515f424b879a189479aaf",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "48fe73833f1cc2f225f515f424b879a189479aaf"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s26_the_pier.wav",
+   "type": "sfx",
+   "name": "s26_the_pier",
+   "bytes": 1411244,
+   "git_blob_sha1": "650d2d0588adbf8c3c1c6e74286a5c884cb53d66",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "650d2d0588adbf8c3c1c6e74286a5c884cb53d66"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s27_the_adjunction.wav",
+   "type": "sfx",
+   "name": "s27_the_adjunction",
+   "bytes": 4410044,
+   "git_blob_sha1": "34f90484cb5c09aaa05333b6c0958eebb5a482a6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "34f90484cb5c09aaa05333b6c0958eebb5a482a6"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s28_the_photo_button.wav",
+   "type": "sfx",
+   "name": "s28_the_photo_button",
+   "bytes": 3528044,
+   "git_blob_sha1": "fade2359d98dab955a4d908ea21abded175191d9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fade2359d98dab955a4d908ea21abded175191d9"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/audio/s29_ident.wav",
+   "type": "sfx",
+   "name": "s29_ident",
+   "bytes": 882044,
+   "git_blob_sha1": "5c0fa2f581863620a6bbd8f98450dd22dc8cdef4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "ep01",
+    "gang",
+    "production",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5c0fa2f581863620a6bbd8f98450dd22dc8cdef4"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/cipher-refs/audio/cipher-voice-backstage-manic.mp3",
+   "type": "sfx",
+   "name": "cipher-voice-backstage-manic",
+   "bytes": 321129,
+   "git_blob_sha1": "8ed567fb9708dedb5864d4ffc92078718f3e38fe",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "cipher",
+    "ep01",
+    "gang",
+    "production",
+    "refs",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8ed567fb9708dedb5864d4ffc92078718f3e38fe"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/cipher-refs/audio/cipher-voice-interview-loop.mp3",
+   "type": "sfx",
+   "name": "cipher-voice-interview-loop",
+   "bytes": 481208,
+   "git_blob_sha1": "799c8f02a316c2914755987532f2ceb6127fcb75",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "cipher",
+    "ep01",
+    "gang",
+    "production",
+    "refs",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "799c8f02a316c2914755987532f2ceb6127fcb75"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/cipher-refs/audio/cipher-voice-ring-taunt.mp3",
+   "type": "sfx",
+   "name": "cipher-voice-ring-taunt",
+   "bytes": 321139,
+   "git_blob_sha1": "82ac15f4da650605faab3778ea5c79efc991bfad",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "cipher",
+    "ep01",
+    "gang",
+    "production",
+    "refs",
+    "sfx",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "82ac15f4da650605faab3778ea5c79efc991bfad"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/fix1/s13-tail-new.mp4",
+   "type": "video",
+   "name": "s13-tail-new",
+   "bytes": 16714528,
+   "git_blob_sha1": "2078f4e615a71e1438eb6629230b68bf26bb6eb9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "fix1",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2078f4e615a71e1438eb6629230b68bf26bb6eb9"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/fix1/stills/media-generation-fix1-vid1-grill-0-1a52d019-5bf1-4062-bcdc-5151846eeda7.mp4",
+   "type": "video",
+   "name": "media-generation-fix1-vid1-grill-0-1a52d019-5bf1-4062-bcdc-5151846eeda7",
+   "bytes": 6246455,
+   "git_blob_sha1": "863c55ca5309f20d1414dc45661ccfdad9bf6a67",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "fix1",
+    "gang",
+    "production",
+    "shots",
+    "stills",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "863c55ca5309f20d1414dc45661ccfdad9bf6a67"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/fix1/stills/media-generation-fix1-vid2-theory-v2-0-52b76db2-d437-4c48-a61a-0591f0d0d6ca.mp4",
+   "type": "video",
+   "name": "media-generation-fix1-vid2-theory-v2-0-52b76db2-d437-4c48-a61a-0591f0d0d6ca",
+   "bytes": 3891090,
+   "git_blob_sha1": "7913ac9323ea76fd4f19d1f174e1f43a09918f17",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "fix1",
+    "gang",
+    "production",
+    "shots",
+    "stills",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7913ac9323ea76fd4f19d1f174e1f43a09918f17"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/fix1/stills/media-generation-fix1-vid3-sombra-onyx-0-018301c9-cc7b-42bf-afee-8e9b8d887452.mp4",
+   "type": "video",
+   "name": "media-generation-fix1-vid3-sombra-onyx-0-018301c9-cc7b-42bf-afee-8e9b8d887452",
+   "bytes": 3847993,
+   "git_blob_sha1": "4b75b2f51f6f5d3b04345cd41abbbe6c7cf9d188",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "fix1",
+    "gang",
+    "production",
+    "shots",
+    "stills",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4b75b2f51f6f5d3b04345cd41abbbe6c7cf9d188"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/fix1/stills/media-generation-fix1-vid4-ashes-static-v3-0-09fa5418-73af-46ca-b43f-b3999fea1b49.mp4",
+   "type": "video",
+   "name": "media-generation-fix1-vid4-ashes-static-v3-0-09fa5418-73af-46ca-b43f-b3999fea1b49",
+   "bytes": 4473019,
+   "git_blob_sha1": "bbb5f0af8dc14898e03407ea825db3b8045f9344",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "fix1",
+    "gang",
+    "production",
+    "shots",
+    "stills",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bbb5f0af8dc14898e03407ea825db3b8045f9344"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s10a-summons-rooftop-0-8f3bc516-3814-4973-ad04-05a1f44bd1c6.mp4",
+   "type": "video",
+   "name": "media-generation-s10a-summons-rooftop-0-8f3bc516-3814-4973-ad04-05a1f44bd1c6",
+   "bytes": 7448893,
+   "git_blob_sha1": "4a713735625ee1b5753a662521d468b07d1a0037",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4a713735625ee1b5753a662521d468b07d1a0037"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s10b-summons-flare-0-e95ed086-08b3-43d8-bb6c-381be5849238.mp4",
+   "type": "video",
+   "name": "media-generation-s10b-summons-flare-0-e95ed086-08b3-43d8-bb6c-381be5849238",
+   "bytes": 10026967,
+   "git_blob_sha1": "252a1208f88a4ca55798b8d2baae50aeb2daab71",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "252a1208f88a4ca55798b8d2baae50aeb2daab71"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s11a-summit-push-0-8a1c8294-fcf7-4f54-bf9c-06607c9479f1.mp4",
+   "type": "video",
+   "name": "media-generation-s11a-summit-push-0-8a1c8294-fcf7-4f54-bf9c-06607c9479f1",
+   "bytes": 9960591,
+   "git_blob_sha1": "501fb5a051cd255c6f65364fdfe117c5ae89244f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "501fb5a051cd255c6f65364fdfe117c5ae89244f"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s11b-wink-pan-0-57bee83e-7235-423c-baa7-31569639c685.mp4",
+   "type": "video",
+   "name": "media-generation-s11b-wink-pan-0-57bee83e-7235-423c-baa7-31569639c685",
+   "bytes": 9058344,
+   "git_blob_sha1": "0084a669167c64ae306af51894ce62607a53a3ab",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0084a669167c64ae306af51894ce62607a53a3ab"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s11c-ritual-fail-0-f0d2e2cd-5c18-48c1-8ba9-0bdb597935db.mp4",
+   "type": "video",
+   "name": "media-generation-s11c-ritual-fail-0-f0d2e2cd-5c18-48c1-8ba9-0bdb597935db",
+   "bytes": 4836672,
+   "git_blob_sha1": "420beae0b7cbf187c469520fc538b9af5f3daf1f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "420beae0b7cbf187c469520fc538b9af5f3daf1f"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s12a-rollcall-table-0-b7e6106c-b6b4-4291-b468-cf30dd60b253.mp4",
+   "type": "video",
+   "name": "media-generation-s12a-rollcall-table-0-b7e6106c-b6b4-4291-b468-cf30dd60b253",
+   "bytes": 10722638,
+   "git_blob_sha1": "ac1f16f9f1ee1c33901b1ca774268ebf72097605",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ac1f16f9f1ee1c33901b1ca774268ebf72097605"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s12b-rollcall-lineup-0-01dd3cec-8588-4276-b1e3-a3acd7e27f26.mp4",
+   "type": "video",
+   "name": "media-generation-s12b-rollcall-lineup-0-01dd3cec-8588-4276-b1e3-a3acd7e27f26",
+   "bytes": 10607114,
+   "git_blob_sha1": "fdc961a00fd8e8f04e17b0a802215084564e7eea",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fdc961a00fd8e8f04e17b0a802215084564e7eea"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s13-bbq-derail-v2-0-3cb85e24-1efc-404b-87a3-70a03896e0f3.mp4",
+   "type": "video",
+   "name": "media-generation-s13-bbq-derail-v2-0-3cb85e24-1efc-404b-87a3-70a03896e0f3",
+   "bytes": 9310130,
+   "git_blob_sha1": "a39589bcda4c84c5cd418d54e77af658d18440e5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a39589bcda4c84c5cd418d54e77af658d18440e5"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s14-dice-game-0-a1c6e612-01be-4ab4-9cf7-0c49dca8cd20.mp4",
+   "type": "video",
+   "name": "media-generation-s14-dice-game-0-a1c6e612-01be-4ab4-9cf7-0c49dca8cd20",
+   "bytes": 9718796,
+   "git_blob_sha1": "d1314f490e4a3ec4e46688820e5311a3ecd683b2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d1314f490e4a3ec4e46688820e5311a3ecd683b2"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s15-arcade-v2-0-68ea590b-2e75-44de-a6ca-886ac1969290.mp4",
+   "type": "video",
+   "name": "media-generation-s15-arcade-v2-0-68ea590b-2e75-44de-a6ca-886ac1969290",
+   "bytes": 10549705,
+   "git_blob_sha1": "40049725e0c92774e7e3263569a67d6f31bc1379",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "40049725e0c92774e7e3263569a67d6f31bc1379"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s16-basketball-v2-0-f6979bca-0f2f-4228-85f1-e64df77ba79c.mp4",
+   "type": "video",
+   "name": "media-generation-s16-basketball-v2-0-f6979bca-0f2f-4228-85f1-e64df77ba79c",
+   "bytes": 9903782,
+   "git_blob_sha1": "5c22e4a6d8106f8b2892fa1704ec7ec728d78980",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5c22e4a6d8106f8b2892fa1704ec7ec728d78980"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s17-bodega-v2-0-2956874b-0980-42a7-9bd3-a51c34bf0bab.mp4",
+   "type": "video",
+   "name": "media-generation-s17-bodega-v2-0-2956874b-0980-42a7-9bd3-a51c34bf0bab",
+   "bytes": 5784639,
+   "git_blob_sha1": "332f3842ae452c79ff1833ee391641b8e2d69a96",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "332f3842ae452c79ff1833ee391641b8e2d69a96"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s18-night-market-v2-0-a6d8b9d7-67b4-4a33-a225-a3297a19e277.mp4",
+   "type": "video",
+   "name": "media-generation-s18-night-market-v2-0-a6d8b9d7-67b4-4a33-a225-a3297a19e277",
+   "bytes": 8403787,
+   "git_blob_sha1": "74590ac2d00d704fc24fec3246f5bf60a7d95af0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "74590ac2d00d704fc24fec3246f5bf60a7d95af0"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s19-subway-0-2750cb4d-fe0f-4006-b9b5-16ee63280796.mp4",
+   "type": "video",
+   "name": "media-generation-s19-subway-0-2750cb4d-fe0f-4006-b9b5-16ee63280796",
+   "bytes": 9387179,
+   "git_blob_sha1": "18679a137e0049357668dc06b669e7d11d81c2e7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "18679a137e0049357668dc06b669e7d11d81c2e7"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s20-bridge-0-bdc78dc5-bd71-4ea6-be07-d4b8462577ad.mp4",
+   "type": "video",
+   "name": "media-generation-s20-bridge-0-bdc78dc5-bd71-4ea6-be07-d4b8462577ad",
+   "bytes": 7834872,
+   "git_blob_sha1": "b6ee012ce755113add0c5a6d95ad2090f8910d7d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b6ee012ce755113add0c5a6d95ad2090f8910d7d"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s21-parking-garage-0-f9b7c78f-e5b4-4c47-94d7-02c3994181ef.mp4",
+   "type": "video",
+   "name": "media-generation-s21-parking-garage-0-f9b7c78f-e5b4-4c47-94d7-02c3994181ef",
+   "bytes": 7925959,
+   "git_blob_sha1": "4fc1c3661b2770b84bfefef01ffb84f8d3415696",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4fc1c3661b2770b84bfefef01ffb84f8d3415696"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s22-skate-park-v3-0-9e15172e-1308-41d2-9c8e-6885003348c1.mp4",
+   "type": "video",
+   "name": "media-generation-s22-skate-park-v3-0-9e15172e-1308-41d2-9c8e-6885003348c1",
+   "bytes": 4527014,
+   "git_blob_sha1": "5d4c182cb69ab4aa9af79b1f8b8d23f86d16b486",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5d4c182cb69ab4aa9af79b1f8b8d23f86d16b486"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s23-studio-v2-0-d70096d2-55e0-480b-bcf9-92c20eedde59.mp4",
+   "type": "video",
+   "name": "media-generation-s23-studio-v2-0-d70096d2-55e0-480b-bcf9-92c20eedde59",
+   "bytes": 8244726,
+   "git_blob_sha1": "99fa9f956c73eca17d598c8c7b11a156f44fe87c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "99fa9f956c73eca17d598c8c7b11a156f44fe87c"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s24-sombra-plushie-0-f3bfa068-9074-4151-a1cf-1c7d7da62c8b.mp4",
+   "type": "video",
+   "name": "media-generation-s24-sombra-plushie-0-f3bfa068-9074-4151-a1cf-1c7d7da62c8b",
+   "bytes": 6015233,
+   "git_blob_sha1": "82b961c988614bbc544f180f66b7f5df9064d7b5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "82b961c988614bbc544f180f66b7f5df9064d7b5"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s25a-grill-flare-0-f17c117b-8bfd-4a14-a5ad-52352ee69721.mp4",
+   "type": "video",
+   "name": "media-generation-s25a-grill-flare-0-f17c117b-8bfd-4a14-a5ad-52352ee69721",
+   "bytes": 10695468,
+   "git_blob_sha1": "815921948bef304dc162a50b13302664fad4e7b3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "815921948bef304dc162a50b13302664fad4e7b3"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s25b-bbq-coverup-v2-0-664d2f46-dac3-4c79-b565-d01ba07e6456.mp4",
+   "type": "video",
+   "name": "media-generation-s25b-bbq-coverup-v2-0-664d2f46-dac3-4c79-b565-d01ba07e6456",
+   "bytes": 6606275,
+   "git_blob_sha1": "e76ba52aad06221d01d96f34b7cafcefc7748296",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e76ba52aad06221d01d96f34b7cafcefc7748296"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s26-kiko-pier-callback-0-862c4954-3a4e-4c11-89a2-14e4cb35e9cf.mp4",
+   "type": "video",
+   "name": "media-generation-s26-kiko-pier-callback-0-862c4954-3a4e-4c11-89a2-14e4cb35e9cf",
+   "bytes": 4656885,
+   "git_blob_sha1": "a98b5b4fcbdf1089198cdfd3db0e121141d4ace2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a98b5b4fcbdf1089198cdfd3db0e121141d4ace2"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s27a-fireworks-0-6504ae0f-4453-420e-b6f9-dc0f93c6d582.mp4",
+   "type": "video",
+   "name": "media-generation-s27a-fireworks-0-6504ae0f-4453-420e-b6f9-dc0f93c6d582",
+   "bytes": 7979045,
+   "git_blob_sha1": "52bc063480d2b2c09472b4eb71c701e9d4fa2bca",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "52bc063480d2b2c09472b4eb71c701e9d4fa2bca"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s27b-embers-0-de628c80-b744-43ac-b09b-f65019ffcf62.mp4",
+   "type": "video",
+   "name": "media-generation-s27b-embers-0-de628c80-b744-43ac-b09b-f65019ffcf62",
+   "bytes": 7843593,
+   "git_blob_sha1": "1cf4bd470f7e4dd439b7240fcb21c34ea9d06e34",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1cf4bd470f7e4dd439b7240fcb21c34ea9d06e34"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s28-group-photo-v2-0-214a0dc4-0e56-446a-b73e-0021b8987270.mp4",
+   "type": "video",
+   "name": "media-generation-s28-group-photo-v2-0-214a0dc4-0e56-446a-b73e-0021b8987270",
+   "bytes": 5629746,
+   "git_blob_sha1": "910b2c04ef1319cb3a100bf6768d1bcf8da5e89a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "910b2c04ef1319cb3a100bf6768d1bcf8da5e89a"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s29a-title-wizard-gang-0-f62d0f2d-71b5-4d3b-99f4-abe7e63409b8.mp4",
+   "type": "video",
+   "name": "media-generation-s29a-title-wizard-gang-0-f62d0f2d-71b5-4d3b-99f4-abe7e63409b8",
+   "bytes": 11339005,
+   "git_blob_sha1": "9fc5436745a95678df5c07464f0c7ddf46033694",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9fc5436745a95678df5c07464f0c7ddf46033694"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/shots/media-generation-s29b-ident-trippedd-0-7610d7db-d9ac-42de-bfb0-03e5fa513160.mp4",
+   "type": "video",
+   "name": "media-generation-s29b-ident-trippedd-0-7610d7db-d9ac-42de-bfb0-03e5fa513160",
+   "bytes": 5271719,
+   "git_blob_sha1": "57c9dc20a081389d303a5520f46af00cdb71f3a9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "57c9dc20a081389d303a5520f46af00cdb71f3a9"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/splice-video-only.mp4",
+   "type": "video",
+   "name": "splice-video-only",
+   "bytes": 3145776,
+   "git_blob_sha1": "c4808aed2de5bf6e0b71699d1eb02f37ac8c7f02",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c4808aed2de5bf6e0b71699d1eb02f37ac8c7f02"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/wizard-gang-ep01-16x9-concat.mp4",
+   "type": "video",
+   "name": "wizard-gang-ep01-16x9-concat",
+   "bytes": 92043454,
+   "git_blob_sha1": "be6085641246e366421361d04830dbd914e5ae85",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "be6085641246e366421361d04830dbd914e5ae85"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_EP01/wizard-gang-ep01-16x9.mp4",
+   "type": "video",
+   "name": "wizard-gang-ep01-16x9",
+   "bytes": 91096579,
+   "git_blob_sha1": "4061c6052ba2e61b1c11e20848a1fb0ea4f43987",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "ep01",
+    "gang",
+    "production",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4061c6052ba2e61b1c11e20848a1fb0ea4f43987"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/card-TRIPPEDD-1080x1920.mp4",
+   "type": "video",
+   "name": "card-TRIPPEDD-1080x1920",
+   "bytes": 14829,
+   "git_blob_sha1": "2d4c23dd37bd464fc51739ee92815030a0833406",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2d4c23dd37bd464fc51739ee92815030a0833406"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/card-TRIPPEDD-1920x1080.mp4",
+   "type": "video",
+   "name": "card-TRIPPEDD-1920x1080",
+   "bytes": 16715,
+   "git_blob_sha1": "8e9c0de5761f61934a7eacec32d21586a8001e27",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8e9c0de5761f61934a7eacec32d21586a8001e27"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/card-WIZARD GANG-1080x1920.mp4",
+   "type": "video",
+   "name": "card-WIZARD GANG-1080x1920",
+   "bytes": 18418,
+   "git_blob_sha1": "6aba5a88956839db4d0f0720abd8cff50edae4a5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6aba5a88956839db4d0f0720abd8cff50edae4a5"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/card-WIZARD GANG-1920x1080.mp4",
+   "type": "video",
+   "name": "card-WIZARD GANG-1920x1080",
+   "bytes": 23161,
+   "git_blob_sha1": "e49b23d44f7c772a67b9e09ed71887efb77a966d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e49b23d44f7c772a67b9e09ed71887efb77a966d"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot01-rooftop-1080x1920.mp4",
+   "type": "video",
+   "name": "shot01-rooftop-1080x1920",
+   "bytes": 1980012,
+   "git_blob_sha1": "9d90883661b22cb7cad94dba6bad5520c0964215",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9d90883661b22cb7cad94dba6bad5520c0964215"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot01-rooftop-1920x1080.mp4",
+   "type": "video",
+   "name": "shot01-rooftop-1920x1080",
+   "bytes": 2718013,
+   "git_blob_sha1": "845f5f245207a6b089596de2a9d50f87b99b70ea",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "845f5f245207a6b089596de2a9d50f87b99b70ea"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot02-ashes-1080x1920.mp4",
+   "type": "video",
+   "name": "shot02-ashes-1080x1920",
+   "bytes": 3263177,
+   "git_blob_sha1": "5ff4dfa2968509907dadcb38d03dbc6a26ba607f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5ff4dfa2968509907dadcb38d03dbc6a26ba607f"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot02-ashes-1920x1080.mp4",
+   "type": "video",
+   "name": "shot02-ashes-1920x1080",
+   "bytes": 3693125,
+   "git_blob_sha1": "35e3d0e9b86ab23cae1e5f41cc21221405746573",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "35e3d0e9b86ab23cae1e5f41cc21221405746573"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot03-onyx-1080x1920.mp4",
+   "type": "video",
+   "name": "shot03-onyx-1080x1920",
+   "bytes": 3008038,
+   "git_blob_sha1": "231a90d975d75691b16e15c131cb2690c8b8c14b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "231a90d975d75691b16e15c131cb2690c8b8c14b"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot03-onyx-1920x1080.mp4",
+   "type": "video",
+   "name": "shot03-onyx-1920x1080",
+   "bytes": 2688436,
+   "git_blob_sha1": "945d3caee5910ff31a98af0031cf576c4592266b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "945d3caee5910ff31a98af0031cf576c4592266b"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot04-echo-1080x1920.mp4",
+   "type": "video",
+   "name": "shot04-echo-1080x1920",
+   "bytes": 2906146,
+   "git_blob_sha1": "9fdc9ef65943e5186a1c4b2caf42c269af245840",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9fdc9ef65943e5186a1c4b2caf42c269af245840"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot04-echo-1920x1080.mp4",
+   "type": "video",
+   "name": "shot04-echo-1920x1080",
+   "bytes": 2759507,
+   "git_blob_sha1": "8780608741717d1257603275f2cb7a0339f6d523",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8780608741717d1257603275f2cb7a0339f6d523"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot05-static-cipher-1080x1920.mp4",
+   "type": "video",
+   "name": "shot05-static-cipher-1080x1920",
+   "bytes": 3451956,
+   "git_blob_sha1": "285bfb31c5ddbb9f21f10c589153722057d27307",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "285bfb31c5ddbb9f21f10c589153722057d27307"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot05-static-cipher-1920x1080.mp4",
+   "type": "video",
+   "name": "shot05-static-cipher-1920x1080",
+   "bytes": 3569747,
+   "git_blob_sha1": "b8994c818019d8f387df35c953572aa6d4b6c292",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b8994c818019d8f387df35c953572aa6d4b6c292"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot06-hollow-1080x1920.mp4",
+   "type": "video",
+   "name": "shot06-hollow-1080x1920",
+   "bytes": 3288459,
+   "git_blob_sha1": "e7462a5734e4ac454fd67fd5de6e976cf70689ad",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e7462a5734e4ac454fd67fd5de6e976cf70689ad"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot06-hollow-1920x1080.mp4",
+   "type": "video",
+   "name": "shot06-hollow-1920x1080",
+   "bytes": 3119500,
+   "git_blob_sha1": "1a47f459a6ce570557c30a2cec8496ab360d2aed",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1a47f459a6ce570557c30a2cec8496ab360d2aed"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot07-sombra-1080x1920.mp4",
+   "type": "video",
+   "name": "shot07-sombra-1080x1920",
+   "bytes": 1898529,
+   "git_blob_sha1": "d2855ca123e20a67a80579a72b4dfb7e8c1d2955",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d2855ca123e20a67a80579a72b4dfb7e8c1d2955"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot07-sombra-1920x1080.mp4",
+   "type": "video",
+   "name": "shot07-sombra-1920x1080",
+   "bytes": 2187180,
+   "git_blob_sha1": "1ca671400763b24dab3b6a7ea3950a131542ad4b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1ca671400763b24dab3b6a7ea3950a131542ad4b"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot08a-circle-empty-1080x1920.mp4",
+   "type": "video",
+   "name": "shot08a-circle-empty-1080x1920",
+   "bytes": 1394494,
+   "git_blob_sha1": "8eed897b2d63031346ee5a6b3c827c6fed1adeb4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8eed897b2d63031346ee5a6b3c827c6fed1adeb4"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot08a-circle-empty-1920x1080.mp4",
+   "type": "video",
+   "name": "shot08a-circle-empty-1920x1080",
+   "bytes": 1457888,
+   "git_blob_sha1": "d59db36b66433eb7cd00fe5709e9a384c51169ca",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d59db36b66433eb7cd00fe5709e9a384c51169ca"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot08b-circle-kiko-1080x1920.mp4",
+   "type": "video",
+   "name": "shot08b-circle-kiko-1080x1920",
+   "bytes": 1426441,
+   "git_blob_sha1": "e9e38207e5ec240e629ecf3d0111f76af565199c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e9e38207e5ec240e629ecf3d0111f76af565199c"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/shot08b-circle-kiko-1920x1080.mp4",
+   "type": "video",
+   "name": "shot08b-circle-kiko-1920x1080",
+   "bytes": 1561966,
+   "git_blob_sha1": "8d131f108d76549390a629fdd697293bbfb29ad5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8d131f108d76549390a629fdd697293bbfb29ad5"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/video-1080x1920.mp4",
+   "type": "video",
+   "name": "video-1080x1920",
+   "bytes": 22642329,
+   "git_blob_sha1": "ef9212c3c957a8c976f8ba8608f5277761df9d21",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ef9212c3c957a8c976f8ba8608f5277761df9d21"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_tmp/video-1920x1080.mp4",
+   "type": "video",
+   "name": "video-1920x1080",
+   "bytes": 23787035,
+   "git_blob_sha1": "463ac0468b3dbae9f7a12606f658a3671a68e6c9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "tmp",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "463ac0468b3dbae9f7a12606f658a3671a68e6c9"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/reuse-cards.mp4",
+   "type": "video",
+   "name": "reuse-cards",
+   "bytes": 38030,
+   "git_blob_sha1": "5dc0580527ec03e80f5ee91cc3d5f812dbab8309",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5dc0580527ec03e80f5ee91cc3d5f812dbab8309"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/reuse-shot01.mp4",
+   "type": "video",
+   "name": "reuse-shot01",
+   "bytes": 2679719,
+   "git_blob_sha1": "930b5b1b79c64f25b5cf14cf792c601fbdcf9dfd",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "930b5b1b79c64f25b5cf14cf792c601fbdcf9dfd"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/reuse-shot03.mp4",
+   "type": "video",
+   "name": "reuse-shot03",
+   "bytes": 2702498,
+   "git_blob_sha1": "1ebe0d4bf4c0386987c047ae215c65009633bd8b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1ebe0d4bf4c0386987c047ae215c65009633bd8b"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/reuse-shot06.mp4",
+   "type": "video",
+   "name": "reuse-shot06",
+   "bytes": 3098256,
+   "git_blob_sha1": "babb79bd18271f9a46d51cbc7d7c0ce5d8da0ca7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "babb79bd18271f9a46d51cbc7d7c0ce5d8da0ca7"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/reuse-shot08a.mp4",
+   "type": "video",
+   "name": "reuse-shot08a",
+   "bytes": 1410908,
+   "git_blob_sha1": "93f0f5f83c3c1ca9a5150663b1c18c76394f3438",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "93f0f5f83c3c1ca9a5150663b1c18c76394f3438"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/reuse-shot08b.mp4",
+   "type": "video",
+   "name": "reuse-shot08b",
+   "bytes": 1532684,
+   "git_blob_sha1": "14345131e256c9f77daacf95460a684deb972707",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "14345131e256c9f77daacf95460a684deb972707"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/seg-shot02-ashes-v2.mp4",
+   "type": "video",
+   "name": "seg-shot02-ashes-v2",
+   "bytes": 2857057,
+   "git_blob_sha1": "c854544638f153f6a20c27329b846e4811124c92",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c854544638f153f6a20c27329b846e4811124c92"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/seg-shot04-echo-v2.mp4",
+   "type": "video",
+   "name": "seg-shot04-echo-v2",
+   "bytes": 3139237,
+   "git_blob_sha1": "e6b4c282065e7ecfd1de6c749b0c08966aa1d063",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e6b4c282065e7ecfd1de6c749b0c08966aa1d063"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/seg-shot05-static-cipher-v2.mp4",
+   "type": "video",
+   "name": "seg-shot05-static-cipher-v2",
+   "bytes": 4213415,
+   "git_blob_sha1": "cca705e4ab7c2adcf249d63267c54b5bcd0d53d0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cca705e4ab7c2adcf249d63267c54b5bcd0d53d0"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/seg-shot07-sombra-v2.mp4",
+   "type": "video",
+   "name": "seg-shot07-sombra-v2",
+   "bytes": 1850442,
+   "git_blob_sha1": "d4318d244d8799c4ab5c736ab07f42a33511333f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d4318d244d8799c4ab5c736ab07f42a33511333f"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/assemble_v2/video-v2.mp4",
+   "type": "video",
+   "name": "video-v2",
+   "bytes": 23514859,
+   "git_blob_sha1": "0b5a1e3cb2235b4e866ef4a457f51a6c0d120008",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assemble",
+    "gang",
+    "production",
+    "short",
+    "v2",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0b5a1e3cb2235b4e866ef4a457f51a6c0d120008"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/audio/soundscape_50s.wav",
+   "type": "sfx",
+   "name": "soundscape_50s",
+   "bytes": 4410044,
+   "git_blob_sha1": "0c99b9d0db2aaea71d17fa00384ac5bbbe921374",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "gang",
+    "production",
+    "sfx",
+    "short",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0c99b9d0db2aaea71d17fa00384ac5bbbe921374"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot01-rooftop-anim-0-fcb3f772-3cad-44d8-9f1d-7fa3ca9d58f8.mp4",
+   "type": "video",
+   "name": "media-generation-shot01-rooftop-anim-0-fcb3f772-3cad-44d8-9f1d-7fa3ca9d58f8",
+   "bytes": 5745983,
+   "git_blob_sha1": "3b427cf98d524c61172bc405a738ba17921aa0f8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3b427cf98d524c61172bc405a738ba17921aa0f8"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot02-ashes-anim-test-0-3c250456-2cb2-44ab-97a1-7899222ae57c.mp4",
+   "type": "video",
+   "name": "media-generation-shot02-ashes-anim-test-0-3c250456-2cb2-44ab-97a1-7899222ae57c",
+   "bytes": 4982716,
+   "git_blob_sha1": "1db652c70c3aeaa6452b868a60467cf4e9318e30",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1db652c70c3aeaa6452b868a60467cf4e9318e30"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot02-ashes-v2-anim-0-552edd74-0371-4607-bece-a80ec02810d9.mp4",
+   "type": "video",
+   "name": "media-generation-shot02-ashes-v2-anim-0-552edd74-0371-4607-bece-a80ec02810d9",
+   "bytes": 5878676,
+   "git_blob_sha1": "dc528f143f621695e08675dff871803a8e029176",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dc528f143f621695e08675dff871803a8e029176"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot02-ashes-v2-anim-b-0-4e015f36-2893-49c5-a305-03466772afcd.mp4",
+   "type": "video",
+   "name": "media-generation-shot02-ashes-v2-anim-b-0-4e015f36-2893-49c5-a305-03466772afcd",
+   "bytes": 2903766,
+   "git_blob_sha1": "301beb1a9eb1d74940cfbeace57935850492d31a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "301beb1a9eb1d74940cfbeace57935850492d31a"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot03-onyx-anim-0-bb3ce85e-b8f6-4f04-ae44-49b8001a5ef1.mp4",
+   "type": "video",
+   "name": "media-generation-shot03-onyx-anim-0-bb3ce85e-b8f6-4f04-ae44-49b8001a5ef1",
+   "bytes": 3965403,
+   "git_blob_sha1": "cc87a9412a92d50ec5c45b715bf9fa036431d814",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cc87a9412a92d50ec5c45b715bf9fa036431d814"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot04-echo-anim-0-1f01c711-d645-4066-a807-2d2bf3271b08.mp4",
+   "type": "video",
+   "name": "media-generation-shot04-echo-anim-0-1f01c711-d645-4066-a807-2d2bf3271b08",
+   "bytes": 5976013,
+   "git_blob_sha1": "10ccc945f275aca410a5deb15765acd51aa45d2c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "10ccc945f275aca410a5deb15765acd51aa45d2c"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot04-echo-v2-anim-0-470bd233-09aa-47cb-bc86-7fc5564ad34a.mp4",
+   "type": "video",
+   "name": "media-generation-shot04-echo-v2-anim-0-470bd233-09aa-47cb-bc86-7fc5564ad34a",
+   "bytes": 5960638,
+   "git_blob_sha1": "f174db6af57626b6aeca57e112f55eacd09c72f3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f174db6af57626b6aeca57e112f55eacd09c72f3"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot05-static-cipher-anim-0-991aa1b6-635a-42cf-ab1e-a0ea4758de25.mp4",
+   "type": "video",
+   "name": "media-generation-shot05-static-cipher-anim-0-991aa1b6-635a-42cf-ab1e-a0ea4758de25",
+   "bytes": 5985069,
+   "git_blob_sha1": "a63b8300da0e98db4489ecd13ffa80fb0fc7fefb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a63b8300da0e98db4489ecd13ffa80fb0fc7fefb"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot05-static-cipher-v2-0-c8db9249-eabc-41d5-acd3-35d287325b32.mp4",
+   "type": "video",
+   "name": "media-generation-shot05-static-cipher-v2-0-c8db9249-eabc-41d5-acd3-35d287325b32",
+   "bytes": 4312030,
+   "git_blob_sha1": "fc40130023aee2cd2f431908479f88e5bfecd1b0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fc40130023aee2cd2f431908479f88e5bfecd1b0"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot06-hollow-anim-0-f21284df-0b73-45ec-817a-6c245a0d1c97.mp4",
+   "type": "video",
+   "name": "media-generation-shot06-hollow-anim-0-f21284df-0b73-45ec-817a-6c245a0d1c97",
+   "bytes": 4587717,
+   "git_blob_sha1": "f75bc41a82778ff4dc9792030172f060656d1133",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f75bc41a82778ff4dc9792030172f060656d1133"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot07-sombra-anim-0-d4b27ad9-24c7-469a-928a-6815d0ca96bc.mp4",
+   "type": "video",
+   "name": "media-generation-shot07-sombra-anim-0-d4b27ad9-24c7-469a-928a-6815d0ca96bc",
+   "bytes": 3431535,
+   "git_blob_sha1": "c8ac0739ed67df617a16818b411f176b61ec84ab",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c8ac0739ed67df617a16818b411f176b61ec84ab"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot07-sombra-v2-0-2f469d81-27c2-4b00-879e-906b60a88da1.mp4",
+   "type": "video",
+   "name": "media-generation-shot07-sombra-v2-0-2f469d81-27c2-4b00-879e-906b60a88da1",
+   "bytes": 3947973,
+   "git_blob_sha1": "67162073c1f41f181a0156cf5081cc2733a5f3d6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "67162073c1f41f181a0156cf5081cc2733a5f3d6"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot08a-circle-empty-anim-0-0910daa6-28b8-47de-922b-2ed2bfbf1a2a.mp4",
+   "type": "video",
+   "name": "media-generation-shot08a-circle-empty-anim-0-0910daa6-28b8-47de-922b-2ed2bfbf1a2a",
+   "bytes": 5598352,
+   "git_blob_sha1": "00cec52d687ae19c9762274ce00404971e3848ff",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "00cec52d687ae19c9762274ce00404971e3848ff"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/media-generation-shot08b-circle-kiko-anim-0-343c6937-7bf6-483e-8446-8c982b4d3d43.mp4",
+   "type": "video",
+   "name": "media-generation-shot08b-circle-kiko-anim-0-343c6937-7bf6-483e-8446-8c982b4d3d43",
+   "bytes": 5246737,
+   "git_blob_sha1": "6a8ae28e796431763a0e40fdf8310340ddbe6c8b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6a8ae28e796431763a0e40fdf8310340ddbe6c8b"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/shot02-ashes-v2.mp4",
+   "type": "video",
+   "name": "shot02-ashes-v2",
+   "bytes": 2903766,
+   "git_blob_sha1": "301beb1a9eb1d74940cfbeace57935850492d31a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "301beb1a9eb1d74940cfbeace57935850492d31a"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/shot04-echo-v2.mp4",
+   "type": "video",
+   "name": "shot04-echo-v2",
+   "bytes": 5960638,
+   "git_blob_sha1": "f174db6af57626b6aeca57e112f55eacd09c72f3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f174db6af57626b6aeca57e112f55eacd09c72f3"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/shot05-static-cipher-v2.mp4",
+   "type": "video",
+   "name": "shot05-static-cipher-v2",
+   "bytes": 4312030,
+   "git_blob_sha1": "fc40130023aee2cd2f431908479f88e5bfecd1b0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fc40130023aee2cd2f431908479f88e5bfecd1b0"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/shots/shot07-sombra-v2.mp4",
+   "type": "video",
+   "name": "shot07-sombra-v2",
+   "bytes": 1780014,
+   "git_blob_sha1": "c921cc5da7c6994dfdca68c962da0dbf8c53410c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "shots",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c921cc5da7c6994dfdca68c962da0dbf8c53410c"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/wizard-gang-pilot-16x9-v2.mp4",
+   "type": "video",
+   "name": "wizard-gang-pilot-16x9-v2",
+   "bytes": 23991008,
+   "git_blob_sha1": "4051bc80a91091e617117c4c98886ffddecb441d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4051bc80a91091e617117c4c98886ffddecb441d"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/wizard-gang-pilot-16x9.mp4",
+   "type": "video",
+   "name": "wizard-gang-pilot-16x9",
+   "bytes": 24263184,
+   "git_blob_sha1": "3f02cd267df038e154b3f0f811cea4a8d22e6663",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3f02cd267df038e154b3f0f811cea4a8d22e6663"
+   }
+  },
+  {
+   "path": "production/WIZARD_GANG_SHORT_01/wizard-gang-pilot-9x16.mp4",
+   "type": "video",
+   "name": "wizard-gang-pilot-9x16",
+   "bytes": 23118494,
+   "git_blob_sha1": "81b18bebc05127641716c7f2d2e9a515a2edb5d4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "gang",
+    "production",
+    "short",
+    "video",
+    "wizard"
+   ],
+   "metrics": {
+    "git_blob_sha1": "81b18bebc05127641716c7f2d2e9a515a2edb5d4"
+   }
+  },
+  {
+   "path": "public/trippedd_project/assets/real/motel_6_plate.mp4",
+   "type": "video",
+   "name": "motel_6_plate",
+   "bytes": 29479,
+   "git_blob_sha1": "47ff055264da8c7a8f0364de96d385edf4704c87",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "project",
+    "public",
+    "real",
+    "trippedd",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "47ff055264da8c7a8f0364de96d385edf4704c87"
+   }
+  },
+  {
+   "path": "tools/animation/frame_interp/proofs/input_keys.mp4",
+   "type": "video",
+   "name": "input_keys",
+   "bytes": 3729,
+   "git_blob_sha1": "8ef9263d1f2549a78770ff467ed59ba7067aa6bb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "animation",
+    "frame",
+    "interp",
+    "proofs",
+    "tools",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8ef9263d1f2549a78770ff467ed59ba7067aa6bb"
+   }
+  },
+  {
+   "path": "tools/animation/frame_interp/proofs/interpolated.mp4",
+   "type": "video",
+   "name": "interpolated",
+   "bytes": 39812,
+   "git_blob_sha1": "29a2edeceb92b30275227ee6be89d9408db43475",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "animation",
+    "frame",
+    "interp",
+    "proofs",
+    "tools",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "29a2edeceb92b30275227ee6be89d9408db43475"
+   }
+  },
+  {
+   "path": "tools/bg-plates/proofs/wave12_openbeelden/plates/20004.19991.!.mp4",
+   "type": "video",
+   "name": "20004.19991.!",
+   "bytes": 11485241,
+   "git_blob_sha1": "c4fb92b58d7561219e22725edff6d562c29d632b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "bg",
+    "openbeelden",
+    "plates",
+    "proofs",
+    "tools",
+    "video",
+    "wave12"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c4fb92b58d7561219e22725edff6d562c29d632b"
+   }
+  },
+  {
+   "path": "tools/bg-plates/proofs/wave12_tubebacks/plates/stock-video-blue-glass-ripples-loop--video-hd-34588.mp4",
+   "type": "video",
+   "name": "stock-video-blue-glass-ripples-loop--video-hd-34588",
+   "bytes": 953972,
+   "git_blob_sha1": "7c493b249e61839c0d6dbd0ea5688236ad15809b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "bg",
+    "plates",
+    "proofs",
+    "tools",
+    "tubebacks",
+    "video",
+    "wave12"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7c493b249e61839c0d6dbd0ea5688236ad15809b"
+   }
+  },
+  {
+   "path": "tools/captions/proofs/wave16_libass_burnin.mp4",
+   "type": "video",
+   "name": "wave16_libass_burnin",
+   "bytes": 10255,
+   "git_blob_sha1": "d10493289cf4c3d3f2b513591cd6a3b776b57790",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "captions",
+    "proofs",
+    "tools",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d10493289cf4c3d3f2b513591cd6a3b776b57790"
+   }
+  },
+  {
+   "path": "tools/captions/proofs/wave17_auditok/wave17_synth_speech.wav",
+   "type": "sfx",
+   "name": "wave17_synth_speech",
+   "bytes": 192044,
+   "git_blob_sha1": "5cddb0c2c46599531466d5703581df5fae9dce9c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "auditok",
+    "captions",
+    "proofs",
+    "sfx",
+    "tools",
+    "wave17"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5cddb0c2c46599531466d5703581df5fae9dce9c"
+   }
+  },
+  {
+   "path": "tools/captions/proofs/wave17_ffmpeg_python_burnin/wave17_base.mp4",
+   "type": "video",
+   "name": "wave17_base",
+   "bytes": 7522,
+   "git_blob_sha1": "ef5a4902b76f4717bb349975de20b2f2eb08e839",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "burnin",
+    "captions",
+    "ffmpeg",
+    "proofs",
+    "python",
+    "tools",
+    "video",
+    "wave17"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ef5a4902b76f4717bb349975de20b2f2eb08e839"
+   }
+  },
+  {
+   "path": "tools/captions/proofs/wave17_ffmpeg_python_burnin/wave17_burnin.mp4",
+   "type": "video",
+   "name": "wave17_burnin",
+   "bytes": 26273,
+   "git_blob_sha1": "6466583c05991e4fd8828f4c8eb109d2b389fb0e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "burnin",
+    "captions",
+    "ffmpeg",
+    "proofs",
+    "python",
+    "tools",
+    "video",
+    "wave17"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6466583c05991e4fd8828f4c8eb109d2b389fb0e"
+   }
+  },
+  {
+   "path": "tools/captions/proofs/wave24_lane_b/wave24_synth.wav",
+   "type": "sfx",
+   "name": "wave24_synth",
+   "bytes": 192044,
+   "git_blob_sha1": "9f0ab8fccd6f533efbfeb4d89d45681adce78a17",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "captions",
+    "lane",
+    "proofs",
+    "sfx",
+    "tools",
+    "wave24"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9f0ab8fccd6f533efbfeb4d89d45681adce78a17"
+   }
+  },
+  {
+   "path": "tools/lipsync/proofs/lane-b/static_L1_standin_raw.wav",
+   "type": "sfx",
+   "name": "static_L1_standin_raw",
+   "bytes": 363896,
+   "git_blob_sha1": "56b84393600e8783f614dd18332f0fca3c808d73",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "lane",
+    "lipsync",
+    "proofs",
+    "sfx",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "56b84393600e8783f614dd18332f0fca3c808d73"
+   }
+  },
+  {
+   "path": "tools/lipsync/proofs/rhubarb_input_3s.wav",
+   "type": "sfx",
+   "name": "rhubarb_input_3s",
+   "bytes": 264678,
+   "git_blob_sha1": "755a5c30bb24be30e24772ba3c019cadbaa89a20",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "lipsync",
+    "proofs",
+    "sfx",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "755a5c30bb24be30e24772ba3c019cadbaa89a20"
+   }
+  },
+  {
+   "path": "tools/lipsync/proofs/rhubarb_speech_3s.wav",
+   "type": "sfx",
+   "name": "rhubarb_speech_3s",
+   "bytes": 134700,
+   "git_blob_sha1": "a533f9d6f04f034e504ebecb95f25cc246bd163b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "lipsync",
+    "proofs",
+    "sfx",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a533f9d6f04f034e504ebecb95f25cc246bd163b"
+   }
+  },
+  {
+   "path": "tools/lipsync/proofs/wave2/whisperx_upgrade/static_voice_test_16k.wav",
+   "type": "sfx",
+   "name": "static_voice_test_16k",
+   "bytes": 413950,
+   "git_blob_sha1": "9478d7289503a58912e816a78a3626b21a96888b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "lipsync",
+    "proofs",
+    "sfx",
+    "tools",
+    "upgrade",
+    "wave2",
+    "whisperx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9478d7289503a58912e816a78a3626b21a96888b"
+   }
+  },
+  {
+   "path": "tools/music/evidence_wave17_laneA/pd_audio/commons_A_Chantar2.ogg",
+   "type": "music",
+   "name": "commons_A_Chantar2",
+   "bytes": 1035483,
+   "git_blob_sha1": "510d21855d1fcf3ea792bd2c672f106c244c9018",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "evidence",
+    "lanea",
+    "music",
+    "pd",
+    "tools",
+    "wave17"
+   ],
+   "metrics": {
+    "git_blob_sha1": "510d21855d1fcf3ea792bd2c672f106c244c9018"
+   }
+  },
+  {
+   "path": "tools/music/evidence_wave17_laneA/pd_audio/commons_Caruso%2C_Journet%2C_Charles_Gounod%27s_Faust%2C_%27O_merveille%21_..._A_moi_les_plaisirs%27.ogg",
+   "type": "music",
+   "name": "commons_Caruso%2C_Journet%2C_Charles_Gounod%27s_Faust%2C_%27O_merveille%21_..._A_moi_les_plaisirs%27",
+   "bytes": 2698477,
+   "git_blob_sha1": "b1a940817692266e7865037b33eedbf8b2a9c628",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "evidence",
+    "lanea",
+    "music",
+    "pd",
+    "tools",
+    "wave17"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b1a940817692266e7865037b33eedbf8b2a9c628"
+   }
+  },
+  {
+   "path": "tools/music/evidence_wave20_laneA/proof_audio/hr097_track06.mp3",
+   "type": "music",
+   "name": "hr097_track06",
+   "bytes": 7458894,
+   "git_blob_sha1": "24c6c0481a79b63e50edda7fcd3b51a38ccaad35",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "evidence",
+    "lanea",
+    "music",
+    "proof",
+    "tools",
+    "wave20"
+   ],
+   "metrics": {
+    "git_blob_sha1": "24c6c0481a79b63e50edda7fcd3b51a38ccaad35"
+   }
+  },
+  {
+   "path": "tools/music/evidence_wave21_laneB/audio/blocsonic_donnie-ozone_something-to-say_192kb.mp3",
+   "type": "music",
+   "name": "blocsonic_donnie-ozone_something-to-say_192kb",
+   "bytes": 5142878,
+   "git_blob_sha1": "467582d5cb6a2f40ea18dacbc476d64084d858a1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "audio",
+    "evidence",
+    "laneb",
+    "music",
+    "tools",
+    "wave21"
+   ],
+   "metrics": {
+    "git_blob_sha1": "467582d5cb6a2f40ea18dacbc476d64084d858a1"
+   }
+  },
+  {
+   "path": "tools/music/open-goldberg-variations/ogv-aria.mp3",
+   "type": "music",
+   "name": "ogv-aria",
+   "bytes": 5849600,
+   "git_blob_sha1": "2aa78d2815896fa10fb37852a254b076124968b0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "goldberg",
+    "music",
+    "open",
+    "tools",
+    "variations"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2aa78d2815896fa10fb37852a254b076124968b0"
+   }
+  },
+  {
+   "path": "tools/music/open-goldberg-variations/ogv-variatio-01.mp3",
+   "type": "music",
+   "name": "ogv-variatio-01",
+   "bytes": 2637824,
+   "git_blob_sha1": "5ec521e8e0eae7bcada7cf4cf4f68303a57e231e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "goldberg",
+    "music",
+    "open",
+    "tools",
+    "variations"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5ec521e8e0eae7bcada7cf4cf4f68303a57e231e"
+   }
+  },
+  {
+   "path": "tools/music/ross-bugden/ross-bugden-black-heat.wav",
+   "type": "music",
+   "name": "ross-bugden-black-heat",
+   "bytes": 31761364,
+   "git_blob_sha1": "f505dbf863eb605b28d484dc548bcc21b411e918",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "bugden",
+    "music",
+    "ross",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f505dbf863eb605b28d484dc548bcc21b411e918"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/back_001.ogg",
+   "type": "sfx",
+   "name": "back_001",
+   "bytes": 6997,
+   "git_blob_sha1": "06c5e72c4fd2773438de35ce26bd90caad730031",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "06c5e72c4fd2773438de35ce26bd90caad730031"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/back_002.ogg",
+   "type": "sfx",
+   "name": "back_002",
+   "bytes": 7029,
+   "git_blob_sha1": "79ecd8ca4bf5d07e041bfcac2523301e79f37ac1",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "79ecd8ca4bf5d07e041bfcac2523301e79f37ac1"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/back_003.ogg",
+   "type": "sfx",
+   "name": "back_003",
+   "bytes": 7208,
+   "git_blob_sha1": "8b17f01da59a2c69e1c492a734d2824e6e2fda05",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8b17f01da59a2c69e1c492a734d2824e6e2fda05"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/back_004.ogg",
+   "type": "sfx",
+   "name": "back_004",
+   "bytes": 6923,
+   "git_blob_sha1": "a71bd6fb9877e9bd82b6a10459e2768645db4eff",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a71bd6fb9877e9bd82b6a10459e2768645db4eff"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/bong_001.ogg",
+   "type": "sfx",
+   "name": "bong_001",
+   "bytes": 4848,
+   "git_blob_sha1": "562ddb329e06f5913232c866909eecf6ece87f7d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "562ddb329e06f5913232c866909eecf6ece87f7d"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/click_001.ogg",
+   "type": "sfx",
+   "name": "click_001",
+   "bytes": 4876,
+   "git_blob_sha1": "7ca77c7186126ce177640aad0c7ccc4c59bf4446",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7ca77c7186126ce177640aad0c7ccc4c59bf4446"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/click_002.ogg",
+   "type": "sfx",
+   "name": "click_002",
+   "bytes": 4275,
+   "git_blob_sha1": "4564b888c25143eaed79c384a5ce02054813a41c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4564b888c25143eaed79c384a5ce02054813a41c"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/click_003.ogg",
+   "type": "sfx",
+   "name": "click_003",
+   "bytes": 4371,
+   "git_blob_sha1": "62de5e45638cfd2a568406ff86f25ff98e2738e1",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "62de5e45638cfd2a568406ff86f25ff98e2738e1"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/click_004.ogg",
+   "type": "sfx",
+   "name": "click_004",
+   "bytes": 4486,
+   "git_blob_sha1": "d569cdaf6c248f012125023c301a758caf88f133",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d569cdaf6c248f012125023c301a758caf88f133"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/click_005.ogg",
+   "type": "sfx",
+   "name": "click_005",
+   "bytes": 4410,
+   "git_blob_sha1": "2f0b9aa38f3529f3adc754bd06cd68e937dcccb3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2f0b9aa38f3529f3adc754bd06cd68e937dcccb3"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/close_001.ogg",
+   "type": "sfx",
+   "name": "close_001",
+   "bytes": 9915,
+   "git_blob_sha1": "b2545e717336d5fdb7a6f87d048eb950b7fca212",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b2545e717336d5fdb7a6f87d048eb950b7fca212"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/close_002.ogg",
+   "type": "sfx",
+   "name": "close_002",
+   "bytes": 14752,
+   "git_blob_sha1": "029bb0854bdcfe9ab361831d27a1fe641f517c2e",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "029bb0854bdcfe9ab361831d27a1fe641f517c2e"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/close_003.ogg",
+   "type": "sfx",
+   "name": "close_003",
+   "bytes": 15648,
+   "git_blob_sha1": "def35d4a055689fdd226de8120c07c09ff87b575",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "def35d4a055689fdd226de8120c07c09ff87b575"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/close_004.ogg",
+   "type": "sfx",
+   "name": "close_004",
+   "bytes": 16263,
+   "git_blob_sha1": "41683bcfd2f1ddb0418346ac4e017dd90eb670b6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "41683bcfd2f1ddb0418346ac4e017dd90eb670b6"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/confirmation_001.ogg",
+   "type": "sfx",
+   "name": "confirmation_001",
+   "bytes": 8968,
+   "git_blob_sha1": "78f119c626bd8e9c18a19c0c9175d3e37d3a7a22",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "78f119c626bd8e9c18a19c0c9175d3e37d3a7a22"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/confirmation_002.ogg",
+   "type": "sfx",
+   "name": "confirmation_002",
+   "bytes": 14169,
+   "git_blob_sha1": "4e01396f1e0f5e247848bfceb8c6a05a780ef3a3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4e01396f1e0f5e247848bfceb8c6a05a780ef3a3"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/confirmation_003.ogg",
+   "type": "sfx",
+   "name": "confirmation_003",
+   "bytes": 9535,
+   "git_blob_sha1": "673b0a04c1abd661f72c2403ee8e86f6af4f89b6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "673b0a04c1abd661f72c2403ee8e86f6af4f89b6"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/confirmation_004.ogg",
+   "type": "sfx",
+   "name": "confirmation_004",
+   "bytes": 12391,
+   "git_blob_sha1": "1586187af48e23a69bcb54f52a12ed7a43a4c30d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1586187af48e23a69bcb54f52a12ed7a43a4c30d"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/drop_001.ogg",
+   "type": "sfx",
+   "name": "drop_001",
+   "bytes": 5859,
+   "git_blob_sha1": "091750a730dafb33f7aefd781af78ea9633b08d9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "091750a730dafb33f7aefd781af78ea9633b08d9"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/drop_002.ogg",
+   "type": "sfx",
+   "name": "drop_002",
+   "bytes": 6411,
+   "git_blob_sha1": "c1465386bfcae12c0577cd062c174edecc3d8d88",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c1465386bfcae12c0577cd062c174edecc3d8d88"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/drop_003.ogg",
+   "type": "sfx",
+   "name": "drop_003",
+   "bytes": 6288,
+   "git_blob_sha1": "3213b02507448aaa36c0fa0bd1ac0b6fa3de391d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3213b02507448aaa36c0fa0bd1ac0b6fa3de391d"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/drop_004.ogg",
+   "type": "sfx",
+   "name": "drop_004",
+   "bytes": 7230,
+   "git_blob_sha1": "d9cd3684905cfcbe63cbd8cb30745de7d08c4dd9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d9cd3684905cfcbe63cbd8cb30745de7d08c4dd9"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/error_001.ogg",
+   "type": "sfx",
+   "name": "error_001",
+   "bytes": 7373,
+   "git_blob_sha1": "c146db9a36b6809c5d05e02df34039d52627a72f",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c146db9a36b6809c5d05e02df34039d52627a72f"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/error_002.ogg",
+   "type": "sfx",
+   "name": "error_002",
+   "bytes": 7369,
+   "git_blob_sha1": "356a7c8124ffc6f9e298418c5f45dfe9e8d68dc7",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "356a7c8124ffc6f9e298418c5f45dfe9e8d68dc7"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/error_003.ogg",
+   "type": "sfx",
+   "name": "error_003",
+   "bytes": 12256,
+   "git_blob_sha1": "f7e413727d47a67a9b025e7ba828319140bc593b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f7e413727d47a67a9b025e7ba828319140bc593b"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/error_004.ogg",
+   "type": "sfx",
+   "name": "error_004",
+   "bytes": 6393,
+   "git_blob_sha1": "cbeb4fb175b6a367c79a18588a56bc7e7ba6e50d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cbeb4fb175b6a367c79a18588a56bc7e7ba6e50d"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/error_005.ogg",
+   "type": "sfx",
+   "name": "error_005",
+   "bytes": 7266,
+   "git_blob_sha1": "955620669819e6785c312b43986c9b4d9fa998f0",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "955620669819e6785c312b43986c9b4d9fa998f0"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/error_006.ogg",
+   "type": "sfx",
+   "name": "error_006",
+   "bytes": 8288,
+   "git_blob_sha1": "2d0ad6d71bd55787ba447c5eff8b8588841a4c5d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2d0ad6d71bd55787ba447c5eff8b8588841a4c5d"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/error_007.ogg",
+   "type": "sfx",
+   "name": "error_007",
+   "bytes": 10225,
+   "git_blob_sha1": "ee7ea35aeaf4c76a6161e9044c471df66e6320ff",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ee7ea35aeaf4c76a6161e9044c471df66e6320ff"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/error_008.ogg",
+   "type": "sfx",
+   "name": "error_008",
+   "bytes": 9215,
+   "git_blob_sha1": "8ed96e4d6df1bd01e888205d31dacf220d24f18a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8ed96e4d6df1bd01e888205d31dacf220d24f18a"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glass_001.ogg",
+   "type": "sfx",
+   "name": "glass_001",
+   "bytes": 6103,
+   "git_blob_sha1": "fe0a11eb2c3f427e528239776352f552c1944ca6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fe0a11eb2c3f427e528239776352f552c1944ca6"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glass_002.ogg",
+   "type": "sfx",
+   "name": "glass_002",
+   "bytes": 4917,
+   "git_blob_sha1": "2b0df026005235eb69207e1fe77dcfacbf29c387",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2b0df026005235eb69207e1fe77dcfacbf29c387"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glass_003.ogg",
+   "type": "sfx",
+   "name": "glass_003",
+   "bytes": 5732,
+   "git_blob_sha1": "ba812ed0d8f19347a28c123a9cb71759bc270eee",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ba812ed0d8f19347a28c123a9cb71759bc270eee"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glass_004.ogg",
+   "type": "sfx",
+   "name": "glass_004",
+   "bytes": 8323,
+   "git_blob_sha1": "be13b1352eaaebec3280b1740ee97687601656aa",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "be13b1352eaaebec3280b1740ee97687601656aa"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glass_005.ogg",
+   "type": "sfx",
+   "name": "glass_005",
+   "bytes": 6206,
+   "git_blob_sha1": "c5f7b9ded3359776faefbb08a06b957ec738913c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c5f7b9ded3359776faefbb08a06b957ec738913c"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glass_006.ogg",
+   "type": "sfx",
+   "name": "glass_006",
+   "bytes": 6956,
+   "git_blob_sha1": "3a4cfa9b536e9c112a5c25e3ad485730092f37bc",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3a4cfa9b536e9c112a5c25e3ad485730092f37bc"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glitch_001.ogg",
+   "type": "sfx",
+   "name": "glitch_001",
+   "bytes": 5121,
+   "git_blob_sha1": "7f489a779a504685a9d6efe467c4dd0868fb317c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7f489a779a504685a9d6efe467c4dd0868fb317c"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glitch_002.ogg",
+   "type": "sfx",
+   "name": "glitch_002",
+   "bytes": 5473,
+   "git_blob_sha1": "79d824b9c498a4bb654bed1e3706becf5f4f97d2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "79d824b9c498a4bb654bed1e3706becf5f4f97d2"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glitch_003.ogg",
+   "type": "sfx",
+   "name": "glitch_003",
+   "bytes": 4915,
+   "git_blob_sha1": "e54b8d0b2b2939f31590f2b86525e8780bcab17d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e54b8d0b2b2939f31590f2b86525e8780bcab17d"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/glitch_004.ogg",
+   "type": "sfx",
+   "name": "glitch_004",
+   "bytes": 5225,
+   "git_blob_sha1": "8e4b42d61c190975ac870098c96a51a19f7c3727",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8e4b42d61c190975ac870098c96a51a19f7c3727"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/maximize_001.ogg",
+   "type": "sfx",
+   "name": "maximize_001",
+   "bytes": 12111,
+   "git_blob_sha1": "c0a359bd3f298731a4b29af5d2be4fb1e460aed2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c0a359bd3f298731a4b29af5d2be4fb1e460aed2"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/maximize_002.ogg",
+   "type": "sfx",
+   "name": "maximize_002",
+   "bytes": 9915,
+   "git_blob_sha1": "9284ec2eacc4421c6ac4d4c3fb23721550973511",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9284ec2eacc4421c6ac4d4c3fb23721550973511"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/maximize_003.ogg",
+   "type": "sfx",
+   "name": "maximize_003",
+   "bytes": 11748,
+   "git_blob_sha1": "3b65187239b99e18f8ac658358ff4da7e3539f2e",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3b65187239b99e18f8ac658358ff4da7e3539f2e"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/maximize_004.ogg",
+   "type": "sfx",
+   "name": "maximize_004",
+   "bytes": 17723,
+   "git_blob_sha1": "0250b1bb720ea7ea8c2c3f708466f9fb6d56a32b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0250b1bb720ea7ea8c2c3f708466f9fb6d56a32b"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/maximize_005.ogg",
+   "type": "sfx",
+   "name": "maximize_005",
+   "bytes": 20900,
+   "git_blob_sha1": "0d32c25504200f3e501dfef55e4dad68cf16286f",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0d32c25504200f3e501dfef55e4dad68cf16286f"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/maximize_006.ogg",
+   "type": "sfx",
+   "name": "maximize_006",
+   "bytes": 11618,
+   "git_blob_sha1": "7bac35d78c8e1fca5766433ffcf4f4873755a118",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7bac35d78c8e1fca5766433ffcf4f4873755a118"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/maximize_007.ogg",
+   "type": "sfx",
+   "name": "maximize_007",
+   "bytes": 8097,
+   "git_blob_sha1": "123a76c34835bd67551e9c02dbe7b122846d0368",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "123a76c34835bd67551e9c02dbe7b122846d0368"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/maximize_008.ogg",
+   "type": "sfx",
+   "name": "maximize_008",
+   "bytes": 9085,
+   "git_blob_sha1": "2ad6ab820920ec0a0591487764f71d85dbf4b123",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2ad6ab820920ec0a0591487764f71d85dbf4b123"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/maximize_009.ogg",
+   "type": "sfx",
+   "name": "maximize_009",
+   "bytes": 7650,
+   "git_blob_sha1": "ea3425b25e9a52ca3e6aeb61fe0a0d081c72cff8",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ea3425b25e9a52ca3e6aeb61fe0a0d081c72cff8"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/minimize_001.ogg",
+   "type": "sfx",
+   "name": "minimize_001",
+   "bytes": 11924,
+   "git_blob_sha1": "2fe8c891d3a8b2870a9ea6d9f6489b588cfee1ad",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2fe8c891d3a8b2870a9ea6d9f6489b588cfee1ad"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/minimize_002.ogg",
+   "type": "sfx",
+   "name": "minimize_002",
+   "bytes": 9441,
+   "git_blob_sha1": "fafffc4ab588bd0088bccce3608abbd5a9b9fd3b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fafffc4ab588bd0088bccce3608abbd5a9b9fd3b"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/minimize_003.ogg",
+   "type": "sfx",
+   "name": "minimize_003",
+   "bytes": 11739,
+   "git_blob_sha1": "af11951ca385851084fbfb2cd26062f0047d87de",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "af11951ca385851084fbfb2cd26062f0047d87de"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/minimize_004.ogg",
+   "type": "sfx",
+   "name": "minimize_004",
+   "bytes": 17099,
+   "git_blob_sha1": "76f64575e27605465a366f59743ce5b7cf74e920",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "76f64575e27605465a366f59743ce5b7cf74e920"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/minimize_005.ogg",
+   "type": "sfx",
+   "name": "minimize_005",
+   "bytes": 19501,
+   "git_blob_sha1": "8452c3beec91ca0cab0777fa93dfd064f78db112",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8452c3beec91ca0cab0777fa93dfd064f78db112"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/minimize_006.ogg",
+   "type": "sfx",
+   "name": "minimize_006",
+   "bytes": 11292,
+   "git_blob_sha1": "9f3cd0e972ccb66bfacedabfbad676eb9bf66a40",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9f3cd0e972ccb66bfacedabfbad676eb9bf66a40"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/minimize_007.ogg",
+   "type": "sfx",
+   "name": "minimize_007",
+   "bytes": 7677,
+   "git_blob_sha1": "d45a554fcfb8a1fdae26ba61a1d1bce53f84a759",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d45a554fcfb8a1fdae26ba61a1d1bce53f84a759"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/minimize_008.ogg",
+   "type": "sfx",
+   "name": "minimize_008",
+   "bytes": 9298,
+   "git_blob_sha1": "fe4df6d1cffdd7ec34e8ea86a974d508d817ca25",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fe4df6d1cffdd7ec34e8ea86a974d508d817ca25"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/minimize_009.ogg",
+   "type": "sfx",
+   "name": "minimize_009",
+   "bytes": 7665,
+   "git_blob_sha1": "f122bc5259d3137e5851b17bd116c57e1b1276c4",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f122bc5259d3137e5851b17bd116c57e1b1276c4"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/open_001.ogg",
+   "type": "sfx",
+   "name": "open_001",
+   "bytes": 9834,
+   "git_blob_sha1": "699b498488d18c97987680c723a7c289a2c9624a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "699b498488d18c97987680c723a7c289a2c9624a"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/open_002.ogg",
+   "type": "sfx",
+   "name": "open_002",
+   "bytes": 14975,
+   "git_blob_sha1": "ecb8887e47307e976f3dfe0c3773f2772afbdd25",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ecb8887e47307e976f3dfe0c3773f2772afbdd25"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/open_003.ogg",
+   "type": "sfx",
+   "name": "open_003",
+   "bytes": 15046,
+   "git_blob_sha1": "605354668722a26905adffbb57ceafdac5c44e88",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "605354668722a26905adffbb57ceafdac5c44e88"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/open_004.ogg",
+   "type": "sfx",
+   "name": "open_004",
+   "bytes": 15879,
+   "git_blob_sha1": "06291acc6935dae17bea5692d8b726bb9f516d83",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "06291acc6935dae17bea5692d8b726bb9f516d83"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/pluck_001.ogg",
+   "type": "sfx",
+   "name": "pluck_001",
+   "bytes": 6317,
+   "git_blob_sha1": "106118c380a40b890f51fde97bd9467f392cf037",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "106118c380a40b890f51fde97bd9467f392cf037"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/pluck_002.ogg",
+   "type": "sfx",
+   "name": "pluck_002",
+   "bytes": 6941,
+   "git_blob_sha1": "40e135d5187b1c8973e602b1d8bb9cc6827805ff",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "40e135d5187b1c8973e602b1d8bb9cc6827805ff"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/question_001.ogg",
+   "type": "sfx",
+   "name": "question_001",
+   "bytes": 11700,
+   "git_blob_sha1": "10697e40751f8f90349942d5ad26d750db951041",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "10697e40751f8f90349942d5ad26d750db951041"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/question_002.ogg",
+   "type": "sfx",
+   "name": "question_002",
+   "bytes": 9455,
+   "git_blob_sha1": "a39f6f2f190d0a3d2b852f02a08566b5bc2d8029",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a39f6f2f190d0a3d2b852f02a08566b5bc2d8029"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/question_003.ogg",
+   "type": "sfx",
+   "name": "question_003",
+   "bytes": 8233,
+   "git_blob_sha1": "bbb8b2edc2ce3858cad6daf4d484619fbb900abc",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bbb8b2edc2ce3858cad6daf4d484619fbb900abc"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/question_004.ogg",
+   "type": "sfx",
+   "name": "question_004",
+   "bytes": 9821,
+   "git_blob_sha1": "12697e5250a2879ea879a8125f42b5898afc1468",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "12697e5250a2879ea879a8125f42b5898afc1468"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scratch_001.ogg",
+   "type": "sfx",
+   "name": "scratch_001",
+   "bytes": 8989,
+   "git_blob_sha1": "dd76051259570d288bc80f0eda4ea63dcc841653",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dd76051259570d288bc80f0eda4ea63dcc841653"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scratch_002.ogg",
+   "type": "sfx",
+   "name": "scratch_002",
+   "bytes": 9319,
+   "git_blob_sha1": "88a46086c8225e2a1bfbc27bc363777d1c8a0f22",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "88a46086c8225e2a1bfbc27bc363777d1c8a0f22"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scratch_003.ogg",
+   "type": "sfx",
+   "name": "scratch_003",
+   "bytes": 8849,
+   "git_blob_sha1": "5815d116b24240dc3febe1160945953dc3c72046",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5815d116b24240dc3febe1160945953dc3c72046"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scratch_004.ogg",
+   "type": "sfx",
+   "name": "scratch_004",
+   "bytes": 16478,
+   "git_blob_sha1": "5324aeba2c62df7d9d8991e7f4bfce910cae7140",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5324aeba2c62df7d9d8991e7f4bfce910cae7140"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scratch_005.ogg",
+   "type": "sfx",
+   "name": "scratch_005",
+   "bytes": 15824,
+   "git_blob_sha1": "8e291d6fa6bfe4f3a890dc7b7860f3cc5c625094",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8e291d6fa6bfe4f3a890dc7b7860f3cc5c625094"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scroll_001.ogg",
+   "type": "sfx",
+   "name": "scroll_001",
+   "bytes": 21633,
+   "git_blob_sha1": "71c2d3ebaa288792d3b989590c12d39ec03840b4",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "71c2d3ebaa288792d3b989590c12d39ec03840b4"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scroll_002.ogg",
+   "type": "sfx",
+   "name": "scroll_002",
+   "bytes": 24628,
+   "git_blob_sha1": "4adac77b46326eb5a7a6aae246758042756829ca",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4adac77b46326eb5a7a6aae246758042756829ca"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scroll_003.ogg",
+   "type": "sfx",
+   "name": "scroll_003",
+   "bytes": 29488,
+   "git_blob_sha1": "52ad0a8c2e5eac8d87ea04c3cf97e595c5f1b8b9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "52ad0a8c2e5eac8d87ea04c3cf97e595c5f1b8b9"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scroll_004.ogg",
+   "type": "sfx",
+   "name": "scroll_004",
+   "bytes": 20348,
+   "git_blob_sha1": "9a31a2dd284e26a393689b5a712866ee15a3cf06",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9a31a2dd284e26a393689b5a712866ee15a3cf06"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/scroll_005.ogg",
+   "type": "sfx",
+   "name": "scroll_005",
+   "bytes": 20448,
+   "git_blob_sha1": "8811c75a0be76f2e053c7808503b964d33933c23",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8811c75a0be76f2e053c7808503b964d33933c23"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/select_001.ogg",
+   "type": "sfx",
+   "name": "select_001",
+   "bytes": 5468,
+   "git_blob_sha1": "0f81a639ca63328d5c065b27d4000cbabc22065d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0f81a639ca63328d5c065b27d4000cbabc22065d"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/select_002.ogg",
+   "type": "sfx",
+   "name": "select_002",
+   "bytes": 5463,
+   "git_blob_sha1": "97334e62f612ed75bf6a3a985c3bc48fc836e7e6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "97334e62f612ed75bf6a3a985c3bc48fc836e7e6"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/select_003.ogg",
+   "type": "sfx",
+   "name": "select_003",
+   "bytes": 6901,
+   "git_blob_sha1": "d4780ac774cb5d1446b9c62c19c961fa1ea8b0a3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d4780ac774cb5d1446b9c62c19c961fa1ea8b0a3"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/select_004.ogg",
+   "type": "sfx",
+   "name": "select_004",
+   "bytes": 6909,
+   "git_blob_sha1": "de0107df4a726236b725136da1dc432ba029d226",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "de0107df4a726236b725136da1dc432ba029d226"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/select_005.ogg",
+   "type": "sfx",
+   "name": "select_005",
+   "bytes": 6767,
+   "git_blob_sha1": "ce7302118debc0e8ff3724129866e9900fca1cd5",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ce7302118debc0e8ff3724129866e9900fca1cd5"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/select_006.ogg",
+   "type": "sfx",
+   "name": "select_006",
+   "bytes": 8101,
+   "git_blob_sha1": "9d1f587316923eee37f15002dc9620763b8587bb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9d1f587316923eee37f15002dc9620763b8587bb"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/select_007.ogg",
+   "type": "sfx",
+   "name": "select_007",
+   "bytes": 6580,
+   "git_blob_sha1": "7a56f33f38bf4f9b4767dfc3319a05f703aaf279",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7a56f33f38bf4f9b4767dfc3319a05f703aaf279"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/select_008.ogg",
+   "type": "sfx",
+   "name": "select_008",
+   "bytes": 6339,
+   "git_blob_sha1": "8e99411d668be407d93d7498818baf95766c3935",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8e99411d668be407d93d7498818baf95766c3935"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/switch_001.ogg",
+   "type": "sfx",
+   "name": "switch_001",
+   "bytes": 6753,
+   "git_blob_sha1": "8a0985174584fee1e0292985b3ac009ddc51ae18",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8a0985174584fee1e0292985b3ac009ddc51ae18"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/switch_002.ogg",
+   "type": "sfx",
+   "name": "switch_002",
+   "bytes": 7097,
+   "git_blob_sha1": "849bf7abb328909c041a80a3aefcc1949af94b42",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "849bf7abb328909c041a80a3aefcc1949af94b42"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/switch_003.ogg",
+   "type": "sfx",
+   "name": "switch_003",
+   "bytes": 9653,
+   "git_blob_sha1": "f5a24e7754ba6ecc34d41c4541e883d7243dd9c4",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f5a24e7754ba6ecc34d41c4541e883d7243dd9c4"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/switch_004.ogg",
+   "type": "sfx",
+   "name": "switch_004",
+   "bytes": 7248,
+   "git_blob_sha1": "a999dcc9a36114f2b6db92d890b527f0226bcb55",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a999dcc9a36114f2b6db92d890b527f0226bcb55"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/switch_005.ogg",
+   "type": "sfx",
+   "name": "switch_005",
+   "bytes": 7814,
+   "git_blob_sha1": "799e3277c0c8826589216ec5518801293e13d5d7",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "799e3277c0c8826589216ec5518801293e13d5d7"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/switch_006.ogg",
+   "type": "sfx",
+   "name": "switch_006",
+   "bytes": 7873,
+   "git_blob_sha1": "075a0f854d6a6a6f64373fb42effb66788af82e4",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "075a0f854d6a6a6f64373fb42effb66788af82e4"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/switch_007.ogg",
+   "type": "sfx",
+   "name": "switch_007",
+   "bytes": 7921,
+   "git_blob_sha1": "856a60d3e693f4d80eddc8ce6775e57e7bd78117",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "856a60d3e693f4d80eddc8ce6775e57e7bd78117"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/tick_001.ogg",
+   "type": "sfx",
+   "name": "tick_001",
+   "bytes": 4497,
+   "git_blob_sha1": "e5827a019cab63151000cc06e581c1ea53ef1e6a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e5827a019cab63151000cc06e581c1ea53ef1e6a"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/tick_002.ogg",
+   "type": "sfx",
+   "name": "tick_002",
+   "bytes": 4514,
+   "git_blob_sha1": "de74ba96dccf5f15e18febc6b7b832b782ee2189",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "de74ba96dccf5f15e18febc6b7b832b782ee2189"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/tick_004.ogg",
+   "type": "sfx",
+   "name": "tick_004",
+   "bytes": 5031,
+   "git_blob_sha1": "4c3a492c59809da1bddb68eabf7da4494b08b4b3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4c3a492c59809da1bddb68eabf7da4494b08b4b3"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/toggle_001.ogg",
+   "type": "sfx",
+   "name": "toggle_001",
+   "bytes": 7369,
+   "git_blob_sha1": "3848ea8734b7b84a80ea72a5a3522706db3314a2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3848ea8734b7b84a80ea72a5a3522706db3314a2"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/toggle_002.ogg",
+   "type": "sfx",
+   "name": "toggle_002",
+   "bytes": 8056,
+   "git_blob_sha1": "87ba2a450266cfabd5e7694e62b3a48767adaccb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "87ba2a450266cfabd5e7694e62b3a48767adaccb"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/toggle_003.ogg",
+   "type": "sfx",
+   "name": "toggle_003",
+   "bytes": 8654,
+   "git_blob_sha1": "ace9f8e0b4ca33d66971fbbb81298cda0d95e5e3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ace9f8e0b4ca33d66971fbbb81298cda0d95e5e3"
+   }
+  },
+  {
+   "path": "tools/sfx/kenney-interface-sounds/toggle_004.ogg",
+   "type": "sfx",
+   "name": "toggle_004",
+   "bytes": 6695,
+   "git_blob_sha1": "c744f1b5f856c29a2ecae8b58fa2f9bd37f8665c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "interface",
+    "kenney",
+    "sfx",
+    "sounds",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c744f1b5f856c29a2ecae8b58fa2f9bd37f8665c"
+   }
+  },
+  {
+   "path": "tools/sfx/librivox/spc277_april_pac_64kb.mp3",
+   "type": "sfx",
+   "name": "spc277_april_pac_64kb",
+   "bytes": 551193,
+   "git_blob_sha1": "b2f571b32abf38ea40118d62c883767aab3a2888",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "librivox",
+    "sfx",
+    "tools"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b2f571b32abf38ea40118d62c883767aab3a2888"
+   }
+  },
+  {
+   "path": "tools/sfx/proofs/wave16_soundbible_pull/soundbible-128-Metal-Gong.mp3",
+   "type": "sfx",
+   "name": "soundbible-128-Metal-Gong",
+   "bytes": 87030,
+   "git_blob_sha1": "477aeaa21102912f4dad2766cfca48137080c292",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "proofs",
+    "pull",
+    "sfx",
+    "soundbible",
+    "tools",
+    "wave16"
+   ],
+   "metrics": {
+    "git_blob_sha1": "477aeaa21102912f4dad2766cfca48137080c292"
+   }
+  },
+  {
+   "path": "tools/sfx/proofs/wave16_soundbible_pull/soundbible-1542-Air-Horn.mp3",
+   "type": "sfx",
+   "name": "soundbible-1542-Air-Horn",
+   "bytes": 42683,
+   "git_blob_sha1": "cc4b0241dc6e3e73405d093689e531c4ca29043b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "proofs",
+    "pull",
+    "sfx",
+    "soundbible",
+    "tools",
+    "wave16"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cc4b0241dc6e3e73405d093689e531c4ca29043b"
+   }
+  },
+  {
+   "path": "tools/sfx/proofs/wave16_soundbible_pull/soundbible-558-Ambulance.mp3",
+   "type": "sfx",
+   "name": "soundbible-558-Ambulance",
+   "bytes": 105743,
+   "git_blob_sha1": "7300dcf50ab0d51b4dc0fdb7272d6999db572d56",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "proofs",
+    "pull",
+    "sfx",
+    "soundbible",
+    "tools",
+    "wave16"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7300dcf50ab0d51b4dc0fdb7272d6999db572d56"
+   }
+  },
+  {
+   "path": "tools/video_pipeline/proofs/moviepy_test.mp4",
+   "type": "video",
+   "name": "moviepy_test",
+   "bytes": 10813,
+   "git_blob_sha1": "1025592db887ac1081c6de52a946dacd8b3f6e67",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "pipeline",
+    "proofs",
+    "tools",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1025592db887ac1081c6de52a946dacd8b3f6e67"
+   }
+  },
+  {
+   "path": "tools/voice/proofs/dac_roundtrip_COMPONENT_ONLY__NOT_TTS.wav",
+   "type": "sfx",
+   "name": "dac_roundtrip_COMPONENT_ONLY__NOT_TTS",
+   "bytes": 112684,
+   "git_blob_sha1": "ab7d3c8137cd19257ad348e204d43a25c4b74348",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "proofs",
+    "sfx",
+    "tools",
+    "voice"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ab7d3c8137cd19257ad348e204d43a25c4b74348"
+   }
+  },
+  {
+   "path": "tools/voice/sherpa-tts/proofs/sherpa_test.wav",
+   "type": "sfx",
+   "name": "sherpa_test",
+   "bytes": 169516,
+   "git_blob_sha1": "9e19cbce8fd1a2eaf1542d3192e5a5eb50171e95",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "proofs",
+    "sfx",
+    "sherpa",
+    "tools",
+    "tts",
+    "voice"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9e19cbce8fd1a2eaf1542d3192e5a5eb50171e95"
+   }
+  },
+  {
+   "path": "tools/wave18_laneC/proofs/wave18_dumb/proof.wav",
+   "type": "sfx",
+   "name": "proof",
+   "bytes": 2116844,
+   "git_blob_sha1": "4858ea7e43c3e99a263c4f2c3d0c1cbceb4cf1c4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "dumb",
+    "lanec",
+    "proofs",
+    "sfx",
+    "tools",
+    "wave18"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4858ea7e43c3e99a263c4f2c3d0c1cbceb4cf1c4"
+   }
+  },
+  {
+   "path": "tools/wave18_laneC/proofs/wave18_lsmash/remuxed.mp4",
+   "type": "video",
+   "name": "remuxed",
+   "bytes": 302956,
+   "git_blob_sha1": "c18c08fd8df1b1da04f4a2c97193b59f8fdf9b61",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "lanec",
+    "lsmash",
+    "proofs",
+    "tools",
+    "video",
+    "wave18"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c18c08fd8df1b1da04f4a2c97193b59f8fdf9b61"
+   }
+  },
+  {
+   "path": "tools/wave18_laneC/proofs/wave18_lsmash/src_captioned.mp4",
+   "type": "video",
+   "name": "src_captioned",
+   "bytes": 304334,
+   "git_blob_sha1": "6e036099599a16c588ce7793d7929de72b1efee2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "lanec",
+    "lsmash",
+    "proofs",
+    "tools",
+    "video",
+    "wave18"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6e036099599a16c588ce7793d7929de72b1efee2"
+   }
+  },
+  {
+   "path": "tools/wave20_lane_b/proofs/coldstream_guards_old_comrades_1917.mp3",
+   "type": "sfx",
+   "name": "coldstream_guards_old_comrades_1917",
+   "bytes": 6348750,
+   "git_blob_sha1": "f3fd755bcfac2ad1cc312489b916e163e319faac",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "lane",
+    "proofs",
+    "sfx",
+    "tools",
+    "wave20"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f3fd755bcfac2ad1cc312489b916e163e319faac"
+   }
+  },
+  {
+   "path": "tools/wave21_lane_c/proofs/kimi_ga_yo_1930_ToyamaArmyBand.ogg",
+   "type": "sfx",
+   "name": "kimi_ga_yo_1930_ToyamaArmyBand",
+   "bytes": 1470108,
+   "git_blob_sha1": "896835825c8137dfc9d7557d42446b24cec440a6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "lane",
+    "proofs",
+    "sfx",
+    "tools",
+    "wave21"
+   ],
+   "metrics": {
+    "git_blob_sha1": "896835825c8137dfc9d7557d42446b24cec440a6"
+   }
+  },
+  {
+   "path": "tools/wave27-lane-a/lane-a-openmpt-test.wav",
+   "type": "sfx",
+   "name": "lane-a-openmpt-test",
+   "bytes": 1493804,
+   "git_blob_sha1": "b232458b8846d9ffe479fc659bc9be3b9650906f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "lane",
+    "sfx",
+    "tools",
+    "wave27"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b232458b8846d9ffe479fc659bc9be3b9650906f"
+   }
+  }
+ ]
+}

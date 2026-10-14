@@ -1,0 +1,11 @@
+{
+ "repo": "theyard",
+ "ref": "HEAD",
+ "commit": "61d9c9ef8e6c564dccb18bc3a22f1d5044e242a9",
+ "generated_at": "2026-10-08T00:29:39-0400",
+ "default_license": "PROPRIETARY-TRIPPEDD",
+ "counts_by_type": {},
+ "lfs_patterns": [],
+ "note": "repo-original media contributed to the shared TRIPPEDD-Animation-Studio index; sha256 UNKNOWN until verified",
+ "assets": []
+}

@@ -1,0 +1,391 @@
+{
+ "description": "OpenGameArt vfx (CC0 search, verified per page)",
+ "items": [
+  {
+   "source": "oga",
+   "asset_id": "faq",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "explosion"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/faq"
+  },
+  {
+   "source": "oga",
+   "asset_id": "animated-explosions",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "explosion"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/animated-explosions"
+  },
+  {
+   "source": "oga",
+   "asset_id": "explosion-set-1-m484-games",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "explosion"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/explosion-set-1-m484-games"
+  },
+  {
+   "source": "oga",
+   "asset_id": "explosion-animations",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "explosion"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/explosion-animations"
+  },
+  {
+   "source": "oga",
+   "asset_id": "flare-item-variation-60x60-only",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "fire"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/flare-item-variation-60x60-only"
+  },
+  {
+   "source": "oga",
+   "asset_id": "space-shooter-redux",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "fire"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/space-shooter-redux"
+  },
+  {
+   "source": "oga",
+   "asset_id": "animated-particle-effects-2",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "fire"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/animated-particle-effects-2"
+  },
+  {
+   "source": "oga",
+   "asset_id": "particle-pack-80-sprites",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "smoke"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/particle-pack-80-sprites"
+  },
+  {
+   "source": "oga",
+   "asset_id": "smoke-particle-assets",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "smoke"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/smoke-particle-assets"
+  },
+  {
+   "source": "oga",
+   "asset_id": "items-and-elements",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "smoke"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/items-and-elements"
+  },
+  {
+   "source": "oga",
+   "asset_id": "foliage-pack-100x",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "spark"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/foliage-pack-100x"
+  },
+  {
+   "source": "oga",
+   "asset_id": "gothicvania-magic-pack-9",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "spark"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/gothicvania-magic-pack-9"
+  },
+  {
+   "source": "oga",
+   "asset_id": "radial-lightning-effect",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "spark"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/radial-lightning-effect"
+  },
+  {
+   "source": "oga",
+   "asset_id": "a-platformer-in-the-forest",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "magic",
+    "effect"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/a-platformer-in-the-forest"
+  },
+  {
+   "source": "oga",
+   "asset_id": "dungeon-crawl-32x32-tiles",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "magic",
+    "effect"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/dungeon-crawl-32x32-tiles"
+  },
+  {
+   "source": "oga",
+   "asset_id": "bullet-collection-2-m484-games",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "lightning"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/bullet-collection-2-m484-games"
+  },
+  {
+   "source": "oga",
+   "asset_id": "2d-spell-effects",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "lightning"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "source": "oga",
+   "asset_id": "spell-set",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "lightning"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/spell-set"
+  },
+  {
+   "source": "oga",
+   "asset_id": "16-toon-muzzle-flash",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "muzzle",
+    "flash"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/16-toon-muzzle-flash"
+  },
+  {
+   "source": "oga",
+   "asset_id": "2d-soldier-for-boneskeleton-animation",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "muzzle",
+    "flash"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/2d-soldier-for-boneskeleton-animation"
+  },
+  {
+   "source": "oga",
+   "asset_id": "gun-muzzle-flash-effects-fire-and-ion-and-melee",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "muzzle",
+    "flash"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "source": "oga",
+   "asset_id": "space-backgrounds-1",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "lens",
+    "flare"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/space-backgrounds-1"
+  },
+  {
+   "source": "oga",
+   "asset_id": "earth-impact-magic-effect",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "impact",
+    "effect"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/earth-impact-magic-effect"
+  },
+  {
+   "source": "oga",
+   "asset_id": "plasma-electric-effect-animations",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "impact",
+    "effect"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/plasma-electric-effect-animations"
+  },
+  {
+   "source": "oga",
+   "asset_id": "dust-animation",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "impact",
+    "effect"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/dust-animation"
+  },
+  {
+   "source": "oga",
+   "asset_id": "ui-pack",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "energy"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/ui-pack"
+  },
+  {
+   "source": "oga",
+   "asset_id": "the-field-of-the-floating-islands",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "dust"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/the-field-of-the-floating-islands"
+  },
+  {
+   "source": "oga",
+   "asset_id": "happyland-tileset",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "dust"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/happyland-tileset"
+  },
+  {
+   "source": "oga",
+   "asset_id": "planet-t-0",
+   "kind": "vfx",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "dust"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/planet-t-0"
+  }
+ ]
+}

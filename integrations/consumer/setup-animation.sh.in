@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# One-command setup: TRIPPEDD Animation Studio for @REPO@  (see tools/studio-pipeline/README.md)
+#   scripts/setup-animation.sh [--core|--all|--none]    default --core = only the CC0 assets the templates/example need
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$ROOT"
+STUDIO_URL="@URL@"
+STUDIO_COMMIT="@COMMIT@"
+MODE="@MODE@"            # submodule | config
+DEST="vendor/animation-studio"
+FETCH="${1:---core}"
+
+if [ "$MODE" = "submodule" ] && [ -f .gitmodules ] && grep -q "$DEST" .gitmodules; then
+  echo "[studio] initialising submodule $DEST"
+  git submodule update --init "$DEST"
+else
+  # config-only mode: pinned clone, excluded from git locally (never committed)
+  if [ ! -d "$DEST/.git" ] && [ ! -f "$DEST/.git" ]; then
+    echo "[studio] cloning $STUDIO_URL @ ${STUDIO_COMMIT:0:10} -> $DEST"
+    mkdir -p "$(dirname "$DEST")"
+    git clone --filter=blob:none "$STUDIO_URL" "$DEST"
+  fi
+  git -C "$DEST" fetch -q origin "$STUDIO_COMMIT" || true
+  git -C "$DEST" checkout -q "$STUDIO_COMMIT"
+  EXC="$(git rev-parse --git-path info/exclude)"
+  grep -qx "/$DEST/" "$EXC" 2>/dev/null || echo "/$DEST/" >> "$EXC"
+fi
+
+echo "[studio] python env + core assets ($FETCH)"
+bash "$DEST/scripts/setup.sh" "$FETCH"
+
+echo "[studio] refreshing this repo's asset index"
+"$DEST/.venv/bin/python" "$DEST/tools/build_repo_index.py" "$ROOT" --repo "@REPO@" --out "$ROOT/tools/studio-pipeline/repo_assets.json" || echo "[studio] WARN: index refresh failed (kept committed index)"
+
+for spec in tools/studio-pipeline/shots/*.yaml; do
+  echo "[studio] validating $spec"
+  bash tools/studio-pipeline/studio.sh validate "$spec" || echo "[studio] WARN: $spec has unresolved refs (see above)"
+done
+echo "[studio] ready: bash tools/studio-pipeline/studio.sh render tools/studio-pipeline/shots/<spec>.yaml --preview"

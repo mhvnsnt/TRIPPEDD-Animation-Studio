@@ -1,0 +1,938 @@
+{
+ "repo": "Forge3D",
+ "ref": "HEAD",
+ "commit": "8d49dd4eac7356ba9886e39b3a42679c6a98df25",
+ "generated_at": "2026-10-08T00:29:41-0400",
+ "default_license": "PROPRIETARY-TRIPPEDD",
+ "counts_by_type": {
+  "hdri": 1,
+  "stage": 44,
+  "model": 3
+ },
+ "lfs_patterns": [],
+ "note": "repo-original media contributed to the shared TRIPPEDD-Animation-Studio index; sha256 UNKNOWN until verified",
+ "assets": [
+  {
+   "path": "assets/cc0/studio_small_09/studio_small_09_1k.hdr",
+   "type": "hdri",
+   "name": "studio_small_09_1k",
+   "bytes": 1615248,
+   "git_blob_sha1": "e9a2d2272ceee33041dbfefaff72f510d86a164c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "cc0",
+    "hdri",
+    "small",
+    "studio"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e9a2d2272ceee33041dbfefaff72f510d86a164c"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/bannon_15bone.58bone.glb",
+   "type": "stage",
+   "name": "bannon_15bone.58bone",
+   "bytes": 1036524,
+   "git_blob_sha1": "af40f5829a9e6c840c94030c25c87e46261579bb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "af40f5829a9e6c840c94030c25c87e46261579bb"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/bannon_15bone.glb",
+   "type": "stage",
+   "name": "bannon_15bone",
+   "bytes": 1022884,
+   "git_blob_sha1": "75f8f303f0a77ca8c154134427fe679aa9d4c911",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "75f8f303f0a77ca8c154134427fe679aa9d4c911"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/bannon_morph_bulk.glb",
+   "type": "stage",
+   "name": "bannon_morph_bulk",
+   "bytes": 1796332,
+   "git_blob_sha1": "8cd6178fef95862d0282b373eefb0698758d2790",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8cd6178fef95862d0282b373eefb0698758d2790"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/blender/bannon_muscular_clean.glb",
+   "type": "stage",
+   "name": "bannon_muscular_clean",
+   "bytes": 652812,
+   "git_blob_sha1": "42e5debb80f6984de70581da158f7e52e5c57e37",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "blender",
+    "docs",
+    "evidence",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "42e5debb80f6984de70581da158f7e52e5c57e37"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/gnm/gnm_head_id21_neutral.glb",
+   "type": "stage",
+   "name": "gnm_head_id21_neutral",
+   "bytes": 781720,
+   "git_blob_sha1": "893a6e841c49ee300f4475197cdd0aafc61fbf81",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "gnm",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "893a6e841c49ee300f4475197cdd0aafc61fbf81"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/gnm/gnm_head_id3_blink.glb",
+   "type": "stage",
+   "name": "gnm_head_id3_blink",
+   "bytes": 781720,
+   "git_blob_sha1": "6ddea5eadce9c9d56f7e9ebfa7a3ee3793a237f5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "gnm",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6ddea5eadce9c9d56f7e9ebfa7a3ee3793a237f5"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/gnm/gnm_head_id3_jaw_open.glb",
+   "type": "stage",
+   "name": "gnm_head_id3_jaw_open",
+   "bytes": 781720,
+   "git_blob_sha1": "1d57541ce57fedb15d7a739ac0bc820ec55fe137",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "gnm",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1d57541ce57fedb15d7a739ac0bc820ec55fe137"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/gnm/gnm_head_id3_neutral.glb",
+   "type": "stage",
+   "name": "gnm_head_id3_neutral",
+   "bytes": 781720,
+   "git_blob_sha1": "03fb8d2d18587783719ce5dc1ea09d8b603df6c9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "gnm",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "03fb8d2d18587783719ce5dc1ea09d8b603df6c9"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/gnm/gnm_head_id3_smile.glb",
+   "type": "stage",
+   "name": "gnm_head_id3_smile",
+   "bytes": 781720,
+   "git_blob_sha1": "d76d13c57beb6b8bed7647a2fb76fd8b75489b38",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "gnm",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d76d13c57beb6b8bed7647a2fb76fd8b75489b38"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/gnm/gnm_head_id7_neutral.glb",
+   "type": "stage",
+   "name": "gnm_head_id7_neutral",
+   "bytes": 781720,
+   "git_blob_sha1": "b80cf603ca6b6cf6e60f6c94991f68123ce70c81",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "gnm",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b80cf603ca6b6cf6e60f6c94991f68123ce70c81"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/grunt-batch/grunt_onyx.glb",
+   "type": "stage",
+   "name": "grunt_onyx",
+   "bytes": 4295932,
+   "git_blob_sha1": "6212ee6458b760b1c08242558215c4150a5db8e9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "batch",
+    "docs",
+    "evidence",
+    "grunt",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6212ee6458b760b1c08242558215c4150a5db8e9"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/lod/trellis-concept1_LOD0.glb",
+   "type": "stage",
+   "name": "trellis-concept1_LOD0",
+   "bytes": 4149572,
+   "git_blob_sha1": "0a982963792d1013315a51dd370b37493b706798",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "lod",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0a982963792d1013315a51dd370b37493b706798"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/lod/trellis-concept1_LOD1.glb",
+   "type": "stage",
+   "name": "trellis-concept1_LOD1",
+   "bytes": 2500976,
+   "git_blob_sha1": "639515836fb19983dfe0de5c3b06b17aac62a78f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "lod",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "639515836fb19983dfe0de5c3b06b17aac62a78f"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/lod/trellis-concept1_LOD2.glb",
+   "type": "stage",
+   "name": "trellis-concept1_LOD2",
+   "bytes": 1941532,
+   "git_blob_sha1": "bd03ff90c27a0ffed4133f78de11c41a421f53b0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "lod",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bd03ff90c27a0ffed4133f78de11c41a421f53b0"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/materials/trellis-concept1.mat-cotton_jersey-pbr-overlay.glb",
+   "type": "stage",
+   "name": "trellis-concept1.mat-cotton_jersey-pbr-overlay",
+   "bytes": 6964092,
+   "git_blob_sha1": "33e0c0eedc84ba45b74440d4e63b99a1ff2498d9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "materials",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "33e0c0eedc84ba45b74440d4e63b99a1ff2498d9"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/normalmap/trellis-concept1.normalmap.glb",
+   "type": "stage",
+   "name": "trellis-concept1.normalmap",
+   "bytes": 4902748,
+   "git_blob_sha1": "ba28a64384e0489c69104302ffe8d8614cc0d836",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "normalmap",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ba28a64384e0489c69104302ffe8d8614cc0d836"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/normalmap/trellis2-concept2-high.normalmap.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.normalmap",
+   "bytes": 4976440,
+   "git_blob_sha1": "7456c95430c9654d766235b8045aafe43d69dcdb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "normalmap",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7456c95430c9654d766235b8045aafe43d69dcdb"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/pose/bannon_58bone_singlebody.glb",
+   "type": "stage",
+   "name": "bannon_58bone_singlebody",
+   "bytes": 398316,
+   "git_blob_sha1": "ff7a31dc7c3e3868e72081523b072f3bc3bb550f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "pose",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ff7a31dc7c3e3868e72081523b072f3bc3bb550f"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/pose/pose_TAUNT_CROWD.glb",
+   "type": "stage",
+   "name": "pose_TAUNT_CROWD",
+   "bytes": 407152,
+   "git_blob_sha1": "7483ac86c323aac79446282da65e768cb3015ac2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "pose",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7483ac86c323aac79446282da65e768cb3015ac2"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/quality100/mq_bakes/trellis2-concept2-high.mq.xatlas.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.mq.xatlas",
+   "bytes": 4971104,
+   "git_blob_sha1": "6985438f3909dae93d76c4809becb98888aa1ef4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "bakes",
+    "docs",
+    "evidence",
+    "mq",
+    "quality100",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6985438f3909dae93d76c4809becb98888aa1ef4"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/quality100/trellis2-concept2-high.ao.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.ao",
+   "bytes": 4968160,
+   "git_blob_sha1": "ffcb8dafb789907eb1c0d8ce21bf4cedc3e9fbb6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "quality100",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ffcb8dafb789907eb1c0d8ce21bf4cedc3e9fbb6"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/quality100/trellis2-concept2-high.detail.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.detail",
+   "bytes": 4856988,
+   "git_blob_sha1": "f0bcc379ff1db389942bb257600668a6ba18c502",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "quality100",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f0bcc379ff1db389942bb257600668a6ba18c502"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/quality100/trellis2-concept2-high.displace.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.displace",
+   "bytes": 5525872,
+   "git_blob_sha1": "22433581595e26262842992991c26d9812602971",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "quality100",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "22433581595e26262842992991c26d9812602971"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/quality100/trellis2-concept2-high.im.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.im",
+   "bytes": 5123920,
+   "git_blob_sha1": "a38521c5931f0ac7399edb017f67296c93629c26",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "quality100",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a38521c5931f0ac7399edb017f67296c93629c26"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/quality100/trellis2-concept2-high.im.obj",
+   "type": "stage",
+   "name": "trellis2-concept2-high.im",
+   "bytes": 8917036,
+   "git_blob_sha1": "b0ec529f1ab73a10947e4ebfd4d3b982af3e5341",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "quality100",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b0ec529f1ab73a10947e4ebfd4d3b982af3e5341"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/quality100/trellis2-concept2-high.mikkt.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.mikkt",
+   "bytes": 5047352,
+   "git_blob_sha1": "22b7138f6139b1ff31bb96507fc0752679b10382",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "quality100",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "22b7138f6139b1ff31bb96507fc0752679b10382"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/quality100/trellis2-concept2-high.mq.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.mq",
+   "bytes": 1950692,
+   "git_blob_sha1": "96404c0ef59b5c19dce3b11874b822f3509a9c43",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "quality100",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "96404c0ef59b5c19dce3b11874b822f3509a9c43"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/quality100/trellis2-concept2-high.xatlas.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.xatlas",
+   "bytes": 7608012,
+   "git_blob_sha1": "3a6142a0d588848df75badc2cb6e3b8ffa965051",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "quality100",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3a6142a0d588848df75badc2cb6e3b8ffa965051"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/remesh-confirm/trellis-concept1.remesh-cleanup.glb",
+   "type": "stage",
+   "name": "trellis-concept1.remesh-cleanup",
+   "bytes": 3571240,
+   "git_blob_sha1": "f098c4e89262e2901419f300074766c35d73688b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "confirm",
+    "docs",
+    "evidence",
+    "remesh",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f098c4e89262e2901419f300074766c35d73688b"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/remesh-confirm/trellis-concept1.remesh-voxel.glb",
+   "type": "stage",
+   "name": "trellis-concept1.remesh-voxel",
+   "bytes": 1378016,
+   "git_blob_sha1": "56839d7c5833f3980a53492359a3f0156eeb95d4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "confirm",
+    "docs",
+    "evidence",
+    "remesh",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "56839d7c5833f3980a53492359a3f0156eeb95d4"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/remesh/trellis2-concept2-high.quad.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.quad",
+   "bytes": 4356264,
+   "git_blob_sha1": "2f2e9062b8befa784f82f16befc428ee1048a590",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "remesh",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2f2e9062b8befa784f82f16befc428ee1048a590"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/remesh/trellis2-concept2-high.remesh-cleanup.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.remesh-cleanup",
+   "bytes": 3563032,
+   "git_blob_sha1": "a8900279b1afc0c7e7ef1c945b0b84f9526dd2cb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "remesh",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a8900279b1afc0c7e7ef1c945b0b84f9526dd2cb"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/remesh/trellis2-concept2-high.remesh-voxel.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.remesh-voxel",
+   "bytes": 1493048,
+   "git_blob_sha1": "3c43f88a29824c631bc558e01b5a2686010f83b6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "remesh",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3c43f88a29824c631bc558e01b5a2686010f83b6"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/remesh/trellis2-concept2-high.remesh-watertight.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.remesh-watertight",
+   "bytes": 3113516,
+   "git_blob_sha1": "d37fc701cd184daf5ac44cb21e0c56be7385e05a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "remesh",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d37fc701cd184daf5ac44cb21e0c56be7385e05a"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/remesh/trellis2-concept2-high.remesh-watertight.quad.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.remesh-watertight.quad",
+   "bytes": 11065288,
+   "git_blob_sha1": "6fd1adbecdbbfd5cf7b1b50ebdb4bc5f0585bbe9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "remesh",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6fd1adbecdbbfd5cf7b1b50ebdb4bc5f0585bbe9"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/retexture/trellis2-concept2-high.retexture.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.retexture",
+   "bytes": 3777424,
+   "git_blob_sha1": "8171f2913d6e0ddcead665dfc540f3a13767116a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "retexture",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8171f2913d6e0ddcead665dfc540f3a13767116a"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/shapekeys/trellis_morphs.glb",
+   "type": "stage",
+   "name": "trellis_morphs",
+   "bytes": 6402288,
+   "git_blob_sha1": "bcf1170432b395be77ef45c17075d8807755c40f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "shapekeys",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bcf1170432b395be77ef45c17075d8807755c40f"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/speckle/trellis2-concept2-high.despeckle.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.despeckle",
+   "bytes": 4913288,
+   "git_blob_sha1": "83fc4dae6fd227a8650c29a81cbaba9ddf2bb7cd",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "speckle",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "83fc4dae6fd227a8650c29a81cbaba9ddf2bb7cd"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/trellis-first/trellis-concept1.glb",
+   "type": "stage",
+   "name": "trellis-concept1",
+   "bytes": 4149572,
+   "git_blob_sha1": "0a982963792d1013315a51dd370b37493b706798",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "first",
+    "stage",
+    "trellis"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0a982963792d1013315a51dd370b37493b706798"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/trellis2-full/trellis2-concept1-high.glb",
+   "type": "stage",
+   "name": "trellis2-concept1-high",
+   "bytes": 4206312,
+   "git_blob_sha1": "4c8e887402d04be975c62b8d231abd8db35454e2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "full",
+    "stage",
+    "trellis2"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4c8e887402d04be975c62b8d231abd8db35454e2"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/trellis2-full/trellis2-concept2-high.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high",
+   "bytes": 4090948,
+   "git_blob_sha1": "928fd3623ee7f4bf4c5e843e63ab0079a8f39272",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "full",
+    "stage",
+    "trellis2"
+   ],
+   "metrics": {
+    "git_blob_sha1": "928fd3623ee7f4bf4c5e843e63ab0079a8f39272"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/upscale/trellis-concept1.tex-esrgan2x.glb",
+   "type": "stage",
+   "name": "trellis-concept1.tex-esrgan2x",
+   "bytes": 6786576,
+   "git_blob_sha1": "5c559dec311696cec2c839747eb916927066ebdb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "stage",
+    "upscale"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5c559dec311696cec2c839747eb916927066ebdb"
+   }
+  },
+  {
+   "path": "docs/stage-evidence/upscale2/trellis2-concept2-high.tex-esrgan2x.glb",
+   "type": "stage",
+   "name": "trellis2-concept2-high.tex-esrgan2x",
+   "bytes": 6671940,
+   "git_blob_sha1": "cdeb3edeb96aa119a618b4df0b114d0925c2e652",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "docs",
+    "evidence",
+    "stage",
+    "upscale2"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cdeb3edeb96aa119a618b4df0b114d0925c2e652"
+   }
+  },
+  {
+   "path": "runs/assets/cc0/Wood096/Wood096_1K-JPG.blend",
+   "type": "stage",
+   "name": "Wood096_1K-JPG",
+   "bytes": 1313553,
+   "git_blob_sha1": "8c10cdb2401aa0ac0d7f92e6060ef13cc363c258",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "cc0",
+    "runs",
+    "stage",
+    "wood096"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8c10cdb2401aa0ac0d7f92e6060ef13cc363c258"
+   }
+  },
+  {
+   "path": "runs/ram-proof/proof1/triposr-concept1.glb",
+   "type": "model",
+   "name": "triposr-concept1",
+   "bytes": 2039440,
+   "git_blob_sha1": "1678232f99c1f4dbe1a6748419bcdb69fcad1de1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "model",
+    "proof",
+    "proof1",
+    "ram",
+    "runs"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1678232f99c1f4dbe1a6748419bcdb69fcad1de1"
+   }
+  },
+  {
+   "path": "runs/ram-proof/proof2/triposr-concept2.glb",
+   "type": "model",
+   "name": "triposr-concept2",
+   "bytes": 1131988,
+   "git_blob_sha1": "609de915ac29653e9df1003a1b4af388d2aa2797",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "model",
+    "proof",
+    "proof2",
+    "ram",
+    "runs"
+   ],
+   "metrics": {
+    "git_blob_sha1": "609de915ac29653e9df1003a1b4af388d2aa2797"
+   }
+  },
+  {
+   "path": "runs/ram-proof/proof3/triposr-concept1.glb",
+   "type": "model",
+   "name": "triposr-concept1",
+   "bytes": 1092640,
+   "git_blob_sha1": "0bbea791818a0fc5303561a4636324b8783a51f2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "model",
+    "proof",
+    "proof3",
+    "ram",
+    "runs"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0bbea791818a0fc5303561a4636324b8783a51f2"
+   }
+  }
+ ]
+}

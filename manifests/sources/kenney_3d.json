@@ -1,0 +1,582 @@
+{
+ "description": "Kenney 3D packs (GLB/glTF subset kept); CC0",
+ "items": [
+  {
+   "source": "kenney",
+   "asset_id": "city-kit-suburban",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "city",
+    "suburban",
+    "houses"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "city-kit-industrial",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "city",
+    "industrial",
+    "factory"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/city-kit-industrial"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "city-kit-commercial",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "city",
+    "commercial",
+    "skyscraper"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/city-kit-commercial"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "retro-urban-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "city",
+    "urban",
+    "retro",
+    "street"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/retro-urban-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "space-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "space",
+    "sci-fi"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/space-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "space-station-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "space",
+    "sci-fi",
+    "interior"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/space-station-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "castle-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "castle",
+    "medieval"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/castle-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "pirate-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "pirate",
+    "ship",
+    "tropical"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/pirate-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "graveyard-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "graveyard",
+    "halloween",
+    "horror"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/graveyard-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "holiday-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "holiday",
+    "christmas"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/holiday-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "food-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "food",
+    "props"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/food-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "survival-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "survival",
+    "camp",
+    "props"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/survival-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "platformer-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "platformer",
+    "game"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/platformer-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "fantasy-town-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "fantasy",
+    "town",
+    "medieval"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/fantasy-town-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "mini-dungeon",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "dungeon"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/mini-dungeon"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "racing-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "racing",
+    "track",
+    "cars"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/racing-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "train-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "train",
+    "rail"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/train-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "watercraft-pack",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "boats",
+    "water"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/watercraft-pack"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "blaster-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "weapons",
+    "sci-fi"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/blaster-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "prototype-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "prototype",
+    "blockout"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/prototype-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "conveyor-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "factory",
+    "industrial"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/conveyor-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "mini-arena",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "arena",
+    "fight"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/mini-arena"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "mini-market",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "market",
+    "shop",
+    "interior"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/mini-market"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "building-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "buildings",
+    "modular"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/building-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "modular-buildings",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "buildings",
+    "modular",
+    "city"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/modular-buildings"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "tower-defense-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "tower",
+    "game"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/tower-defense-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "minigolf-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "minigolf"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/minigolf-kit"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "animated-characters-1",
+   "kind": "pack",
+   "group": "characters",
+   "keep": null,
+   "tags": [
+    "character",
+    "rigged",
+    "humanoid"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/animated-characters-1"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "animated-characters-2",
+   "kind": "pack",
+   "group": "characters",
+   "keep": null,
+   "tags": [
+    "character",
+    "rigged",
+    "humanoid"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/animated-characters-2"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "animated-characters-3",
+   "kind": "pack",
+   "group": "characters",
+   "keep": null,
+   "tags": [
+    "character",
+    "rigged",
+    "humanoid"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/animated-characters-3"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "blocky-characters",
+   "kind": "pack",
+   "group": "characters",
+   "keep": null,
+   "tags": [
+    "character",
+    "rigged",
+    "blocky"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/blocky-characters"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "mini-characters-1",
+   "kind": "pack",
+   "group": "characters",
+   "keep": null,
+   "tags": [
+    "character",
+    "rigged",
+    "mini"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/mini-characters-1"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "weapon-pack",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(GLB format/|GLTF format/.*\\.(gltf|bin|png)$|Textures/|colormap|License|Preview\\.png$|Overview\\.html$)",
+   "tags": [
+    "weapons",
+    "props"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "kenney.nl asset page License: Creative Commons CC0 + License.txt in archive",
+   "source_url": "https://kenney.nl/assets/weapon-pack"
+  }
+ ]
+}

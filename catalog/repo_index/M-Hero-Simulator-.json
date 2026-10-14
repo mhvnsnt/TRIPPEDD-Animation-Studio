@@ -1,0 +1,32 @@
+{
+ "repo": "M-Hero-Simulator-",
+ "ref": "HEAD",
+ "commit": "cd1931dbf928f3cde5f027b45f01cfc7b6f260f0",
+ "generated_at": "2026-10-08T00:29:43-0400",
+ "default_license": "PROPRIETARY-TRIPPEDD",
+ "counts_by_type": {
+  "character": 1
+ },
+ "lfs_patterns": [],
+ "note": "repo-original media contributed to the shared TRIPPEDD-Animation-Studio index; sha256 UNKNOWN until verified",
+ "assets": [
+  {
+   "path": "public/models/RobotExpressive.glb",
+   "type": "character",
+   "name": "RobotExpressive",
+   "bytes": 463988,
+   "git_blob_sha1": "6fec9cfb4b41cb319c70d38cf86965aba5630964",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6fec9cfb4b41cb319c70d38cf86965aba5630964"
+   }
+  }
+ ]
+}

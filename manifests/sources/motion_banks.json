@@ -1,0 +1,126 @@
+{
+ "description": "Motion banks already staged on the studio box (skip_if_exists) - re-pullable on any other machine",
+ "items": [
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "universal-animation-library",
+   "kind": "pack",
+   "group": "motion",
+   "upload_match": "standard",
+   "keep": "(\\.glb$|License|README)",
+   "tags": [
+    "animation",
+    "ual",
+    "humanoid"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch asset license CC0; archive License.txt",
+   "source_url": "https://quaternius.itch.io/universal-animation-library",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/quaternius-ual-1"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "universal-animation-library-2",
+   "kind": "pack",
+   "group": "motion",
+   "upload_match": "standard",
+   "keep": "(\\.glb$|License|README)",
+   "tags": [
+    "animation",
+    "ual",
+    "humanoid"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "archive License.txt CC0",
+   "source_url": "https://quaternius.itch.io/universal-animation-library-2",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/quaternius-ual-2"
+  },
+  {
+   "source": "itch",
+   "author": "kaylousberg",
+   "asset_id": "kaykit-character-animations",
+   "kind": "pack",
+   "group": "motion",
+   "upload_match": "free",
+   "keep": "(\\.glb$|License)",
+   "tags": [
+    "animation",
+    "kaykit"
+   ],
+   "authors": [
+    "Kay Lousberg"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch asset license CC0",
+   "source_url": "https://kaylousberg.itch.io/kaykit-character-animations",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/kaykit-character-animations"
+  },
+  {
+   "source": "itch",
+   "author": "kaylousberg",
+   "asset_id": "kaykit-adventurers",
+   "kind": "pack",
+   "group": "characters",
+   "upload_match": "free",
+   "keep": "(\\.glb$|\\.png$|License)",
+   "tags": [
+    "character",
+    "kaykit",
+    "rigged"
+   ],
+   "authors": [
+    "Kay Lousberg"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch asset license CC0",
+   "source_url": "https://kaylousberg.itch.io/kaykit-adventurers",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/kaykit-adventurers"
+  },
+  {
+   "source": "github",
+   "asset_id": "mesh2motion-app",
+   "repo": "Mesh2Motion/mesh2motion-app",
+   "kind": "pack",
+   "group": "motion",
+   "keep": "(static/animations/human-[^/]*\\.glb$|static/models/model-human\\.glb$|LICENSE-)",
+   "tags": [
+    "animation",
+    "mesh2motion"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "LICENSE-CC0.MD (art); code MIT not used",
+   "source_url": "https://github.com/Mesh2Motion/mesh2motion-app",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/mesh2motion"
+  },
+  {
+   "source": "url",
+   "asset_id": "100style",
+   "url": "https://zenodo.org/records/8127870/files/100STYLE.zip?download=1",
+   "filename": "100STYLE.zip",
+   "unzip": true,
+   "keep": "\\.(bvh|csv)$",
+   "kind": "mocap",
+   "group": "motion",
+   "tags": [
+    "mocap",
+    "100style",
+    "locomotion",
+    "style"
+   ],
+   "license": "CC-BY-4.0",
+   "attribution": "The 100STYLE Dataset - Ian Mason, Sebastian Starke, Taku Komura (2022), CC BY 4.0",
+   "license_evidence": "Zenodo record 8127870 rights: cc-by-4.0",
+   "source_url": "https://zenodo.org/records/8127870",
+   "optional": true,
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/100style"
+  }
+ ]
+}

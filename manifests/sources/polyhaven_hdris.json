@@ -1,0 +1,2934 @@
+{
+ "description": "Poly Haven hdris curated set (2k); CC0",
+ "items": [
+  {
+   "source": "polyhaven",
+   "asset_id": "moonless_golf",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Moonless Golf",
+   "tags": [
+    "artificial light",
+    "clear",
+    "field",
+    "golf",
+    "grass",
+    "medium contrast",
+    "milky way",
+    "natural light",
+    "nature",
+    "night",
+    "outdoor",
+    "skies",
+    "stars"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/moonless_golf"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "satara_night",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Satara Night",
+   "tags": [
+    "artificial light",
+    "clear",
+    "galaxy",
+    "high contrast",
+    "hut",
+    "lamp",
+    "milky way",
+    "nature",
+    "night",
+    "outdoor",
+    "skies",
+    "stars",
+    "tree"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/satara_night"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "kloppenheim_02",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Kloppenheim 02",
+   "tags": [
+    "clear",
+    "dark",
+    "galaxy",
+    "high contrast",
+    "moon",
+    "natural light",
+    "nature",
+    "night",
+    "outdoor",
+    "skies",
+    "stars"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/kloppenheim_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "shanghai_bund",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Shanghai Bund",
+   "tags": [
+    "architecture",
+    "artificial light",
+    "balcony",
+    "building",
+    "china",
+    "city",
+    "high contrast",
+    "neon",
+    "night",
+    "outdoor",
+    "partly cloudy",
+    "promenade",
+    "shanghai",
+    "skyline",
+    "skyscraper",
+    "square",
+    "street",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/shanghai_bund"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "rogland_clear_night",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Rogland Clear Night",
+   "tags": [
+    "arid",
+    "astronomy",
+    "clear",
+    "collection: namaqualand",
+    "dark",
+    "desert",
+    "galaxy",
+    "low contrast",
+    "milky way",
+    "natural light",
+    "nature",
+    "night",
+    "outdoor",
+    "rocky",
+    "skies",
+    "stars"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/rogland_clear_night"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "preller_drive",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Preller Drive",
+   "tags": [
+    "artificial light",
+    "high contrast",
+    "house",
+    "long grass",
+    "nature",
+    "night",
+    "outdoor",
+    "partly cloudy",
+    "power line",
+    "stars",
+    "street light",
+    "tree",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/preller_drive"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "fireplace",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Fireplace",
+   "tags": [
+    "artificial light",
+    "couch",
+    "fire",
+    "high contrast",
+    "indoor",
+    "lounge",
+    "night",
+    "room",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/fireplace"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "christmas_photo_studio_01",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Christmas Photo Studio 01",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "blanket",
+    "book",
+    "christmas",
+    "couch",
+    "high contrast",
+    "indoor",
+    "ladder",
+    "night",
+    "sofa",
+    "step",
+    "studio",
+    "tree",
+    "urban",
+    "wood"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/christmas_photo_studio_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "hansaplatz",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Hansaplatz",
+   "tags": [
+    "artificial light",
+    "building",
+    "city",
+    "clear",
+    "district",
+    "high contrast",
+    "night",
+    "outdoor",
+    "police",
+    "shop",
+    "tree",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/hansaplatz"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "solitude_night",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Solitude Night",
+   "tags": [
+    "architecture",
+    "artificial light",
+    "field",
+    "grass",
+    "high contrast",
+    "moon",
+    "natural light",
+    "night",
+    "outdoor",
+    "partly cloudy",
+    "urban"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/solitude_night"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "neuer_zollhof",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Neuer Zollhof",
+   "tags": [
+    "architecture",
+    "artificial light",
+    "building",
+    "city",
+    "europe",
+    "high contrast",
+    "lamp",
+    "night",
+    "outdoor",
+    "partly cloudy",
+    "square",
+    "street",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/neuer_zollhof"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "clarens_night_02",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Clarens Night 02",
+   "tags": [
+    "grass",
+    "high contrast",
+    "hilltop",
+    "lookout",
+    "milky way",
+    "moon",
+    "mountain",
+    "natural light",
+    "nature",
+    "night",
+    "outdoor",
+    "partly cloudy",
+    "shrub",
+    "skies",
+    "stars",
+    "valley"
+   ],
+   "authors": [
+    "Dimitrios Savva",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/clarens_night_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "pond_bridge_night",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Pond Bridge Night",
+   "tags": [
+    "artificial light",
+    "bridge",
+    "forest",
+    "low contrast",
+    "natural light",
+    "nature",
+    "night",
+    "outdoor",
+    "partly cloudy",
+    "path",
+    "pond",
+    "statue",
+    "street light",
+    "tree",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/pond_bridge_night"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "vignaioli_night",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Vignaioli Night",
+   "tags": [
+    "architecture",
+    "artificial light",
+    "backplates",
+    "building",
+    "city",
+    "europe",
+    "high contrast",
+    "lamp",
+    "night",
+    "outdoor",
+    "partly cloudy",
+    "rain",
+    "square",
+    "street",
+    "town",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/vignaioli_night"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "cobblestone_street_night",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Cobblestone Street Night",
+   "tags": [
+    "alley",
+    "artificial light",
+    "car",
+    "city",
+    "clear",
+    "cobblestone",
+    "dark",
+    "europe",
+    "germany",
+    "high contrast",
+    "lamp",
+    "narrow",
+    "night",
+    "outdoor",
+    "pavement",
+    "road",
+    "street",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal",
+    "Jenelle van Heerden"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/cobblestone_street_night"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "kloppenheim_02_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Kloppenheim 02 (Pure Sky)",
+   "tags": [
+    "clear",
+    "high contrast",
+    "natural light",
+    "nature",
+    "night",
+    "outdoor",
+    "pure skies",
+    "skies"
+   ],
+   "authors": [
+    "Greg Zaal",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/kloppenheim_02_puresky"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "christmas_photo_studio_04",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Christmas Photo Studio 04",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "christmas",
+    "couch",
+    "curtain",
+    "fluorescent",
+    "indoor",
+    "low contrast",
+    "night",
+    "photo",
+    "presents",
+    "shoot",
+    "studio",
+    "urban"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/christmas_photo_studio_04"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "kloppenheim_07",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Kloppenheim 07",
+   "tags": [
+    "artificial light",
+    "dark",
+    "field",
+    "grass",
+    "low contrast",
+    "moon",
+    "natural light",
+    "nature",
+    "night",
+    "outdoor",
+    "overcast",
+    "skies"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/kloppenheim_07"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "metro_noord",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Metro: Noord",
+   "tags": [
+    "amsterdam",
+    "architecture",
+    "artificial light",
+    "bench",
+    "empty",
+    "europe",
+    "glass",
+    "indoor",
+    "medium contrast",
+    "metro",
+    "modern",
+    "night",
+    "platform",
+    "station",
+    "train",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/metro_noord"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "golden_bay",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Golden Bay",
+   "tags": [
+    "artificial light",
+    "bridge",
+    "city",
+    "clear",
+    "europe",
+    "evening",
+    "germany",
+    "high contrast",
+    "lamp",
+    "modern",
+    "night",
+    "outdoor",
+    "pier",
+    "restaurant",
+    "river",
+    "street",
+    "street light",
+    "urban",
+    "water",
+    "waterfront"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/golden_bay"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "blue_lagoon_night",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Blue Lagoon Night",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "city",
+    "high contrast",
+    "lamp",
+    "night",
+    "ocean",
+    "outdoor",
+    "partly cloudy",
+    "promenade",
+    "stars",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/blue_lagoon_night"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "sandsloot",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Sandsloot",
+   "tags": [
+    "artificial light",
+    "beach",
+    "dam",
+    "high contrast",
+    "nature",
+    "night",
+    "outdoor",
+    "partly cloudy",
+    "sand",
+    "skies",
+    "tree"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/sandsloot"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "brown_photostudio_02",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Brown Photostudio 02",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "bed",
+    "chair",
+    "couch",
+    "fluorescent",
+    "fridge",
+    "indoor",
+    "kitchen",
+    "medium contrast",
+    "natural light",
+    "photo",
+    "studio",
+    "table",
+    "urban",
+    "window"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/brown_photostudio_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "the_sky_is_on_fire",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "The Sky Is On Fire",
+   "tags": [
+    "backplates",
+    "medium contrast",
+    "natural light",
+    "ocean",
+    "outdoor",
+    "partly cloudy",
+    "path",
+    "promenade",
+    "rail",
+    "skies",
+    "sunrise-sunset",
+    "twilight",
+    "urban",
+    "wave"
+   ],
+   "authors": [
+    "Greg Zaal",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/the_sky_is_on_fire"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_small_08",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Small 08",
+   "tags": [
+    "artificial light",
+    "indoor",
+    "infinity",
+    "lamp",
+    "low contrast",
+    "photo",
+    "softbox",
+    "studio",
+    "umbrella",
+    "urban"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_small_08"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_small_03",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Small 03",
+   "tags": [
+    "artificial light",
+    "high contrast",
+    "indoor",
+    "lamp",
+    "photo",
+    "studio",
+    "umbrella",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_small_03"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "canary_wharf",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Canary Wharf",
+   "tags": [
+    "architecture",
+    "building",
+    "city",
+    "concrete",
+    "europe",
+    "london",
+    "low contrast",
+    "morning-afternoon",
+    "natural light",
+    "outdoor",
+    "partly cloudy",
+    "railing",
+    "street",
+    "urban"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/canary_wharf"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "wide_street_01",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Wide Street 01",
+   "tags": [
+    "asphalt",
+    "backplates",
+    "city",
+    "clear",
+    "high contrast",
+    "midday",
+    "natural light",
+    "outdoor",
+    "road",
+    "street",
+    "sun",
+    "urban"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/wide_street_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "venice_sunset",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Venice Sunset",
+   "tags": [
+    "architecture",
+    "building",
+    "clear",
+    "cobblestone",
+    "europe",
+    "medium contrast",
+    "natural light",
+    "nature",
+    "ocean",
+    "outdoor",
+    "river",
+    "skies",
+    "street",
+    "sun",
+    "sunrise-sunset",
+    "town",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/venice_sunset"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "photo_studio_01",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Photo Studio 01",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "bed",
+    "chair",
+    "fluorescent",
+    "indoor",
+    "infinity",
+    "lamp",
+    "medium contrast",
+    "photo",
+    "studio",
+    "urban",
+    "white"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/photo_studio_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "buikslotermeerplein",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Buikslotermeerplein",
+   "tags": [
+    "amsterdam",
+    "architecture",
+    "building",
+    "city",
+    "europe",
+    "field",
+    "graffiti",
+    "grass",
+    "low contrast",
+    "morning-afternoon",
+    "natural light",
+    "outdoor",
+    "park",
+    "partly cloudy",
+    "skate",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/buikslotermeerplein"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "sunset_jhbcentral",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Joburg Central Sunset",
+   "tags": [
+    "architecture",
+    "building",
+    "city",
+    "industrial",
+    "low contrast",
+    "outdoor",
+    "partly cloudy",
+    "pink",
+    "roof",
+    "skyline",
+    "sunrise-sunset",
+    "twilight",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal",
+    "Dimitrios Savva"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/sunset_jhbcentral"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "cayley_interior",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Cayley Interior",
+   "tags": [
+    "artificial light",
+    "balcony",
+    "glass",
+    "high contrast",
+    "indoor",
+    "lamp",
+    "log",
+    "natural light",
+    "sunrise-sunset",
+    "table",
+    "urban",
+    "view",
+    "window"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/cayley_interior"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "wide_street_02",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Wide Street 02",
+   "tags": [
+    "asphalt",
+    "backplates",
+    "city",
+    "clear",
+    "high contrast",
+    "morning-afternoon",
+    "natural light",
+    "outdoor",
+    "road",
+    "street",
+    "sun",
+    "urban"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/wide_street_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_garden",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Garden",
+   "tags": [
+    "arch",
+    "backplates",
+    "bench",
+    "chair",
+    "clear",
+    "garden",
+    "grass",
+    "high contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "path",
+    "tree",
+    "urban",
+    "warehouse"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_garden"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "brown_photostudio_01",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Brown Photostudio 01",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "chair",
+    "couch",
+    "fluorescent",
+    "indoor",
+    "lamp",
+    "low contrast",
+    "medium contrast",
+    "natural light",
+    "photo",
+    "studio",
+    "urban",
+    "victorian",
+    "window",
+    "wood"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/brown_photostudio_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "photo_studio_loft_hall",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Photo Studio Loft Hall",
+   "tags": [
+    "apartment",
+    "backplates",
+    "couch",
+    "indoor",
+    "medium contrast",
+    "morning-afternoon",
+    "natural light",
+    "studio",
+    "sunny",
+    "urban",
+    "wood"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/photo_studio_loft_hall"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_small_02",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Small 02",
+   "tags": [
+    "artificial light",
+    "high contrast",
+    "indoor",
+    "lamp",
+    "photo",
+    "studio",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_small_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "lebombo",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Lebombo",
+   "tags": [
+    "artificial light",
+    "empty",
+    "house",
+    "indoor",
+    "lamp",
+    "low contrast",
+    "morning-afternoon",
+    "natural light",
+    "urban",
+    "window",
+    "wood floor"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/lebombo"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_small_05",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Small 05",
+   "tags": [
+    "artificial light",
+    "dish",
+    "high contrast",
+    "indoor",
+    "lamp",
+    "photo",
+    "reflector",
+    "studio",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_small_05"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_small_04",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Small 04",
+   "tags": [
+    "artificial light",
+    "high contrast",
+    "indoor",
+    "lamp",
+    "photo",
+    "studio",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_small_04"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_small_01",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Small 01",
+   "tags": [
+    "artificial light",
+    "high contrast",
+    "indoor",
+    "lamp",
+    "photo",
+    "studio",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_small_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "autoshop_01",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Autoshop 01",
+   "tags": [
+    "artificial light",
+    "car",
+    "garage",
+    "indoor",
+    "industrial",
+    "low contrast",
+    "urban",
+    "warehouse",
+    "workshop"
+   ],
+   "authors": [
+    "Oliksiy Yakovlyev"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/autoshop_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "artist_workshop",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Artist Workshop",
+   "tags": [
+    "art",
+    "atelier",
+    "canvas",
+    "indoor",
+    "low contrast",
+    "midday",
+    "natural light",
+    "painting",
+    "urban",
+    "window"
+   ],
+   "authors": [
+    "Oliksiy Yakovlyev"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/artist_workshop"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "blue_photo_studio",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Blue Photo Studio",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "couch",
+    "dark",
+    "indoor",
+    "lamp",
+    "medium contrast",
+    "midday",
+    "natural light",
+    "seat",
+    "studio",
+    "urban",
+    "window",
+    "wooden floor"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/blue_photo_studio"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_country_hall",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Country Hall",
+   "tags": [
+    "backplates",
+    "carpet",
+    "chair",
+    "indoor",
+    "kitchen",
+    "ladder",
+    "medium contrast",
+    "morning-afternoon",
+    "natural light",
+    "rustic",
+    "studio",
+    "urban",
+    "wood"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_country_hall"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_small_07",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Small 07",
+   "tags": [
+    "artificial light",
+    "high contrast",
+    "indoor",
+    "lamp",
+    "photo",
+    "single",
+    "studio",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_small_07"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "paul_lobe_haus",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Paul Lobe Haus",
+   "tags": [
+    "architecture",
+    "autumn",
+    "berlin",
+    "germany",
+    "glass",
+    "indoor",
+    "medium contrast",
+    "midday",
+    "natural light",
+    "outdoor",
+    "overcast",
+    "skylight",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/paul_lobe_haus"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "empty_warehouse_01",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Empty Warehouse 01",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "concrete",
+    "derelict",
+    "fluorescent",
+    "indoor",
+    "industrial",
+    "medium contrast",
+    "morning-afternoon",
+    "urban",
+    "warehouse"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/empty_warehouse_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "adams_place_bridge",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Adams Place Bridge",
+   "tags": [
+    "architecture",
+    "artificial light",
+    "bridge",
+    "building",
+    "europe",
+    "high contrast",
+    "indoor",
+    "path",
+    "tunnel",
+    "urban"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/adams_place_bridge"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "royal_esplanade",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Royal Esplanade",
+   "tags": [
+    "artificial light",
+    "balcony",
+    "cruise",
+    "high contrast",
+    "indoor",
+    "mall",
+    "screen",
+    "stair",
+    "tile",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/royal_esplanade"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "studio_small_06",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Studio Small 06",
+   "tags": [
+    "artificial light",
+    "high contrast",
+    "indoor",
+    "lamp",
+    "photo",
+    "studio",
+    "urban"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/studio_small_06"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "blocky_photo_studio",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Blocky Photo Studio",
+   "tags": [
+    "artificial light",
+    "concrete",
+    "indoor",
+    "low contrast",
+    "modern",
+    "natural light",
+    "ramp",
+    "stair",
+    "stand",
+    "studio",
+    "urban"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/blocky_photo_studio"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "veranda",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Veranda",
+   "tags": [
+    "brick",
+    "indoor",
+    "medium contrast",
+    "morning-afternoon",
+    "natural light",
+    "outdoor",
+    "patio",
+    "porch",
+    "table",
+    "tile",
+    "urban",
+    "veranda"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/veranda"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "ballroom",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Ballroom",
+   "tags": [
+    "artificial light",
+    "chandelier",
+    "indoor",
+    "medium contrast",
+    "natural light",
+    "piano",
+    "tile",
+    "urban",
+    "victorian",
+    "window"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/ballroom"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "peppermint_powerplant",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Peppermint Powerplant",
+   "tags": [
+    "abandoned",
+    "factory",
+    "indoor",
+    "industrial",
+    "medium contrast",
+    "morning-afternoon",
+    "natural light",
+    "urban",
+    "workshop"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/peppermint_powerplant"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "hotel_room",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Hotel Room",
+   "tags": [
+    "artificial light",
+    "bed",
+    "chair",
+    "curtain",
+    "high contrast",
+    "hotel",
+    "indoor",
+    "lamp",
+    "mirror",
+    "natural light",
+    "table",
+    "tv",
+    "urban",
+    "window"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/hotel_room"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "christmas_photo_studio_05",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Christmas Photo Studio 05",
+   "tags": [
+    "apartment",
+    "artificial light",
+    "backplates",
+    "christmas",
+    "couch",
+    "fireplace",
+    "indoor",
+    "low contrast",
+    "morning-afternoon",
+    "natural light",
+    "studio",
+    "table",
+    "urban",
+    "victorian"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/christmas_photo_studio_05"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "cyclorama_hard_light",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Cyclorama Hard Light",
+   "tags": [
+    "artificial light",
+    "clean",
+    "high contrast",
+    "indoor",
+    "infinity",
+    "lamp",
+    "studio",
+    "umbrella",
+    "urban",
+    "white"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/cyclorama_hard_light"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "christmas_photo_studio_07",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Christmas Photo Studio 07",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "chair",
+    "christmas",
+    "high contrast",
+    "indoor",
+    "kitchen",
+    "medium contrast",
+    "plant",
+    "studio",
+    "table",
+    "umbrella",
+    "urban",
+    "window",
+    "wood",
+    "wooden floor"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/christmas_photo_studio_07"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "monochrome_studio_02",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Monochrome Studio 02",
+   "tags": [
+    "artificial light",
+    "dark ceiling",
+    "indoor",
+    "infinity",
+    "lamp",
+    "medium contrast",
+    "photo",
+    "rectangle",
+    "softbox",
+    "studio",
+    "umbrella",
+    "urban",
+    "white"
+   ],
+   "authors": [
+    "Grzegorz Wronkowski"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/monochrome_studio_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "brown_photostudio_06",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Brown Photostudio 06",
+   "tags": [
+    "backplates",
+    "couch",
+    "curtain",
+    "indoor",
+    "medium contrast",
+    "mirror",
+    "natural light",
+    "studio",
+    "urban",
+    "wood"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/brown_photostudio_06"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "photo_studio_london_hall",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Photo Studio London Hall",
+   "tags": [
+    "apartment",
+    "backplates",
+    "couch",
+    "indoor",
+    "low contrast",
+    "midday",
+    "natural light",
+    "studio",
+    "table",
+    "urban",
+    "victorian"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/photo_studio_london_hall"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "brown_photostudio_04",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Brown Photostudio 04",
+   "tags": [
+    "backplates",
+    "bed",
+    "couch",
+    "curtain",
+    "indoor",
+    "kitchen",
+    "low contrast",
+    "midday",
+    "natural light",
+    "plant",
+    "studio",
+    "table",
+    "urban",
+    "window"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/brown_photostudio_04"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "photo_studio_broadway_hall",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Photo Studio Broadway Hall",
+   "tags": [
+    "backplates",
+    "chair",
+    "flash",
+    "indoor",
+    "low contrast",
+    "morning-afternoon",
+    "natural light",
+    "overcast",
+    "photo",
+    "studio",
+    "umbrella",
+    "urban",
+    "wall",
+    "wood"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/photo_studio_broadway_hall"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "christmas_photo_studio_02",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Christmas Photo Studio 02",
+   "tags": [
+    "artificial light",
+    "backplates",
+    "blanket",
+    "christmas",
+    "cloth",
+    "indoor",
+    "ladder",
+    "medium contrast",
+    "studio",
+    "urban",
+    "wood"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/christmas_photo_studio_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "brown_photostudio_07",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Brown Photostudio 07",
+   "tags": [
+    "bed",
+    "chair",
+    "fabric",
+    "indoor",
+    "medium contrast",
+    "natural light",
+    "studio",
+    "urban",
+    "white",
+    "windows",
+    "wood",
+    "wooden floor"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/brown_photostudio_07"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "provence_studio",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Provence Studio",
+   "tags": [
+    "artificial light",
+    "bicycle",
+    "chair",
+    "couch",
+    "curtain",
+    "door",
+    "indoor",
+    "low contrast",
+    "stair",
+    "studio",
+    "umbrella",
+    "urban"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/provence_studio"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "lilienstein",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Lilienstein",
+   "tags": [
+    "field",
+    "forest",
+    "grass",
+    "meadow",
+    "medium contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "skies",
+    "sun",
+    "sunrise-sunset"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/lilienstein"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "spruit_sunrise",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Spruit Sunrise",
+   "tags": [
+    "clear",
+    "field",
+    "grass",
+    "high contrast",
+    "mist",
+    "natural light",
+    "nature",
+    "outdoor",
+    "park",
+    "path",
+    "power line",
+    "skies",
+    "sun",
+    "sunrise-sunset",
+    "tree"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/spruit_sunrise"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "kloppenheim_06_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Kloppenheim 06 (Pure Sky)",
+   "tags": [
+    "low contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "pure skies",
+    "skies",
+    "sunrise-sunset"
+   ],
+   "authors": [
+    "Greg Zaal",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/kloppenheim_06_puresky"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "kiara_1_dawn",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Kiara 1 Dawn",
+   "tags": [
+    "backplates",
+    "medium contrast",
+    "mountain",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "rock",
+    "skies",
+    "sunrise-sunset",
+    "valley"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/kiara_1_dawn"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "belfast_sunset_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Belfast Sunset (Pure Sky)",
+   "tags": [
+    "low contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "pure skies",
+    "skies",
+    "sunrise-sunset"
+   ],
+   "authors": [
+    "Greg Zaal",
+    "Dimitrios Savva",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/belfast_sunset_puresky"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "kloppenheim_06",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Kloppenheim 06",
+   "tags": [
+    "hill",
+    "low contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "rays",
+    "rock",
+    "skies",
+    "sun",
+    "sunrise-sunset",
+    "view"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/kloppenheim_06"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "rooitou_park",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Rooitou Park",
+   "tags": [
+    "clear",
+    "field",
+    "grass",
+    "high contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "park",
+    "skies",
+    "sun",
+    "sunrise-sunset"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/rooitou_park"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "citrus_orchard_road_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Citrus Orchard Road (Pure Sky)",
+   "tags": [
+    "low contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "pure skies",
+    "skies",
+    "sunrise-sunset"
+   ],
+   "authors": [
+    "Dimitrios Savva",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/citrus_orchard_road_puresky"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "scythian_tombs_2",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Scythian Tombs 2",
+   "tags": [
+    "backplates",
+    "field",
+    "grass",
+    "medium contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "skies",
+    "sun",
+    "sunrise-sunset"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/scythian_tombs_2"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "industrial_sunset_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Industrial Sunset (Pure Sky)",
+   "tags": [
+    "low contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "pure skies",
+    "skies",
+    "sunrise-sunset"
+   ],
+   "authors": [
+    "Jarod Guest",
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/industrial_sunset_puresky"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "kloofendal_48d_partly_cloudy_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+   "tags": [
+    "high contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "pure skies",
+    "skies"
+   ],
+   "authors": [
+    "Greg Zaal",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "meadow_2",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Meadow 2",
+   "tags": [
+    "backplates",
+    "clear",
+    "clearing",
+    "grass",
+    "high contrast",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "park",
+    "partly cloudy",
+    "path",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/meadow_2"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "je_gray_02",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "J&E Gray 02",
+   "tags": [
+    "forest",
+    "grass",
+    "high contrast",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "pine",
+    "sun"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/je_gray_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "autumn_field_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Autumn Field (Pure Sky)",
+   "tags": [
+    "clear",
+    "high contrast",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "pure skies",
+    "skies"
+   ],
+   "authors": [
+    "Jarod Guest",
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/autumn_field_puresky"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "noon_grass",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Noon Grass",
+   "tags": [
+    "clear",
+    "grass",
+    "high contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "skies",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/noon_grass"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "golden_gate_hills",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Golden Gate Hills",
+   "tags": [
+    "grass",
+    "high contrast",
+    "hilltop",
+    "midday",
+    "morning-afternoon",
+    "mountain",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "rock",
+    "skies",
+    "sun",
+    "view"
+   ],
+   "authors": [
+    "Dimitrios Savva",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/golden_gate_hills"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "rural_asphalt_road",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Rural Asphalt Road",
+   "tags": [
+    "asphalt",
+    "field",
+    "grass",
+    "high contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "road",
+    "skies",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Alexander Scholten"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/rural_asphalt_road"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "overcast_soil_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Overcast Soil (Pure Sky)",
+   "tags": [
+    "low contrast",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "overcast",
+    "pure skies",
+    "skies"
+   ],
+   "authors": [
+    "Jarod Guest",
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/overcast_soil_puresky"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "spiaggia_di_mondello",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Spiaggia di Mondello",
+   "tags": [
+    "beach",
+    "clear",
+    "collection: smugglers_cove",
+    "high contrast",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "sand",
+    "skies",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/spiaggia_di_mondello"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "sunflowers",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Sunflowers",
+   "tags": [
+    "asphalt",
+    "backplates",
+    "field",
+    "flower",
+    "high contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "road",
+    "skies",
+    "sun"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/sunflowers"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "sunflowers_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Sunflowers (Pure Sky)",
+   "tags": [
+    "high contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "pure skies",
+    "skies"
+   ],
+   "authors": [
+    "Jarod Guest",
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/sunflowers_puresky"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "autumn_park",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Autumn Park",
+   "tags": [
+    "backplates",
+    "clear",
+    "field",
+    "grass",
+    "high contrast",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "skies",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/autumn_park"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "limpopo_golf_course",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Limpopo Golf Course",
+   "tags": [
+    "dam",
+    "golf",
+    "grass",
+    "high contrast",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "pond",
+    "skies",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Dimitrios Savva",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/limpopo_golf_course"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "je_gray_park",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "J&E Gray Park",
+   "tags": [
+    "field",
+    "grass",
+    "high contrast",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "skies",
+    "sun"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/je_gray_park"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "cannon",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Cannon",
+   "tags": [
+    "cannon",
+    "hill",
+    "low contrast",
+    "midday",
+    "mountain",
+    "natural light",
+    "nature",
+    "ocean",
+    "outdoor",
+    "overcast",
+    "rock",
+    "skies",
+    "view"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/cannon"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "umhlanga_sunrise",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Umhlanga Sunrise",
+   "tags": [
+    "backplates",
+    "beach",
+    "collection: smugglers_cove",
+    "low contrast",
+    "natural light",
+    "nature",
+    "ocean",
+    "outdoor",
+    "partly cloudy",
+    "sand",
+    "skies",
+    "sun",
+    "sunrise-sunset",
+    "wave"
+   ],
+   "authors": [
+    "Greg Zaal"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/umhlanga_sunrise"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "meadow",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Meadow",
+   "tags": [
+    "backplates",
+    "clearing",
+    "grass",
+    "green",
+    "low contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "peaceful",
+    "tree"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/meadow"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "drackenstein_quarry",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Drackenstein Quarry",
+   "tags": [
+    "field",
+    "grass",
+    "hill",
+    "hilltop",
+    "low contrast",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "skies",
+    "sun",
+    "sunrise-sunset"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/drackenstein_quarry"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "symmetrical_garden_02",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Symmetrical Garden 02",
+   "tags": [
+    "garden",
+    "grass",
+    "hedge",
+    "high contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "park",
+    "partly cloudy",
+    "plants",
+    "sun"
+   ],
+   "authors": [
+    "Dimitrios Savva",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/symmetrical_garden_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "resting_place",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Resting Place",
+   "tags": [
+    "cabin",
+    "dam",
+    "field",
+    "grass",
+    "high contrast",
+    "hut",
+    "lake",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "park",
+    "partly cloudy",
+    "skies",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Sergej Majboroda"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/resting_place"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "alps_field",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Alps Field",
+   "tags": [
+    "alps",
+    "field",
+    "forest",
+    "grass",
+    "high contrast",
+    "morning-afternoon",
+    "mountain",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "sun",
+    "valley"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/alps_field"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "oberer_kuhberg",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Oberer Kuhberg",
+   "tags": [
+    "field",
+    "fort",
+    "grass",
+    "high contrast",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "skies",
+    "sun",
+    "tower"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/oberer_kuhberg"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "immenstadter_horn",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Immenst\u00e4dter Horn",
+   "tags": [
+    "fence",
+    "grass",
+    "hill",
+    "hilltop",
+    "medium contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Andreas Mischok"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/immenstadter_horn"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "pretoria_gardens",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Pretoria Gardens",
+   "tags": [
+    "field",
+    "grass",
+    "high contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "park",
+    "partly cloudy",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Dimitrios Savva",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/pretoria_gardens"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "belfast_farmhouse",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Belfast Farmhouse",
+   "tags": [
+    "grass",
+    "high contrast",
+    "hill",
+    "morning-afternoon",
+    "natural light",
+    "nature",
+    "outdoor",
+    "partly cloudy",
+    "sun",
+    "tree"
+   ],
+   "authors": [
+    "Dimitrios Savva",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/belfast_farmhouse"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "mud_road_puresky",
+   "kind": "hdri",
+   "res": "2k",
+   "group": "env/hdri",
+   "name": "Mud Road (Pure Sky)",
+   "tags": [
+    "low contrast",
+    "midday",
+    "natural light",
+    "nature",
+    "outdoor",
+    "overcast",
+    "pure skies",
+    "skies"
+   ],
+   "authors": [
+    "Sergey Rudavin",
+    "Jarod Guest"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/mud_road_puresky"
+  }
+ ]
+}

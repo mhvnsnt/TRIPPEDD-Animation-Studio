@@ -1,0 +1,359 @@
+{
+ "description": "Kenney VFX/UI/audio/font packs; CC0",
+ "items": [
+  {
+   "source": "kenney",
+   "asset_id": "particle-pack",
+   "kind": "pack",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "particles",
+    "sprites"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/particle-pack"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "smoke-particles",
+   "kind": "pack",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "smoke",
+    "sprites"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/smoke-particles"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "splat-pack",
+   "kind": "pack",
+   "group": "vfx",
+   "tags": [
+    "vfx",
+    "splat",
+    "decals"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/splat-pack"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "ui-pack",
+   "kind": "pack",
+   "group": "ui",
+   "tags": [
+    "ui",
+    "hud"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/ui-pack"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "kenney-fonts",
+   "kind": "pack",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "ui"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/kenney-fonts"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "interface-sounds",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "ui"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/interface-sounds"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "sci-fi-sounds",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "sci-fi",
+    "laser",
+    "whoosh"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/sci-fi-sounds"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "digital-audio",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "digital",
+    "power-up"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/digital-audio"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "casino-audio",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "cards",
+    "chips"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/casino-audio"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "ui-audio",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "ui",
+    "click"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/ui-audio"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "voiceover-pack",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "voice",
+    "announcer"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/voiceover-pack"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "foley-sounds",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "foley",
+    "footsteps"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/foley-sounds"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "retro-sounds",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "retro"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/retro-sounds"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "music-loops",
+   "kind": "pack",
+   "group": "audio/music",
+   "tags": [
+    "music",
+    "loops"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/music-loops"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "crosshair-pack",
+   "kind": "pack",
+   "group": "ui",
+   "tags": [
+    "ui",
+    "crosshair"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/crosshair-pack"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "emotes-pack",
+   "kind": "pack",
+   "group": "ui",
+   "tags": [
+    "ui",
+    "emotes"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(png|ogg|wav|ttf|otf|svg)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/emotes-pack"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "impact-sounds",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "impact-sounds"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(ogg|wav)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/impact-sounds",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/audio/kenney/impact-sounds"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "rpg-audio",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "rpg-audio"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(ogg|wav)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/rpg-audio",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/audio/kenney/rpg-audio"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "voiceover-pack-fighter",
+   "kind": "pack",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "voiceover-pack-fighter"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(ogg|wav)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/voiceover-pack-fighter",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/audio/kenney/voiceover-pack-fighter"
+  },
+  {
+   "source": "kenney",
+   "asset_id": "music-jingles",
+   "kind": "pack",
+   "group": "audio/music",
+   "tags": [
+    "sfx",
+    "music-jingles"
+   ],
+   "authors": [
+    "Kenney (www.kenney.nl)"
+   ],
+   "license": "CC0-1.0",
+   "keep": "(\\.(ogg|wav)$|License)",
+   "license_evidence": "kenney.nl asset page License: CC0",
+   "source_url": "https://kenney.nl/assets/music-jingles",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/audio/kenney/music-jingles"
+  }
+ ]
+}
