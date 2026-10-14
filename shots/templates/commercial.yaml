@@ -1,0 +1,57 @@
+# TEMPLATE: commercial / hero spot (cyclorama turntable, CTA end card, 16:9 + 9:16 vertical). 10 s.
+scene: commercial_hero_spot
+fps: 24
+duration: 10
+resolution: [1280, 720]
+engine: cycles
+samples: 16
+look: AgX - Medium High Contrast
+render: {bounces: 4, noise_threshold: 0.08, texture_limit: '1024'}
+
+hdri: {asset: library:env/hdri/polyhaven/cyclorama_hard_light/cyclorama_hard_light_2k.hdr, strength: 0.6, background_strength: 0.0, rotation: 0}
+world_color: [0.02, 0.018, 0.015]
+
+set:
+  ground: {texture: library:env/texture/polyhaven/marble_01, size: 12, uv_scale: 3, z: 0}
+
+characters:
+  - name: Pablo
+    glb: box:vten-main-audit/public/models/PABLO_goldenbull.glb
+    clip: ["box:oss-anim-staging/quaternius-ual-2/extracted/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb", "library:motion/itch/universal-animation-library-2/**/UAL2_Standard.glb"]
+    clip_name: Idle_FoldArms_Loop
+    height: 1.85
+    mark: [0, 0, 0]
+    facing: 0
+
+camera:
+  type: orbit
+  center: [0, 0, 1.1]
+  radius: 3.6
+  height: 1.0
+  start_deg: -35
+  end_deg: 35
+  lens: 50
+  dof: {fstop: 2.2, focus: char0:spine1}
+
+lights:
+  - {type: area, pos: [-2.5, -2.0, 3.0], target: char0:head, power: 500, color: [1.0, 0.85, 0.6], size: 2}
+  - {type: area, pos: [2.5, 1.5, 2.5], target: char0:head, power: 700, color: [1.0, 0.7, 0.3], size: 1.5}   # gold rim
+  - {type: spot, pos: [0, 2.5, 4.0], target: char0:spine1, power: 400, color: [1, 1, 1], cone: 40}
+
+vfx:
+  - {type: embers, at: [0, 0.5, 1.5], radius: 2.0, count: 180, start: 0, end: 10, life: 4.0, strength: 4, color: [1.0, 0.75, 0.2]}
+  - {type: sparks, at: [0, 0, 0.1], start: 7.0, end: 7.3, count: 200, life: 0.8}
+
+audio:
+  music: {asset: library:audio/music/oga/boss-battle-2-symphonic-metal/boss_battle_#2_metal_pack/boss_battle_#2_metal_opening.wav, gain_db: -4, fade_out: 1.0}
+
+post:
+  grade: gold_hour
+  grain: 4
+  vignette: true
+  fade_in: 0.5
+  fade_out: 0.6
+  vertical: true
+  titles:
+    - {text: "BRUTAL FIST", start: 6.5, end: 9.9, font: Anton, size: 84}
+    - {text: "WISHLIST NOW", start: 7.8, end: 9.9, font: Oswald, size: 36, y: 0.82}

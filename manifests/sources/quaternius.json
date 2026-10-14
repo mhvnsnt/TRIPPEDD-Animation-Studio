@@ -1,0 +1,219 @@
+{
+ "description": "Quaternius free-tier packs via itch $0 flow (glTF subset); CC0",
+ "items": [
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "downtown-city-megakit",
+   "kind": "pack",
+   "group": "env/model",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "city",
+    "downtown",
+    "street"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/downtown-city-megakit"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "modular-sci-fi-megakit",
+   "kind": "pack",
+   "group": "env/model",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "sci-fi",
+    "modular",
+    "interior"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/modular-sci-fi-megakit"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "stylized-nature-megakit",
+   "kind": "pack",
+   "group": "env/model",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "nature",
+    "trees",
+    "rocks"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/stylized-nature-megakit"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "fantasy-props-megakit",
+   "kind": "pack",
+   "group": "env/model",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "fantasy",
+    "props"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/fantasy-props-megakit"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "medieval-village-megakit",
+   "kind": "pack",
+   "group": "env/model",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "medieval",
+    "village"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/medieval-village-megakit"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "universal-base-characters",
+   "kind": "pack",
+   "group": "characters",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "character",
+    "rigged",
+    "humanoid",
+    "base"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/universal-base-characters"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "lowpoly-modular-street",
+   "kind": "pack",
+   "group": "env/model",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "street",
+    "city"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/lowpoly-modular-street"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "sci-fi-essentials-kit",
+   "kind": "pack",
+   "group": "env/model",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "sci-fi",
+    "props"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/sci-fi-essentials-kit"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "50-lowpoly-guns",
+   "kind": "pack",
+   "group": "env/model",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "weapons"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/50-lowpoly-guns"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "lowpoly-cars",
+   "kind": "pack",
+   "group": "env/model",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "cars",
+    "vehicles"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/lowpoly-cars"
+  },
+  {
+   "source": "itch",
+   "author": "quaternius",
+   "asset_id": "modular-character-outfits-fantasy",
+   "kind": "pack",
+   "group": "characters",
+   "upload_match": "(standard|free|gltf|glb)",
+   "keep": "(\\.(glb|gltf|bin)$|\\.png$|License|LICENSE|README)",
+   "tags": [
+    "character",
+    "rigged",
+    "outfits"
+   ],
+   "authors": [
+    "Quaternius"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "itch.io page: Free to use in personal, educational and commercial projects (CC0); quaternius.com",
+   "source_url": "https://quaternius.itch.io/modular-character-outfits-fantasy"
+  }
+ ]
+}

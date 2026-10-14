@@ -1,0 +1,73 @@
+# TEMPLATE: game cutscene (pre-fight face-off, orbit camera, announcer VO). 8 s, 2.39 scope.
+scene: game_cutscene_faceoff
+fps: 24
+duration: 8
+resolution: [1280, 720]
+engine: cycles
+samples: 12
+look: AgX - High Contrast
+render: {bounces: 3, noise_threshold: 0.1, texture_limit: '1024'}
+
+hdri: {asset: library:env/hdri/polyhaven/empty_warehouse_01/empty_warehouse_01_2k.hdr, strength: 0.15, background_strength: 0.1, rotation: 90}
+
+set:
+  ground: {texture: library:env/texture/polyhaven/concrete_floor_02, size: 40, uv_scale: 14, z: 0}
+  pieces:
+    - {asset: library:env/model/polyhaven/Barrel_01/Barrel_01_1k.gltf, pos: [-3.5, 2.5, 0]}
+    - {asset: library:env/model/polyhaven/Barrel_02/Barrel_02_1k.gltf, pos: [3.8, 2.2, 0], rot: [0, 0, 40]}
+    - {asset: library:env/model/polyhaven/modular_industrial_pipes_01/modular_industrial_pipes_01_1k.gltf, pos: [0, 5, 0]}
+    - {asset: library:env/model/polyhaven/security_camera_01/security_camera_01_1k.gltf, pos: [2.5, 4.5, 3.0], rot: [0, 0, 200]}
+
+characters:
+  - name: Cipher
+    glb: box:vten-main-audit/public/models/CIPHER.glb
+    clip: [box:oss-anim-staging/mesh2motion/files/human-addon-animations.glb, "library:motion/github/mesh2motion-app/**/human-addon-animations.glb"]
+    clip_name: Fighting Idle
+    height: 1.82
+    mark: [-0.9, 0, 0]
+    facing: -90
+  - name: Titan
+    glb: box:vten-main-audit/public/models/TITAN.glb
+    clip: [box:oss-anim-staging/kaykit-character-animations/extracted/KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_CombatMelee.glb, "library:motion/itch/kaykit-character-animations/**/Rig_Medium/Rig_Medium_CombatMelee.glb"]
+    clip_name: Melee_Unarmed_Idle
+    height: 2.0
+    mark: [0.9, 0, 0]
+    facing: 90
+
+camera:
+  type: orbit
+  center: [0, 0, 1.2]
+  radius: 4.2
+  height: 1.1
+  start_deg: -50
+  end_deg: 40
+  lens: 30
+  dof: {fstop: 2.0, focus: [0, 0, 1.2]}
+  shake: {amp: 0.015, freq: 0.08}
+
+lights:
+  - {type: spot, pos: [0, 0, 6], target: [0, 0, 1], power: 1500, color: [1, 1, 1], cone: 45}
+  - {type: area, pos: [-4, 2, 2.5], target: char0:head, power: 300, color: [0.3, 0.5, 1.0], size: 2}
+  - {type: area, pos: [4, 2, 2.5],  target: char1:head, power: 300, color: [1.0, 0.25, 0.15], size: 2}
+
+vfx:
+  - {type: dust, at: [0, 0, 0.3], radius: 3.5, count: 500, start: 0, end: 8, life: 4.0}
+  - {type: embers, at: [0, 0, 2.5], radius: 3.0, count: 120, start: 0, end: 8, life: 3.0, strength: 2, color: [1.0, 0.4, 0.1]}
+  - {type: flash, at: [0, 0, 1.4], image: "library:vfx/oga/radial-lightning-effect/spark_02.png", start: 6.0, life: 0.25, strength: 10, scale: [0.5, 3.0]}
+  - {type: light_pulse, at: [0, 0, 1.4], start: 6.0, power: 3000, life: 0.25}
+
+audio:
+  music: {asset: library:audio/music/oga/battle-theme-a/battleThemeA.mp3, gain_db: -6, fade_out: 1.0}
+  sfx:
+    - {asset: [box:oss-anim-staging/audio/kenney/voiceover-pack-fighter/extracted/Audio/round_1.ogg, library:audio/sfx/kenney/voiceover-pack-fighter/Audio/round_1.ogg], t: 3.6, gain_db: 0}
+    - {asset: [box:oss-anim-staging/audio/kenney/voiceover-pack-fighter/extracted/Audio/fight.ogg, library:audio/sfx/kenney/voiceover-pack-fighter/Audio/fight.ogg], t: 5.8, gain_db: 2}
+
+post:
+  grade: cold_steel
+  grain: 5
+  vignette: true
+  letterbox: 2.39
+  fade_in: 0.4
+  titles:
+    - {text: "ROUND 1", start: 3.6, end: 5.6, font: BlackOpsOne, size: 72}
+    - {text: "FIGHT!", start: 5.8, end: 7.6, font: Bangers, size: 96}

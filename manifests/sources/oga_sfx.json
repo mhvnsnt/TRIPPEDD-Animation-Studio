@@ -1,0 +1,424 @@
+{
+ "description": "OpenGameArt sfx (CC0 search, verified per page)",
+ "items": [
+  {
+   "source": "oga",
+   "asset_id": "faq",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "punch"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/faq"
+  },
+  {
+   "source": "oga",
+   "asset_id": "atmospheric-interaction-sound-pack",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "punch"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/atmospheric-interaction-sound-pack"
+  },
+  {
+   "source": "oga",
+   "asset_id": "battle-sound-effects",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "punch"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/battle-sound-effects"
+  },
+  {
+   "source": "oga",
+   "asset_id": "random-sfx",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "punch"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/random-sfx"
+  },
+  {
+   "source": "oga",
+   "asset_id": "35-wooden-crackshitsdestructions",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "impact"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/35-wooden-crackshitsdestructions"
+  },
+  {
+   "source": "oga",
+   "asset_id": "sound-effects-pack",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "impact"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/sound-effects-pack"
+  },
+  {
+   "source": "oga",
+   "asset_id": "impact",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "impact"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/impact"
+  },
+  {
+   "source": "oga",
+   "asset_id": "oooooooooooooo",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "crowd"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/oooooooooooooo"
+  },
+  {
+   "source": "oga",
+   "asset_id": "wind-whoosh-loop",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "whoosh"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/wind-whoosh-loop"
+  },
+  {
+   "source": "oga",
+   "asset_id": "18-random-video-game-sound-effects",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "whoosh"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/18-random-video-game-sound-effects"
+  },
+  {
+   "source": "oga",
+   "asset_id": "cugzilia-sound-effects-wip",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "whoosh"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/cugzilia-sound-effects-wip"
+  },
+  {
+   "source": "oga",
+   "asset_id": "50-cc0-retro-synth-sfx",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "explosion"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/50-cc0-retro-synth-sfx"
+  },
+  {
+   "source": "oga",
+   "asset_id": "2-wooden-squish-splatter-sequences",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "explosion"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/2-wooden-squish-splatter-sequences"
+  },
+  {
+   "source": "oga",
+   "asset_id": "bombexplosion8bit",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "explosion"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/bombexplosion8bit"
+  },
+  {
+   "source": "oga",
+   "asset_id": "fantozzis-footsteps-grasssand-stone",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "footsteps"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/fantozzis-footsteps-grasssand-stone"
+  },
+  {
+   "source": "oga",
+   "asset_id": "platformer-sounds-terminal-interaction-door-shots-bang-and-footsteps",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "footsteps"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/platformer-sounds-terminal-interaction-door-shots-bang-and-footsteps"
+  },
+  {
+   "source": "oga",
+   "asset_id": "female-warrior-cheer",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "cheer"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/female-warrior-cheer"
+  },
+  {
+   "source": "oga",
+   "asset_id": "happy-halloween-group",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "cheer"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/happy-halloween-group"
+  },
+  {
+   "source": "oga",
+   "asset_id": "glass-break",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "glass",
+    "break"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/glass-break"
+  },
+  {
+   "source": "oga",
+   "asset_id": "100-cc0-sfx-2",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "thunder"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/100-cc0-sfx-2"
+  },
+  {
+   "source": "oga",
+   "asset_id": "storm-siren",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "thunder"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/storm-siren"
+  },
+  {
+   "source": "oga",
+   "asset_id": "battle-at-sea",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "thunder"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/battle-at-sea"
+  },
+  {
+   "source": "oga",
+   "asset_id": "50-rpg-sound-effects",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "metal",
+    "hit"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/50-rpg-sound-effects"
+  },
+  {
+   "source": "oga",
+   "asset_id": "rpg-sound-pack",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "swoosh"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/rpg-sound-pack"
+  },
+  {
+   "source": "oga",
+   "asset_id": "swish-bamboo-stick-weapon-swhoshes",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "swoosh"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes"
+  },
+  {
+   "source": "oga",
+   "asset_id": "wind-hit-time-morph",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "swoosh"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/wind-hit-time-morph"
+  },
+  {
+   "source": "oga",
+   "asset_id": "gunshots",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "gunshot"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/gunshots"
+  },
+  {
+   "source": "oga",
+   "asset_id": "gunshot-sounds",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "gunshot"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/gunshot-sounds"
+  },
+  {
+   "source": "oga",
+   "asset_id": "gunshot-sound-effect",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "gunshot"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/gunshot-sound-effect"
+  },
+  {
+   "source": "oga",
+   "asset_id": "scifi-city-ambient-loop",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "ambience",
+    "city"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/scifi-city-ambient-loop"
+  },
+  {
+   "source": "oga",
+   "asset_id": "wind1",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "wind"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/wind1"
+  },
+  {
+   "source": "oga",
+   "asset_id": "loopable-dungeon-ambience",
+   "kind": "sfx",
+   "group": "audio/sfx",
+   "tags": [
+    "sfx",
+    "wind"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "OGA page License field (re-verified at fetch; CC-BY recorded with attribution, SA/NC refused)",
+   "source_url": "https://opengameart.org/content/loopable-dungeon-ambience"
+  }
+ ]
+}

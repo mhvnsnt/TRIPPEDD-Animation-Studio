@@ -1,0 +1,3011 @@
+{
+ "description": "Poly Haven models curated set (1k); CC0",
+ "items": [
+  {
+   "source": "polyhaven",
+   "asset_id": "sofa_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Sofa 02",
+   "tags": [
+    "chair",
+    "couch",
+    "fabric",
+    "furniture",
+    "leather",
+    "prop",
+    "seating",
+    "wood"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/sofa_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "wooden_table_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Wooden Table 02",
+   "tags": [
+    "furniture",
+    "natural",
+    "rural",
+    "simple",
+    "table",
+    "village",
+    "wooden",
+    "worn"
+   ],
+   "authors": [
+    "Serhii Khromov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/wooden_table_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "sofa_03",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Sofa 03",
+   "tags": [
+    "antique",
+    "chair",
+    "couch",
+    "fancy",
+    "furniture",
+    "leather",
+    "manor",
+    "mansion",
+    "seat",
+    "seating",
+    "victorian",
+    "vintage"
+   ],
+   "authors": [
+    "Fran Calvente"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/sofa_03"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "modern_arm_chair_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Modern Arm Chair 01",
+   "tags": [
+    "chair",
+    "contemporary",
+    "fancy",
+    "furniture",
+    "leather",
+    "lounge",
+    "modern",
+    "office",
+    "seating",
+    "wood",
+    "wooden"
+   ],
+   "authors": [
+    "Vibrant Nordic"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/modern_arm_chair_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Sofa_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Sofa 01",
+   "tags": [
+    "chair",
+    "couch",
+    "decorative",
+    "furniture",
+    "gothic",
+    "prop",
+    "seating",
+    "victorian",
+    "vintage",
+    "wood"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Sofa_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "round_wooden_table_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Round Wooden Table 01",
+   "tags": [
+    "circle",
+    "dark",
+    "furniture",
+    "old",
+    "polish",
+    "table",
+    "vintage",
+    "wood",
+    "wooden"
+   ],
+   "authors": [
+    "Ulan Cabanilla"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/round_wooden_table_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "CoffeeCart_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Coffee Cart 01",
+   "tags": [
+    "appliances",
+    "cart",
+    "catering",
+    "coffee",
+    "coffee maker",
+    "furniture",
+    "metal",
+    "mobile",
+    "office",
+    "plastic",
+    "portable",
+    "props",
+    "shelf",
+    "table",
+    "tea",
+    "wheels"
+   ],
+   "authors": [
+    "Joe Seabuhr"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/CoffeeCart_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "GothicCabinet_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Gothic Cabinet 01",
+   "tags": [
+    "decorative",
+    "furniture",
+    "gothic",
+    "shelf",
+    "shelves",
+    "table",
+    "vintage",
+    "wood"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/GothicCabinet_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "outdoor_table_chair_set_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Outdoor Table Chair Set 01",
+   "tags": [
+    "cafe",
+    "city",
+    "coffee",
+    "deli",
+    "diner",
+    "foldable",
+    "folding",
+    "furniture",
+    "outdoor",
+    "seating",
+    "street",
+    "urban",
+    "wood"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/outdoor_table_chair_set_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "GreenChair_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Green Chair 01",
+   "tags": [
+    "chair",
+    "decorative",
+    "fabric",
+    "furniture",
+    "gothic",
+    "seating",
+    "vintage",
+    "wood"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/GreenChair_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "ClassicConsole_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Classic Console 01",
+   "tags": [
+    "decorative",
+    "furniture",
+    "gothic",
+    "table",
+    "victorian",
+    "vintage",
+    "wood"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/ClassicConsole_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "GothicCommode_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Gothic Commode 01",
+   "tags": [
+    "decorative",
+    "furniture",
+    "gothic",
+    "shelf",
+    "shelves",
+    "table",
+    "vintage",
+    "wood"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/GothicCommode_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "GothicBed_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Gothic Bed 01",
+   "tags": [
+    "bed",
+    "decorative",
+    "furniture",
+    "gothic",
+    "vintage",
+    "wood"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/GothicBed_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Ottoman_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Ottoman 01",
+   "tags": [
+    "chair",
+    "fabric",
+    "furniture",
+    "interior design",
+    "leather",
+    "living room",
+    "lounge",
+    "ottoman",
+    "seating",
+    "upholstery"
+   ],
+   "authors": [
+    "Caspian Fortune"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Ottoman_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "WoodenTable_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Wooden Table 01",
+   "tags": [
+    "desk",
+    "furniture",
+    "old",
+    "prop",
+    "school",
+    "table",
+    "vintage",
+    "wood",
+    "worn"
+   ],
+   "authors": [
+    "Ethan Place"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/WoodenTable_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "ornate_mirror_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Ornate Mirror 01",
+   "tags": [
+    "decor",
+    "decoration",
+    "decorative",
+    "fancy",
+    "floral",
+    "furniture",
+    "gold",
+    "manor",
+    "mansion",
+    "mirror",
+    "ornate",
+    "victorian",
+    "vintage",
+    "wall decoration",
+    "wealthy"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/ornate_mirror_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "plastic_monobloc_chair_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Plastic Monobloc Chair 01",
+   "tags": [
+    "cheap",
+    "collection: the_shed",
+    "dirty",
+    "furniture",
+    "monobloc",
+    "old",
+    "outdoor",
+    "plastic",
+    "seating",
+    "shed"
+   ],
+   "authors": [
+    "Kuutti Siitonen"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/plastic_monobloc_chair_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "ArmChair_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Arm Chair 01",
+   "tags": [
+    "chair",
+    "classic",
+    "couch",
+    "furniture",
+    "gothic",
+    "seating",
+    "varnished",
+    "victorian",
+    "vintage",
+    "wood"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/ArmChair_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "potted_plant_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Potted Plant 02",
+   "tags": [
+    "decorative",
+    "green",
+    "leaf",
+    "medium",
+    "nature",
+    "plant",
+    "plants",
+    "pot",
+    "potplant",
+    "potted plants",
+    "terracotta",
+    "vase"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/potted_plant_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "marble_bust_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Marble Bust 01",
+   "tags": [
+    "art",
+    "bust",
+    "decorative",
+    "man",
+    "mansion",
+    "marble",
+    "renaissance",
+    "sandstone",
+    "sculpt",
+    "sculpture",
+    "statue"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/marble_bust_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "potted_plant_04",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Potted Plant 04",
+   "tags": [
+    "aloe",
+    "cactus",
+    "decor",
+    "decorative",
+    "nature",
+    "plant",
+    "plants",
+    "pot",
+    "potplant",
+    "potted plants",
+    "small",
+    "succulent"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/potted_plant_04"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "decorative_book_set_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Decorative Book Set 01",
+   "tags": [
+    "books",
+    "bookshelf",
+    "collection",
+    "decorative",
+    "library",
+    "props",
+    "reading"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/decorative_book_set_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "potted_plant_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Potted Plant 01",
+   "tags": [
+    "decorative",
+    "green",
+    "leaf",
+    "medium",
+    "nature",
+    "plant",
+    "plants",
+    "pot",
+    "potplant",
+    "potted plants",
+    "terracotta",
+    "vase"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/potted_plant_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "chess_set",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Chess Set",
+   "tags": [
+    "antique",
+    "boardgame",
+    "decor",
+    "decorative",
+    "display piece",
+    "elegant",
+    "game",
+    "home",
+    "old",
+    "ornamental",
+    "props",
+    "tabletop",
+    "vintage"
+   ],
+   "authors": [
+    "Riley Queen"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/chess_set"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "horse_statue_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Horse Statue 01",
+   "tags": [
+    "animal",
+    "decorative",
+    "fancy",
+    "figurine",
+    "horse",
+    "porcelain",
+    "props",
+    "sculpture",
+    "statue",
+    "white"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/horse_statue_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "concrete_cat_statue",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Concrete Cat Statue",
+   "tags": [
+    "cat",
+    "concrete",
+    "decorative",
+    "garden",
+    "gardening",
+    "landscaping",
+    "lawn decoration",
+    "outdoor",
+    "sculpture",
+    "statue"
+   ],
+   "authors": [
+    "Rico Cilliers",
+    "Riley Queen"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/concrete_cat_statue"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "rubber_duck_toy",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Rubber Duck Toy",
+   "tags": [
+    "animal",
+    "bathroom",
+    "child",
+    "collection: the_shed",
+    "cute",
+    "decorative",
+    "float",
+    "fun",
+    "home",
+    "kids",
+    "plastic",
+    "play",
+    "props",
+    "shed",
+    "toy"
+   ],
+   "authors": [
+    "Plat251"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/rubber_duck_toy"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "fancy_picture_frame_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Fancy Picture Frame 01",
+   "tags": [
+    "antique",
+    "art",
+    "decorative",
+    "dutch",
+    "fancy",
+    "frame",
+    "oil",
+    "old",
+    "painting",
+    "picture",
+    "vintage",
+    "wall decoration"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/fancy_picture_frame_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Barrel_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Barrel_01",
+   "tags": [
+    "barrel",
+    "containers",
+    "drums",
+    "explosive",
+    "explosive barrel",
+    "fuel barrel",
+    "industrial",
+    "metal",
+    "oil",
+    "oil barrel",
+    "radioactive",
+    "red barrel"
+   ],
+   "authors": [
+    "Jorge Camacho"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Barrel_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "power_box_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Power Box 01",
+   "tags": [
+    "board",
+    "box",
+    "breakers",
+    "circuit",
+    "collection: the_shed",
+    "damaged",
+    "db board",
+    "electrical",
+    "electronics",
+    "industrial",
+    "infrastructure",
+    "modern",
+    "power",
+    "prop",
+    "props",
+    "rigged",
+    "switch",
+    "tools",
+    "utility",
+    "wiring"
+   ],
+   "authors": [
+    "Rico Cilliers",
+    "Yann Kervran"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/power_box_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "cardboard_box_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Cardboard Box 01",
+   "tags": [
+    "box",
+    "broken",
+    "collection: the_shed",
+    "containers",
+    "damaged",
+    "garage",
+    "industrial",
+    "old",
+    "paper",
+    "shed",
+    "storage",
+    "warehouse",
+    "worn"
+   ],
+   "authors": [
+    "Rahul Chaudhary"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/cardboard_box_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "WetFloorSign_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Wet Floor Sign 01",
+   "tags": [
+    "caution",
+    "hazard",
+    "industrial",
+    "office",
+    "plastic",
+    "prop",
+    "props",
+    "safety",
+    "sign",
+    "slippery",
+    "slippery when wet",
+    "utility",
+    "warning",
+    "yellow"
+   ],
+   "authors": [
+    "Fran Calvente"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/WetFloorSign_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "modular_industrial_pipes_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Modular Industrial Pipes 01",
+   "tags": [
+    "factory",
+    "industrial",
+    "infrastructure",
+    "modular",
+    "pipes",
+    "steam",
+    "structures",
+    "utility"
+   ],
+   "authors": [
+    "Jorge Camacho"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/modular_industrial_pipes_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "utility_box_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Utility Box 02",
+   "tags": [
+    "box",
+    "breakers",
+    "circuit",
+    "city",
+    "collection: hidden_alley",
+    "control panel",
+    "distributionpanel",
+    "electrical",
+    "industrial",
+    "infrastructure",
+    "junction box",
+    "power",
+    "road",
+    "structures",
+    "transformer",
+    "urban",
+    "utility",
+    "utility box"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/utility_box_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "security_camera_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Security Camera 01",
+   "tags": [
+    "appliances",
+    "camera",
+    "cctv",
+    "collection: hidden_alley",
+    "electronics",
+    "industrial",
+    "infrastructure",
+    "monitoring",
+    "police",
+    "rigged",
+    "security",
+    "surveillance",
+    "utility"
+   ],
+   "authors": [
+    "Alexander Otterbeck",
+    "Yann Kervran"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/security_camera_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Barrel_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Barrel 02",
+   "tags": [
+    "barrel",
+    "collection: the_shed",
+    "containers",
+    "cylindrical",
+    "drums",
+    "garage",
+    "industrial",
+    "plastic",
+    "storage",
+    "warehouse",
+    "water"
+   ],
+   "authors": [
+    "Jorge Camacho"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Barrel_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "exterior_aircon_unit",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Exterior Aircon Unit",
+   "tags": [
+    "aircon",
+    "appliances",
+    "climatecontrol",
+    "collection: hidden_alley",
+    "cooling system",
+    "electronics",
+    "industrial",
+    "infrastructure",
+    "utility",
+    "ventilation"
+   ],
+   "authors": [
+    "Monsta3D"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/exterior_aircon_unit"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "modular_electricity_poles",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Modular Electricity Poles",
+   "tags": [
+    "cables",
+    "circuit",
+    "city",
+    "collection: hidden_alley",
+    "electrical",
+    "industrial",
+    "infrastructure",
+    "junction box",
+    "power",
+    "road",
+    "street",
+    "structures",
+    "transformer",
+    "urban",
+    "utility"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/modular_electricity_poles"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Lantern_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Lantern 01",
+   "tags": [
+    "antique",
+    "brass",
+    "bronze",
+    "copper",
+    "glass",
+    "hurricane",
+    "lamp",
+    "lantern",
+    "lighting",
+    "metal",
+    "oldfashioned",
+    "prop",
+    "props",
+    "vintage"
+   ],
+   "authors": [
+    "Rajil Jose Macatangay"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Lantern_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Chandelier_03",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Chandelier 03",
+   "tags": [
+    "ceiling",
+    "chandelier",
+    "decor",
+    "decorative",
+    "elegant",
+    "fixture",
+    "hanging",
+    "lighting",
+    "ornate"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Chandelier_03"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Chandelier_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Chandelier 01",
+   "tags": [
+    "ceiling",
+    "chandelier",
+    "decorative",
+    "fixture",
+    "hanging",
+    "lighting",
+    "ornate",
+    "vintage"
+   ],
+   "authors": [
+    "Kirill Sannikov"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Chandelier_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "modern_ceiling_lamp_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Modern Ceiling Lamp 01",
+   "tags": [
+    "ceiling lamp",
+    "decorative lighting",
+    "glass",
+    "hanging",
+    "hanging lamp",
+    "interior design",
+    "light",
+    "lighting",
+    "modern",
+    "modern decor",
+    "round"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "brass_candleholders",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Brass Candleholders",
+   "tags": [
+    "antique",
+    "brass",
+    "candleholders",
+    "classic",
+    "decorative",
+    "elegant",
+    "fancy",
+    "lighting",
+    "ornamental",
+    "ornate",
+    "pattern",
+    "vintage"
+   ],
+   "authors": [
+    "Tina"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/brass_candleholders"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "lightbulb_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Lightbulb 01",
+   "tags": [
+    "bulb",
+    "coil filament",
+    "collection: the_shed",
+    "filament",
+    "glass bulb",
+    "globe",
+    "illumination",
+    "incandescent",
+    "lamp",
+    "light",
+    "lighting",
+    "shed"
+   ],
+   "authors": [
+    "Josh Dean"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/lightbulb_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "desk_lamp_arm_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Desk Lamp Arm 01",
+   "tags": [
+    "arm",
+    "collection: the_shed",
+    "desk",
+    "fixed",
+    "industrial",
+    "lamp",
+    "light",
+    "lighting",
+    "mounted",
+    "rigged",
+    "table"
+   ],
+   "authors": [
+    "Yann Kervran",
+    "Kuutti Siitonen"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/desk_lamp_arm_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "street_lamp_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Street Lamp 02",
+   "tags": [
+    "city",
+    "collection: hidden_alley",
+    "industrial",
+    "lamppost",
+    "light",
+    "lighting",
+    "night",
+    "outdoor",
+    "pole",
+    "road",
+    "sidewalk",
+    "street",
+    "urban"
+   ],
+   "authors": [
+    "Josh Dean"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/street_lamp_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Camera_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Camera 01",
+   "tags": [
+    "analog",
+    "antique",
+    "camera",
+    "classic",
+    "electronics",
+    "lens",
+    "ornate",
+    "photography",
+    "props",
+    "retro",
+    "vintage"
+   ],
+   "authors": [
+    "Rajil Jose Macatangay"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Camera_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Television_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Television 01",
+   "tags": [
+    "audio",
+    "collection: the_shed",
+    "electronics",
+    "furniture",
+    "metal",
+    "prop",
+    "props",
+    "television",
+    "tv",
+    "video",
+    "vintage",
+    "wood"
+   ],
+   "authors": [
+    "Gabriel Radi\u0107"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Television_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "tea_set_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Tea Set 01",
+   "tags": [
+    "antique",
+    "ceramic",
+    "coffee",
+    "cup",
+    "decorative",
+    "dishes",
+    "english",
+    "floral",
+    "food",
+    "ornate",
+    "props",
+    "tea",
+    "victorian",
+    "vintage"
+   ],
+   "authors": [
+    "James Ray Cock",
+    "Rico Cilliers",
+    "Jurita Burger"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/tea_set_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "dry_branches_medium_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Dry Branches Medium 01",
+   "tags": [
+    "botany",
+    "branches",
+    "collection: pine_forest",
+    "collection: verdant_trail",
+    "dead",
+    "dry",
+    "foliage",
+    "forest",
+    "ground cover",
+    "jungle",
+    "medium",
+    "natural",
+    "nature",
+    "outdoor",
+    "plant",
+    "plants",
+    "props",
+    "shrub",
+    "stick",
+    "twig",
+    "wood"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/dry_branches_medium_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "alarm_clock_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Alarm Clock 01",
+   "tags": [
+    "90s",
+    "alarm",
+    "aqua",
+    "bedside",
+    "blue",
+    "clock",
+    "decorative",
+    "old",
+    "props",
+    "rigged",
+    "time",
+    "watch"
+   ],
+   "authors": [
+    "Yann Kervran",
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/alarm_clock_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "book_encyclopedia_set_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Book Encyclopedia Set 01",
+   "tags": [
+    "books",
+    "bookshelf",
+    "decorative",
+    "encyclopedia",
+    "library",
+    "props",
+    "reading",
+    "set"
+   ],
+   "authors": [
+    "John Malcolm"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/book_encyclopedia_set_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "treasure_chest",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Treasure Chest",
+   "tags": [
+    "antique",
+    "box",
+    "chest",
+    "collection: smugglers_cove",
+    "colonial",
+    "container",
+    "containers",
+    "crate",
+    "decorative",
+    "gold",
+    "maritime",
+    "metal",
+    "old",
+    "ornate",
+    "pirates",
+    "prop",
+    "props",
+    "treasure",
+    "wood",
+    "wooden",
+    "worn"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/treasure_chest"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Ukulele_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Ukulele 01",
+   "tags": [
+    "guitar",
+    "instrument",
+    "music",
+    "prop",
+    "props",
+    "ukulele",
+    "wood"
+   ],
+   "authors": [
+    "Joseph Burgan"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Ukulele_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "cannon_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Cannon 01",
+   "tags": [
+    "barrel",
+    "cannon",
+    "cast",
+    "cast iron",
+    "collection: smugglers_cove",
+    "colonial",
+    "cove",
+    "gun",
+    "gunpowder",
+    "iron",
+    "maritime",
+    "metal",
+    "old",
+    "pirates",
+    "prop",
+    "props",
+    "rigged",
+    "ship",
+    "weapon",
+    "wooden"
+   ],
+   "authors": [
+    "Yann Kervran",
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/cannon_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "cassette_player",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Cassette Player",
+   "tags": [
+    "analog",
+    "audio",
+    "cassette tape",
+    "classic",
+    "device",
+    "electronics",
+    "gadget",
+    "music",
+    "nostalgia",
+    "old school",
+    "portable",
+    "props",
+    "retro",
+    "vintage",
+    "walkman"
+   ],
+   "authors": [
+    "Oday Abuzaeed"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/cassette_player"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Drill_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Drill 01",
+   "tags": [
+    "collection: the_shed",
+    "drill",
+    "electronics",
+    "metal",
+    "plastic",
+    "prop",
+    "props",
+    "tool",
+    "tools"
+   ],
+   "authors": [
+    "Fernando Quinn"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Drill_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "baseball_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Baseball 01",
+   "tags": [
+    "ball",
+    "baseball",
+    "child",
+    "kids",
+    "props",
+    "round",
+    "sport",
+    "stitches",
+    "toy"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/baseball_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "brass_vase_03",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Brass Vase 03",
+   "tags": [
+    "antique",
+    "brass",
+    "container",
+    "containers",
+    "copper",
+    "decor",
+    "decorative",
+    "fancy",
+    "gold",
+    "metal",
+    "old",
+    "ornate",
+    "pattern",
+    "pitcher",
+    "prop",
+    "props",
+    "vase",
+    "vases"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/brass_vase_03"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "brass_goblets",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Brass Goblets",
+   "tags": [
+    "antique",
+    "brass",
+    "chalice",
+    "container",
+    "containers",
+    "cup",
+    "decorative",
+    "dishes",
+    "engraved",
+    "fancy",
+    "goblet",
+    "old",
+    "ornate",
+    "props",
+    "vintage"
+   ],
+   "authors": [
+    "Tina"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/brass_goblets"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "grass_medium_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Grass Medium 01",
+   "tags": [
+    "botany",
+    "collection: pine_forest",
+    "field",
+    "foliage",
+    "grass",
+    "green",
+    "ground cover",
+    "meadow",
+    "natural",
+    "nature",
+    "outdoor",
+    "plant",
+    "shrub",
+    "small"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/grass_medium_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "tree_small_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Tree Small 02",
+   "tags": [
+    "bark",
+    "botany",
+    "branches",
+    "burkea africana",
+    "collection: verdant_trail",
+    "foliage",
+    "forest",
+    "garden",
+    "geometry nodes",
+    "green",
+    "jungle",
+    "leaf",
+    "leaves",
+    "medium",
+    "natural",
+    "nature",
+    "outdoor",
+    "plant",
+    "plants",
+    "small",
+    "tree",
+    "trees",
+    "trunk",
+    "wild syringa"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "jacaranda_tree",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Jacaranda Tree",
+   "tags": [
+    "bark",
+    "botany",
+    "collection: verdant_trail",
+    "foliage",
+    "forest",
+    "geometry nodes",
+    "green",
+    "jacaranda",
+    "jungle",
+    "leaf",
+    "leaves",
+    "natural",
+    "nature",
+    "outdoor",
+    "plant",
+    "plants",
+    "tree",
+    "trees",
+    "trunk"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "grass_bermuda_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Grass Bermuda 01",
+   "tags": [
+    "bermuda",
+    "botany",
+    "collection: smugglers_cove",
+    "field",
+    "foliage",
+    "grass",
+    "green",
+    "ground cover",
+    "natural",
+    "nature",
+    "outdoor",
+    "plant",
+    "shrub",
+    "small"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/grass_bermuda_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "rock_moss_set_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Rock Moss Set 02",
+   "tags": [
+    "collection: pine_forest",
+    "dirt",
+    "nature",
+    "outdoor",
+    "pebbles",
+    "rock",
+    "rocks",
+    "stones"
+   ],
+   "authors": [
+    "Kless Gyzen"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/rock_moss_set_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "celandine_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Celandine 01",
+   "tags": [
+    "botany",
+    "celandine",
+    "field",
+    "floral",
+    "flower",
+    "flowers",
+    "green",
+    "ground cover",
+    "leaf",
+    "leaves",
+    "meadow",
+    "natural",
+    "nature",
+    "outdoor",
+    "plant",
+    "plants",
+    "shrub",
+    "small"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/celandine_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "fir_tree_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Fir Tree 01",
+   "tags": [
+    "bark",
+    "branches",
+    "collection: pine_forest",
+    "coniferous",
+    "environment",
+    "fir",
+    "foliage",
+    "forest",
+    "geometry nodes",
+    "nature",
+    "needles",
+    "plants",
+    "tall",
+    "tree",
+    "trees",
+    "trunk",
+    "twig",
+    "woodland"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/fir_tree_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "dandelion_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Dandelion 01",
+   "tags": [
+    "botany",
+    "bush",
+    "field",
+    "floral",
+    "flower",
+    "flowers",
+    "foliage",
+    "green",
+    "ground cover",
+    "leaf",
+    "meadow",
+    "nature",
+    "outdoor",
+    "plant",
+    "plants",
+    "shrub",
+    "small"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/dandelion_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "food_apple_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Food Apple 01",
+   "tags": [
+    "apple",
+    "food",
+    "fresh",
+    "fruit",
+    "fruitbowl",
+    "nature",
+    "organic",
+    "red",
+    "ripe",
+    "ripe apple",
+    "stem"
+   ],
+   "authors": [
+    "Oliver Harries"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/food_apple_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "fir_sapling_medium",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Fir Sapling Medium",
+   "tags": [
+    "branches",
+    "collection: pine_forest",
+    "coniferous",
+    "environment",
+    "fir",
+    "foliage",
+    "geometry nodes",
+    "medium",
+    "nature",
+    "needles",
+    "plants",
+    "sapling",
+    "tree",
+    "trees",
+    "woodland"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/fir_sapling_medium"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "grass_medium_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Grass Medium 02",
+   "tags": [
+    "collection: verdant_trail",
+    "environment",
+    "field",
+    "foliage",
+    "geometry nodes",
+    "grass",
+    "green",
+    "ground",
+    "ground cover",
+    "lawn",
+    "meadow",
+    "natural",
+    "nature",
+    "pasture",
+    "plant",
+    "plants",
+    "shrub",
+    "small",
+    "undergrowth",
+    "vegetation"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/grass_medium_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "street_rat",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Street Rat",
+   "tags": [
+    "alleyway",
+    "animal",
+    "collection: hidden_alley",
+    "creature",
+    "feral",
+    "mouse",
+    "nature",
+    "pest",
+    "rat",
+    "rodent",
+    "vermin"
+   ],
+   "authors": [
+    "Sean Buckley"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/street_rat"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "shrub_sorrel_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Shrub Sorrel 01",
+   "tags": [
+    "bush",
+    "collection: smugglers_cove",
+    "field",
+    "floral",
+    "flower",
+    "flowers",
+    "forest",
+    "green",
+    "leaf",
+    "leaves",
+    "nature",
+    "plants",
+    "potplant",
+    "shrub",
+    "small",
+    "sorrel"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/shrub_sorrel_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "anthurium_botany_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Anthurium Botany 01",
+   "tags": [
+    "botany",
+    "bush",
+    "collection: smugglers_cove",
+    "collection: the_shed",
+    "forest",
+    "green",
+    "jungle",
+    "leaf",
+    "leaves",
+    "nature",
+    "outdoor",
+    "plant",
+    "plants",
+    "shrub"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/anthurium_botany_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Megaphone_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Megaphone 01",
+   "tags": [
+    "amplifier",
+    "announcement",
+    "audio",
+    "device",
+    "electronics",
+    "loudspeaker",
+    "megaphone",
+    "plastic",
+    "props",
+    "tools"
+   ],
+   "authors": [
+    "Ethan Simon-Law"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Megaphone_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "security_camera_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Security Camera 02",
+   "tags": [
+    "appliances",
+    "camera",
+    "cctv",
+    "collection: hidden_alley",
+    "electronics",
+    "industrial",
+    "infrastructure",
+    "monitoring",
+    "police",
+    "rigged",
+    "security",
+    "surveillance",
+    "utility"
+   ],
+   "authors": [
+    "Garrison Gager",
+    "Yann Kervran"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/security_camera_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "electric_stove",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Electric Stove",
+   "tags": [
+    "appliances",
+    "cooking",
+    "cooking equipment",
+    "cooktop",
+    "electronics",
+    "kitchen",
+    "kitchen appliance",
+    "oven",
+    "props",
+    "rigged",
+    "simple",
+    "stovetop",
+    "white"
+   ],
+   "authors": [
+    "Kuutti Siitonen"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/electric_stove"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "ceiling_fan",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Ceiling Fan",
+   "tags": [
+    "air circulation",
+    "appliances",
+    "ceiling",
+    "cooling",
+    "electronics",
+    "fan",
+    "fixture",
+    "interior",
+    "utility",
+    "ventilation"
+   ],
+   "authors": [
+    "Ulan Cabanilla"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/ceiling_fan"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "lightbulb_led",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Lightbulb Led",
+   "tags": [
+    "collection: the_shed",
+    "electronics",
+    "globe",
+    "indoor",
+    "interrior",
+    "light",
+    "lighting",
+    "shed"
+   ],
+   "authors": [
+    "Josh Dean"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/lightbulb_led"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "vintage_video_camera",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Vintage Video Camera",
+   "tags": [
+    "appliances",
+    "camera",
+    "cinematic",
+    "electronics",
+    "film",
+    "old",
+    "photography",
+    "recording",
+    "tape",
+    "video",
+    "vintage",
+    "world war 2"
+   ],
+   "authors": [
+    "James Ray Cock",
+    "Jenelle van Heerden"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/vintage_video_camera"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "croissant",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Croissant",
+   "tags": [
+    "baked goods",
+    "bakery",
+    "breakfast",
+    "food",
+    "french",
+    "pastry",
+    "props",
+    "savory"
+   ],
+   "authors": [
+    "Greg Zaal",
+    "Dario Barresi"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/croissant"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "food_lime_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Food Lime 01",
+   "tags": [
+    "citrus",
+    "food",
+    "fresh",
+    "fruit",
+    "fruitbowl",
+    "green",
+    "lemon",
+    "lime",
+    "nature"
+   ],
+   "authors": [
+    "Oliver Harries"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/food_lime_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "food_pomegranate_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Food Pomegranate 01",
+   "tags": [
+    "calyx",
+    "food",
+    "fresh fruit",
+    "fruit",
+    "fruitbowl",
+    "nature",
+    "pomegranite",
+    "produce",
+    "raw",
+    "red",
+    "ripe"
+   ],
+   "authors": [
+    "Oliver Harries"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/food_pomegranate_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "lemon",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Lemon",
+   "tags": [
+    "cooking",
+    "culinary",
+    "food",
+    "ingredients",
+    "organic",
+    "produce",
+    "props",
+    "vegetable",
+    "vegetables"
+   ],
+   "authors": [
+    "Kuutti Siitonen"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/lemon"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "wooden_hammer_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Wooden Hammer 01",
+   "tags": [
+    "collection: the_shed",
+    "craftsmanship",
+    "dirty",
+    "hammer",
+    "hardware",
+    "industrial",
+    "mallet",
+    "metal",
+    "nails",
+    "old",
+    "props",
+    "tools",
+    "used",
+    "wooden",
+    "woodwork",
+    "workshop",
+    "worn"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/wooden_hammer_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "watering_can_metal_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Watering Can Metal 01",
+   "tags": [
+    "collection: the_shed",
+    "containers",
+    "farm",
+    "farmhouse",
+    "garage",
+    "garden",
+    "gardening",
+    "irrigation",
+    "landscaping",
+    "metal",
+    "outdoor",
+    "props",
+    "shed",
+    "tools"
+   ],
+   "authors": [
+    "Charles Nderitu"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/watering_can_metal_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "spray_paint_bottles_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Spray Paint Bottles 02",
+   "tags": [
+    "collection: hidden_alley",
+    "graffiti",
+    "industrial",
+    "paint",
+    "props",
+    "spray paint",
+    "street art",
+    "tools",
+    "urban art"
+   ],
+   "authors": [
+    "Riley Queen"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/spray_paint_bottles_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "small_oil_can_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Small Oil Can 01",
+   "tags": [
+    "can",
+    "collection: the_shed",
+    "dropper",
+    "fuel",
+    "industrial",
+    "mechanic",
+    "oil",
+    "props",
+    "repair",
+    "tools"
+   ],
+   "authors": [
+    "Raven van de Werken"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/small_oil_can_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "rusted_spade_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Rusted Spade 01",
+   "tags": [
+    "collection: the_shed",
+    "colonial",
+    "digging",
+    "farm",
+    "farmhouse",
+    "garden",
+    "gardening",
+    "greenhouse",
+    "old",
+    "props",
+    "shed",
+    "spade",
+    "tools",
+    "vintage",
+    "wood",
+    "wooden",
+    "workshop",
+    "worn"
+   ],
+   "authors": [
+    "Blemonade"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/rusted_spade_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "lubricant_spray",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Lubricant Spray",
+   "tags": [
+    "aerosol",
+    "can",
+    "cleaning",
+    "clutter",
+    "collection: the_shed",
+    "containers",
+    "decorative",
+    "garage",
+    "grease",
+    "lubricant",
+    "machinery",
+    "maintenance",
+    "metal",
+    "metal can",
+    "oil",
+    "props",
+    "rust prevention",
+    "shed",
+    "spray",
+    "tools",
+    "workshop"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/lubricant_spray"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "ship_pinnace",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Ship Pinnace",
+   "tags": [
+    "boat",
+    "collection: smugglers_cove",
+    "colonial",
+    "commercial",
+    "maritime",
+    "ocean",
+    "old",
+    "pirates",
+    "rigged",
+    "sail",
+    "sea",
+    "ship",
+    "ships",
+    "wood",
+    "wooden"
+   ],
+   "authors": [
+    "James Ray Cock",
+    "Rico Cilliers",
+    "Nicol\u00f2 Zubbini",
+    "Yann Kervran"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/ship_pinnace"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "dead_tree_trunk_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Dead Tree Trunk 02",
+   "tags": [
+    "bark",
+    "collection: verdant_trail",
+    "dead",
+    "debris",
+    "decayed",
+    "dry",
+    "environment",
+    "forest floor",
+    "ground cover",
+    "log",
+    "nature",
+    "plants",
+    "rough texture",
+    "stump",
+    "tree trunk",
+    "trees",
+    "trunk",
+    "woodland"
+   ],
+   "authors": [
+    "Jenelle van Heerden",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/dead_tree_trunk_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "pine_tree_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Pine Tree 01",
+   "tags": [
+    "bark",
+    "branches",
+    "collection: pine_forest",
+    "coniferous",
+    "environment",
+    "evergreen",
+    "foliage",
+    "forest",
+    "geometry nodes",
+    "natural",
+    "nature",
+    "needles",
+    "pine",
+    "plants",
+    "tree",
+    "trees",
+    "trunk",
+    "vegetation",
+    "woodland"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/pine_tree_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "modular_fort_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Modular Fort 01",
+   "tags": [
+    "ancient",
+    "building",
+    "buildings",
+    "castle",
+    "collection: smugglers_cove",
+    "colonial",
+    "fort",
+    "modular",
+    "old",
+    "ramparts",
+    "stone",
+    "structure",
+    "structures",
+    "wall"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/modular_fort_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "nettle_plant",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Nettle Plant",
+   "tags": [
+    "botany",
+    "bush",
+    "collection: the_shed",
+    "field",
+    "floral",
+    "foliage",
+    "forest",
+    "green",
+    "ground cover",
+    "jungle",
+    "leaf",
+    "leaves",
+    "meadow",
+    "natural",
+    "nature",
+    "nettle",
+    "outdoor",
+    "plant",
+    "plants",
+    "shrub"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/nettle_plant"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "searsia_lucida",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Searsia Lucida",
+   "tags": [
+    "botany",
+    "bush",
+    "collection: namaqualand",
+    "dry",
+    "karoo",
+    "nature",
+    "plants",
+    "shrub",
+    "south africa",
+    "stick",
+    "trees"
+   ],
+   "authors": [
+    "James Ray Cock",
+    "Jenelle van Heerden"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/searsia_lucida"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "Rockingchair_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Rockingchair 01",
+   "tags": [
+    "antique style",
+    "armrest",
+    "chair",
+    "curved legs",
+    "decorative",
+    "furniture",
+    "prop",
+    "rocking",
+    "rocking chair",
+    "seating",
+    "slatted backrest",
+    "solid wood",
+    "traditional",
+    "vintage",
+    "wood"
+   ],
+   "authors": [
+    "Jorge Camacho"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/Rockingchair_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "wooden_picnic_table",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Wooden Picnic Table",
+   "tags": [
+    "bench",
+    "countryside",
+    "furniture",
+    "old",
+    "outdoor",
+    "outdoor seating",
+    "park",
+    "seating",
+    "table",
+    "vintage",
+    "weathered",
+    "worn"
+   ],
+   "authors": [
+    "Ulan Cabanilla"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/wooden_picnic_table"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "vintage_grandfather_clock_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Vintage Grandfather Clock 01",
+   "tags": [
+    "antique",
+    "appliances",
+    "clock",
+    "decorative",
+    "fancy",
+    "old",
+    "ornate",
+    "rigged",
+    "time",
+    "vintage",
+    "wooden"
+   ],
+   "authors": [
+    "Yann Kervran",
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/vintage_grandfather_clock_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "fancy_picture_frame_02",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Fancy Picture Frame 02",
+   "tags": [
+    "antique",
+    "art",
+    "decorative",
+    "dutch",
+    "fancy",
+    "frame",
+    "oil",
+    "old",
+    "painting",
+    "picture",
+    "vintage",
+    "wall decoration"
+   ],
+   "authors": [
+    "Rob Tuytel",
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/fancy_picture_frame_02"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "SchoolChair_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "School Chair 01",
+   "tags": [
+    "chair",
+    "furniture",
+    "metal",
+    "plastic",
+    "prop",
+    "school",
+    "seating"
+   ],
+   "authors": [
+    "Ethan Place"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/SchoolChair_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "modular_wooden_pier",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Modular Wooden Pier",
+   "tags": [
+    "collection: smugglers_cove",
+    "dock",
+    "jetty",
+    "landing",
+    "maritime",
+    "modular",
+    "mossy",
+    "ocean",
+    "old",
+    "pier",
+    "scaffolding",
+    "sea",
+    "ship",
+    "structure",
+    "structures",
+    "water",
+    "wharf",
+    "wood",
+    "wooden",
+    "worn"
+   ],
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/modular_wooden_pier"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "coffee_table_round_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Coffee Table Round 01",
+   "tags": [
+    "cocktail",
+    "coffee",
+    "contemporary",
+    "furniture",
+    "marble",
+    "metal",
+    "modern",
+    "sleek",
+    "table",
+    "tea"
+   ],
+   "authors": [
+    "Ulan Cabanilla"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/coffee_table_round_01"
+  },
+  {
+   "source": "polyhaven",
+   "asset_id": "vintage_wooden_drawer_01",
+   "kind": "model",
+   "res": "1k",
+   "group": "env/model",
+   "name": "Vintage Wooden Drawer 01",
+   "tags": [
+    "cabinet",
+    "drawer",
+    "filing",
+    "furniture",
+    "office",
+    "old",
+    "shelves",
+    "table",
+    "vintage",
+    "wooden",
+    "worn"
+   ],
+   "authors": [
+    "James Ray Cock"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://polyhaven.com/license",
+   "source_url": "https://polyhaven.com/a/vintage_wooden_drawer_01"
+  }
+ ]
+}

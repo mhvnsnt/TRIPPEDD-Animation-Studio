@@ -1,0 +1,3594 @@
+{
+ "repo": "ConcreteDragon",
+ "ref": "HEAD",
+ "commit": "eb8af56caf07cfdc717f3357f982e70118db2bab",
+ "generated_at": "2026-10-08T00:29:38-0400",
+ "default_license": "PROPRIETARY-TRIPPEDD",
+ "counts_by_type": {
+  "stage": 123,
+  "sfx": 21
+ },
+ "lfs_patterns": [],
+ "note": "repo-original media contributed to the shared TRIPPEDD-Animation-Studio index; sha256 UNKNOWN until verified",
+ "assets": [
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-a.fbx",
+   "type": "stage",
+   "name": "building-a",
+   "bytes": 56672,
+   "git_blob_sha1": "9928084b6bec99f18088b89fb21922cb46b90004",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9928084b6bec99f18088b89fb21922cb46b90004"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-b.fbx",
+   "type": "stage",
+   "name": "building-b",
+   "bytes": 56096,
+   "git_blob_sha1": "5c1faf86e1e4dd8e0714f0f9050cb02ea78f06bc",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5c1faf86e1e4dd8e0714f0f9050cb02ea78f06bc"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-c.fbx",
+   "type": "stage",
+   "name": "building-c",
+   "bytes": 57920,
+   "git_blob_sha1": "b3922c98cb2c3a359023c4f6985d876b68216321",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b3922c98cb2c3a359023c4f6985d876b68216321"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-d.fbx",
+   "type": "stage",
+   "name": "building-d",
+   "bytes": 56320,
+   "git_blob_sha1": "426ff105b04f1b89a9c7124031fac9b1b9f4b21a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "426ff105b04f1b89a9c7124031fac9b1b9f4b21a"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-e.fbx",
+   "type": "stage",
+   "name": "building-e",
+   "bytes": 64192,
+   "git_blob_sha1": "7dd27edb97ed0ff68d9378641f8e87d838eb8f40",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7dd27edb97ed0ff68d9378641f8e87d838eb8f40"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-f.fbx",
+   "type": "stage",
+   "name": "building-f",
+   "bytes": 71216,
+   "git_blob_sha1": "3745384a1a97fef93008a865f3e4f9943fb3f0c3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3745384a1a97fef93008a865f3e4f9943fb3f0c3"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-g.fbx",
+   "type": "stage",
+   "name": "building-g",
+   "bytes": 73536,
+   "git_blob_sha1": "c9d7d8982baf1cdc891e9fa997aaf49705338476",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c9d7d8982baf1cdc891e9fa997aaf49705338476"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-h.fbx",
+   "type": "stage",
+   "name": "building-h",
+   "bytes": 62960,
+   "git_blob_sha1": "dfb56febfc1c8f62a5ba76b4c0cef89548ff56d7",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dfb56febfc1c8f62a5ba76b4c0cef89548ff56d7"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-i.fbx",
+   "type": "stage",
+   "name": "building-i",
+   "bytes": 85424,
+   "git_blob_sha1": "18db90d6801c03acf3619df20f97ac19c43bf37d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "18db90d6801c03acf3619df20f97ac19c43bf37d"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-j.fbx",
+   "type": "stage",
+   "name": "building-j",
+   "bytes": 154032,
+   "git_blob_sha1": "d8bedc04be2af014a8e59e87abbd4a4ba5abab43",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d8bedc04be2af014a8e59e87abbd4a4ba5abab43"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-k.fbx",
+   "type": "stage",
+   "name": "building-k",
+   "bytes": 98816,
+   "git_blob_sha1": "504579d671d729eca05621e09fd21e91fe5966e4",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "504579d671d729eca05621e09fd21e91fe5966e4"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-l.fbx",
+   "type": "stage",
+   "name": "building-l",
+   "bytes": 110864,
+   "git_blob_sha1": "5046535149603bfe04d119d7ebae90492f39ceeb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5046535149603bfe04d119d7ebae90492f39ceeb"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-m.fbx",
+   "type": "stage",
+   "name": "building-m",
+   "bytes": 109696,
+   "git_blob_sha1": "f7e23049cc1df748ea928edc20b08c73184e4d88",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f7e23049cc1df748ea928edc20b08c73184e4d88"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-n.fbx",
+   "type": "stage",
+   "name": "building-n",
+   "bytes": 129408,
+   "git_blob_sha1": "e238d6bc792d3e5c940654dc3f26565b101046f7",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e238d6bc792d3e5c940654dc3f26565b101046f7"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-skyscraper-a.fbx",
+   "type": "stage",
+   "name": "building-skyscraper-a",
+   "bytes": 56832,
+   "git_blob_sha1": "d4958af1e5c785fb0d574bd7b8616ebdf516a94f",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d4958af1e5c785fb0d574bd7b8616ebdf516a94f"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-skyscraper-b.fbx",
+   "type": "stage",
+   "name": "building-skyscraper-b",
+   "bytes": 63296,
+   "git_blob_sha1": "a60271778169852aa43c1c04faa9a5ca3d561a25",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a60271778169852aa43c1c04faa9a5ca3d561a25"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-skyscraper-c.fbx",
+   "type": "stage",
+   "name": "building-skyscraper-c",
+   "bytes": 69344,
+   "git_blob_sha1": "e72de5e9823f84ac48030962bb0bfb6c83d51edb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e72de5e9823f84ac48030962bb0bfb6c83d51edb"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-skyscraper-d.fbx",
+   "type": "stage",
+   "name": "building-skyscraper-d",
+   "bytes": 73200,
+   "git_blob_sha1": "17eb016775ead47bfa025b32bc4d7a53a3e08373",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "17eb016775ead47bfa025b32bc4d7a53a3e08373"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/building-skyscraper-e.fbx",
+   "type": "stage",
+   "name": "building-skyscraper-e",
+   "bytes": 51616,
+   "git_blob_sha1": "39d226064118b9ddb49f7156f47ff000fa8d52b6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "39d226064118b9ddb49f7156f47ff000fa8d52b6"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/detail-awning-wide.fbx",
+   "type": "stage",
+   "name": "detail-awning-wide",
+   "bytes": 28576,
+   "git_blob_sha1": "606bb510df181687ca84bd0ff502fb26fc7adb55",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "606bb510df181687ca84bd0ff502fb26fc7adb55"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/detail-awning.fbx",
+   "type": "stage",
+   "name": "detail-awning",
+   "bytes": 28528,
+   "git_blob_sha1": "247f105d915277b9d0c2c9f1cfeefaa65ac4859b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "247f105d915277b9d0c2c9f1cfeefaa65ac4859b"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/detail-overhang-wide.fbx",
+   "type": "stage",
+   "name": "detail-overhang-wide",
+   "bytes": 26576,
+   "git_blob_sha1": "c46e58dd99043763df42ef6d6b885f7a0cbff59a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c46e58dd99043763df42ef6d6b885f7a0cbff59a"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/detail-overhang.fbx",
+   "type": "stage",
+   "name": "detail-overhang",
+   "bytes": 26560,
+   "git_blob_sha1": "baf923cf101083220f80230aec81a89823785b79",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "baf923cf101083220f80230aec81a89823785b79"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/detail-parasol-a.fbx",
+   "type": "stage",
+   "name": "detail-parasol-a",
+   "bytes": 26608,
+   "git_blob_sha1": "3a145715abd2773853baaa6cb95b081da7557f84",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3a145715abd2773853baaa6cb95b081da7557f84"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/detail-parasol-b.fbx",
+   "type": "stage",
+   "name": "detail-parasol-b",
+   "bytes": 27536,
+   "git_blob_sha1": "941e662e05a9a47318ab0c8a92e067a55d0dee8c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "941e662e05a9a47318ab0c8a92e067a55d0dee8c"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-a.fbx",
+   "type": "stage",
+   "name": "low-detail-building-a",
+   "bytes": 27760,
+   "git_blob_sha1": "0c0e4d8a69019a2c44a1c18aea0d47add7796bed",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0c0e4d8a69019a2c44a1c18aea0d47add7796bed"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-b.fbx",
+   "type": "stage",
+   "name": "low-detail-building-b",
+   "bytes": 27968,
+   "git_blob_sha1": "ff98bc0cd48d7d6509daa85ed94dfad7924fff9c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ff98bc0cd48d7d6509daa85ed94dfad7924fff9c"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-c.fbx",
+   "type": "stage",
+   "name": "low-detail-building-c",
+   "bytes": 26864,
+   "git_blob_sha1": "840f9b6067997a4dc5161496fe0bd54422181e14",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "840f9b6067997a4dc5161496fe0bd54422181e14"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-d.fbx",
+   "type": "stage",
+   "name": "low-detail-building-d",
+   "bytes": 25936,
+   "git_blob_sha1": "e7581afec74f0d81fa3d44a44b03b015ebbf121d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e7581afec74f0d81fa3d44a44b03b015ebbf121d"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-e.fbx",
+   "type": "stage",
+   "name": "low-detail-building-e",
+   "bytes": 26160,
+   "git_blob_sha1": "f2aa3207410f49a137dc8cdfbb0fd03f45f37838",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f2aa3207410f49a137dc8cdfbb0fd03f45f37838"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-f.fbx",
+   "type": "stage",
+   "name": "low-detail-building-f",
+   "bytes": 25504,
+   "git_blob_sha1": "072da075f15d1389c270b5cb89c6fbfac287c04d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "072da075f15d1389c270b5cb89c6fbfac287c04d"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-g.fbx",
+   "type": "stage",
+   "name": "low-detail-building-g",
+   "bytes": 27312,
+   "git_blob_sha1": "ec6b19c52a63eec1887d1b7a11532f9b9119eaf0",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ec6b19c52a63eec1887d1b7a11532f9b9119eaf0"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-h.fbx",
+   "type": "stage",
+   "name": "low-detail-building-h",
+   "bytes": 31072,
+   "git_blob_sha1": "2d2f44cc37079b82379ce5376a985a650fd39f09",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2d2f44cc37079b82379ce5376a985a650fd39f09"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-i.fbx",
+   "type": "stage",
+   "name": "low-detail-building-i",
+   "bytes": 26688,
+   "git_blob_sha1": "ffe8e1ec72604163c216380a6241bf253d6c8c3a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ffe8e1ec72604163c216380a6241bf253d6c8c3a"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-j.fbx",
+   "type": "stage",
+   "name": "low-detail-building-j",
+   "bytes": 27936,
+   "git_blob_sha1": "e425617182787ca26928ac7c81661fee07c56ca2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e425617182787ca26928ac7c81661fee07c56ca2"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-k.fbx",
+   "type": "stage",
+   "name": "low-detail-building-k",
+   "bytes": 25392,
+   "git_blob_sha1": "5040fbbeecd3106248497b0aa6c6cee89acc62f8",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5040fbbeecd3106248497b0aa6c6cee89acc62f8"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-l.fbx",
+   "type": "stage",
+   "name": "low-detail-building-l",
+   "bytes": 26784,
+   "git_blob_sha1": "cc65ac3eb9e05ae1bd972cf1fba870c840a416c5",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cc65ac3eb9e05ae1bd972cf1fba870c840a416c5"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-m.fbx",
+   "type": "stage",
+   "name": "low-detail-building-m",
+   "bytes": 27872,
+   "git_blob_sha1": "20f760c4e2182cbc286b9b5b7bf1d82a1bf48523",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "20f760c4e2182cbc286b9b5b7bf1d82a1bf48523"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-n.fbx",
+   "type": "stage",
+   "name": "low-detail-building-n",
+   "bytes": 26592,
+   "git_blob_sha1": "d4ba4e423f2fdcdb95a724d9ed95435743db1e9a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d4ba4e423f2fdcdb95a724d9ed95435743db1e9a"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-wide-a.fbx",
+   "type": "stage",
+   "name": "low-detail-building-wide-a",
+   "bytes": 27040,
+   "git_blob_sha1": "7032ce4a8ba3294017aac521159f714152a0d9bc",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7032ce4a8ba3294017aac521159f714152a0d9bc"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/FBX format/low-detail-building-wide-b.fbx",
+   "type": "stage",
+   "name": "low-detail-building-wide-b",
+   "bytes": 28704,
+   "git_blob_sha1": "39613113e69b950ff4c42454b814bd22abcad184",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "fbx",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "39613113e69b950ff4c42454b814bd22abcad184"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-a.glb",
+   "type": "stage",
+   "name": "building-a",
+   "bytes": 108936,
+   "git_blob_sha1": "0b56b4920f87b81168d5cd0ff98f90a04325d5e7",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0b56b4920f87b81168d5cd0ff98f90a04325d5e7"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-b.glb",
+   "type": "stage",
+   "name": "building-b",
+   "bytes": 106408,
+   "git_blob_sha1": "532df2d5b43315f3180fd01678fc966e68a060e4",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "532df2d5b43315f3180fd01678fc966e68a060e4"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-c.glb",
+   "type": "stage",
+   "name": "building-c",
+   "bytes": 102788,
+   "git_blob_sha1": "dfcc5e77b1066dacc1710a1f72bc022fbe29bfad",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dfcc5e77b1066dacc1710a1f72bc022fbe29bfad"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-d.glb",
+   "type": "stage",
+   "name": "building-d",
+   "bytes": 95160,
+   "git_blob_sha1": "e0cbc7afc3a371038f9e67c7b7942db8a36ce966",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e0cbc7afc3a371038f9e67c7b7942db8a36ce966"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-e.glb",
+   "type": "stage",
+   "name": "building-e",
+   "bytes": 128208,
+   "git_blob_sha1": "d8307c3788c7473d82f095c4b2fcb11fa6d4767c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d8307c3788c7473d82f095c4b2fcb11fa6d4767c"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-f.glb",
+   "type": "stage",
+   "name": "building-f",
+   "bytes": 148952,
+   "git_blob_sha1": "7f6de0e56b54ed647e8c123d1be810b740d675db",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7f6de0e56b54ed647e8c123d1be810b740d675db"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-g.glb",
+   "type": "stage",
+   "name": "building-g",
+   "bytes": 166356,
+   "git_blob_sha1": "62be75f3da46021933d9242e7a6baf0a5e2ba6ad",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "62be75f3da46021933d9242e7a6baf0a5e2ba6ad"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-h.glb",
+   "type": "stage",
+   "name": "building-h",
+   "bytes": 127384,
+   "git_blob_sha1": "d670a1f3e4afd4a351b9be68d62bd4472ff71a90",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d670a1f3e4afd4a351b9be68d62bd4472ff71a90"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-i.glb",
+   "type": "stage",
+   "name": "building-i",
+   "bytes": 209728,
+   "git_blob_sha1": "242c1b8b3622677f10f314f5edda802818c87093",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "242c1b8b3622677f10f314f5edda802818c87093"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-j.glb",
+   "type": "stage",
+   "name": "building-j",
+   "bytes": 440652,
+   "git_blob_sha1": "e8baaaabd4f1393e778a8db45fef4446484d05bc",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e8baaaabd4f1393e778a8db45fef4446484d05bc"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-k.glb",
+   "type": "stage",
+   "name": "building-k",
+   "bytes": 246976,
+   "git_blob_sha1": "bea29a0e53b167102df72ca56ebd071e0cc70884",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bea29a0e53b167102df72ca56ebd071e0cc70884"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-l.glb",
+   "type": "stage",
+   "name": "building-l",
+   "bytes": 290516,
+   "git_blob_sha1": "3a54d0ca83af0682d2051b7f8f32e00cb5d7ba96",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3a54d0ca83af0682d2051b7f8f32e00cb5d7ba96"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-m.glb",
+   "type": "stage",
+   "name": "building-m",
+   "bytes": 301004,
+   "git_blob_sha1": "1211b47a7c9e455910c0942a0ed6c1001c923d17",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1211b47a7c9e455910c0942a0ed6c1001c923d17"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-n.glb",
+   "type": "stage",
+   "name": "building-n",
+   "bytes": 341232,
+   "git_blob_sha1": "ca5d39bd4bb7ef1ed00af34dda97e8a9cadee9b9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ca5d39bd4bb7ef1ed00af34dda97e8a9cadee9b9"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-skyscraper-a.glb",
+   "type": "stage",
+   "name": "building-skyscraper-a",
+   "bytes": 111336,
+   "git_blob_sha1": "449484194633ce36e17d478f831dba88ac4049c3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "449484194633ce36e17d478f831dba88ac4049c3"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-skyscraper-b.glb",
+   "type": "stage",
+   "name": "building-skyscraper-b",
+   "bytes": 138480,
+   "git_blob_sha1": "a317a0f43c78664d0e97438147e4dbfbd01dfb45",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a317a0f43c78664d0e97438147e4dbfbd01dfb45"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-skyscraper-c.glb",
+   "type": "stage",
+   "name": "building-skyscraper-c",
+   "bytes": 149524,
+   "git_blob_sha1": "3e5b91dc23ad2425f07a192e38f20fc4dab6c9eb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3e5b91dc23ad2425f07a192e38f20fc4dab6c9eb"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-skyscraper-d.glb",
+   "type": "stage",
+   "name": "building-skyscraper-d",
+   "bytes": 167148,
+   "git_blob_sha1": "42db14a476aa47702b0a72a2e2295596cd0d9e4a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "42db14a476aa47702b0a72a2e2295596cd0d9e4a"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/building-skyscraper-e.glb",
+   "type": "stage",
+   "name": "building-skyscraper-e",
+   "bytes": 101880,
+   "git_blob_sha1": "54de531996ede8198ac2f421bb3f7bdb530b077d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "54de531996ede8198ac2f421bb3f7bdb530b077d"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/detail-awning-wide.glb",
+   "type": "stage",
+   "name": "detail-awning-wide",
+   "bytes": 5544,
+   "git_blob_sha1": "abb8e75afc468f37875cf516f8a895d2af32637f",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "abb8e75afc468f37875cf516f8a895d2af32637f"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/detail-awning.glb",
+   "type": "stage",
+   "name": "detail-awning",
+   "bytes": 5528,
+   "git_blob_sha1": "a64bb0a07412182eb6c4f877a5738b811db728c2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a64bb0a07412182eb6c4f877a5738b811db728c2"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/detail-overhang-wide.glb",
+   "type": "stage",
+   "name": "detail-overhang-wide",
+   "bytes": 6716,
+   "git_blob_sha1": "a5d480d2f4f8d8226f5829581f3dee9c7a15d8a1",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a5d480d2f4f8d8226f5829581f3dee9c7a15d8a1"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/detail-overhang.glb",
+   "type": "stage",
+   "name": "detail-overhang",
+   "bytes": 6704,
+   "git_blob_sha1": "25a5d6565f4f43a22a541ec8cc8b3ca7253c35fa",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "25a5d6565f4f43a22a541ec8cc8b3ca7253c35fa"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/detail-parasol-a.glb",
+   "type": "stage",
+   "name": "detail-parasol-a",
+   "bytes": 10320,
+   "git_blob_sha1": "13b9148b081249d98aa9fcca2d286d55000f4525",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "13b9148b081249d98aa9fcca2d286d55000f4525"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/detail-parasol-b.glb",
+   "type": "stage",
+   "name": "detail-parasol-b",
+   "bytes": 12120,
+   "git_blob_sha1": "ed56bf1211672964b47da9232c059d2e3854a4d2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ed56bf1211672964b47da9232c059d2e3854a4d2"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-a.glb",
+   "type": "stage",
+   "name": "low-detail-building-a",
+   "bytes": 14340,
+   "git_blob_sha1": "b1c9e7b6c8d164b23d371fd170fc2abfadaa55ed",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b1c9e7b6c8d164b23d371fd170fc2abfadaa55ed"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-b.glb",
+   "type": "stage",
+   "name": "low-detail-building-b",
+   "bytes": 16336,
+   "git_blob_sha1": "32f18ea9736c9fc41e3bc41823cdf7233028c587",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "32f18ea9736c9fc41e3bc41823cdf7233028c587"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-c.glb",
+   "type": "stage",
+   "name": "low-detail-building-c",
+   "bytes": 12284,
+   "git_blob_sha1": "3baf97c7b649168bb2146066a0890bb890e91278",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3baf97c7b649168bb2146066a0890bb890e91278"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-d.glb",
+   "type": "stage",
+   "name": "low-detail-building-d",
+   "bytes": 8716,
+   "git_blob_sha1": "2cf7c09a4c6325157bb563d1ddbce12f3df2a8e6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2cf7c09a4c6325157bb563d1ddbce12f3df2a8e6"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-e.glb",
+   "type": "stage",
+   "name": "low-detail-building-e",
+   "bytes": 8240,
+   "git_blob_sha1": "0337d8fe488fa68cd91c0d732e7b68b9a9408276",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0337d8fe488fa68cd91c0d732e7b68b9a9408276"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-f.glb",
+   "type": "stage",
+   "name": "low-detail-building-f",
+   "bytes": 6932,
+   "git_blob_sha1": "3c7e5ba66a0395b324022f0ea6253132ddc7b60b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3c7e5ba66a0395b324022f0ea6253132ddc7b60b"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-g.glb",
+   "type": "stage",
+   "name": "low-detail-building-g",
+   "bytes": 16320,
+   "git_blob_sha1": "cf082bbdbe16ada5da4810897522c4c2cbcc92e2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cf082bbdbe16ada5da4810897522c4c2cbcc92e2"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-h.glb",
+   "type": "stage",
+   "name": "low-detail-building-h",
+   "bytes": 26812,
+   "git_blob_sha1": "692af685c08a93f6bc2b44e32d479372b85ff5f9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "692af685c08a93f6bc2b44e32d479372b85ff5f9"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-i.glb",
+   "type": "stage",
+   "name": "low-detail-building-i",
+   "bytes": 11768,
+   "git_blob_sha1": "695d612da3f8f1d609d354f1751a1c54dafcedcd",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "695d612da3f8f1d609d354f1751a1c54dafcedcd"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-j.glb",
+   "type": "stage",
+   "name": "low-detail-building-j",
+   "bytes": 16404,
+   "git_blob_sha1": "f0156b6b2654191e481db9b4a348c871add04da9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f0156b6b2654191e481db9b4a348c871add04da9"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-k.glb",
+   "type": "stage",
+   "name": "low-detail-building-k",
+   "bytes": 7556,
+   "git_blob_sha1": "cea3c3259a87ba58614f17756714cbd48b45a139",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cea3c3259a87ba58614f17756714cbd48b45a139"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-l.glb",
+   "type": "stage",
+   "name": "low-detail-building-l",
+   "bytes": 12128,
+   "git_blob_sha1": "9c42e5c8e2518647692920428d7404114081579e",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9c42e5c8e2518647692920428d7404114081579e"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-m.glb",
+   "type": "stage",
+   "name": "low-detail-building-m",
+   "bytes": 15112,
+   "git_blob_sha1": "4adbdab7d2bf229f9e4c61a109cfb71db3737b6d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4adbdab7d2bf229f9e4c61a109cfb71db3737b6d"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-n.glb",
+   "type": "stage",
+   "name": "low-detail-building-n",
+   "bytes": 5904,
+   "git_blob_sha1": "0689a55bc59ef1afc61999561387f0ac7366c970",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0689a55bc59ef1afc61999561387f0ac7366c970"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-wide-a.glb",
+   "type": "stage",
+   "name": "low-detail-building-wide-a",
+   "bytes": 12736,
+   "git_blob_sha1": "ac1c9f20b980498ff1ff5689ca8b515e6850b110",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ac1c9f20b980498ff1ff5689ca8b515e6850b110"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/GLB format/low-detail-building-wide-b.glb",
+   "type": "stage",
+   "name": "low-detail-building-wide-b",
+   "bytes": 18736,
+   "git_blob_sha1": "83348f0eb7a137dfa2a822f93139812ba49cc7b5",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "glb",
+    "kenney",
+    "kit",
+    "models",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "83348f0eb7a137dfa2a822f93139812ba49cc7b5"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-a.obj",
+   "type": "stage",
+   "name": "building-a",
+   "bytes": 101104,
+   "git_blob_sha1": "e215598ad8385e7853054090a405f86d561a123f",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e215598ad8385e7853054090a405f86d561a123f"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-b.obj",
+   "type": "stage",
+   "name": "building-b",
+   "bytes": 104189,
+   "git_blob_sha1": "5b8a94a9f77542fb39ffd1e57766735c0286450c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5b8a94a9f77542fb39ffd1e57766735c0286450c"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-c.obj",
+   "type": "stage",
+   "name": "building-c",
+   "bytes": 101022,
+   "git_blob_sha1": "7ad2a33f5b723b0988963ff7cd29ce52b64760c1",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7ad2a33f5b723b0988963ff7cd29ce52b64760c1"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-d.obj",
+   "type": "stage",
+   "name": "building-d",
+   "bytes": 91677,
+   "git_blob_sha1": "18f5fcd650089c5ce7f55d5ed872d7903c5e16d7",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "18f5fcd650089c5ce7f55d5ed872d7903c5e16d7"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-e.obj",
+   "type": "stage",
+   "name": "building-e",
+   "bytes": 128576,
+   "git_blob_sha1": "c7cca0f927e1ebf65235831e4ec7670ca0552d3f",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c7cca0f927e1ebf65235831e4ec7670ca0552d3f"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-f.obj",
+   "type": "stage",
+   "name": "building-f",
+   "bytes": 146264,
+   "git_blob_sha1": "b5f18f14b3cddc34630aa438fe87366c5c4074bb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b5f18f14b3cddc34630aa438fe87366c5c4074bb"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-g.obj",
+   "type": "stage",
+   "name": "building-g",
+   "bytes": 170583,
+   "git_blob_sha1": "239cdf621cd5d3e277bdfd635ae12e4a6ae39a91",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "239cdf621cd5d3e277bdfd635ae12e4a6ae39a91"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-h.obj",
+   "type": "stage",
+   "name": "building-h",
+   "bytes": 122178,
+   "git_blob_sha1": "bb588f684a97d74c091831a191bb4d9fdf45079f",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bb588f684a97d74c091831a191bb4d9fdf45079f"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-i.obj",
+   "type": "stage",
+   "name": "building-i",
+   "bytes": 211145,
+   "git_blob_sha1": "759434dc3f8d90f6b7106ad99e71e28aabf23585",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "759434dc3f8d90f6b7106ad99e71e28aabf23585"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-j.obj",
+   "type": "stage",
+   "name": "building-j",
+   "bytes": 453979,
+   "git_blob_sha1": "57fb6424b736953ef1f31c6cbcb533b5c2905d4d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "57fb6424b736953ef1f31c6cbcb533b5c2905d4d"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-k.obj",
+   "type": "stage",
+   "name": "building-k",
+   "bytes": 258659,
+   "git_blob_sha1": "b1c5f4ed7116b923c9563276f961fce294e81597",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b1c5f4ed7116b923c9563276f961fce294e81597"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-l.obj",
+   "type": "stage",
+   "name": "building-l",
+   "bytes": 307812,
+   "git_blob_sha1": "0019ba10613eda3295fcb116fdef30d990986de2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0019ba10613eda3295fcb116fdef30d990986de2"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-m.obj",
+   "type": "stage",
+   "name": "building-m",
+   "bytes": 317657,
+   "git_blob_sha1": "85342927c5046b187e2e56dd56009203e02214e1",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "85342927c5046b187e2e56dd56009203e02214e1"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-n.obj",
+   "type": "stage",
+   "name": "building-n",
+   "bytes": 386751,
+   "git_blob_sha1": "4a9b82585901189936a03bf635a2d79d69c38d90",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4a9b82585901189936a03bf635a2d79d69c38d90"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-skyscraper-a.obj",
+   "type": "stage",
+   "name": "building-skyscraper-a",
+   "bytes": 118235,
+   "git_blob_sha1": "c1aedb24391aed35f59e2372b142a128b206f4de",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c1aedb24391aed35f59e2372b142a128b206f4de"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-skyscraper-b.obj",
+   "type": "stage",
+   "name": "building-skyscraper-b",
+   "bytes": 144571,
+   "git_blob_sha1": "34881f6dbd3699e2fdbbcf9868f27d6aed45a49a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "34881f6dbd3699e2fdbbcf9868f27d6aed45a49a"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-skyscraper-c.obj",
+   "type": "stage",
+   "name": "building-skyscraper-c",
+   "bytes": 158350,
+   "git_blob_sha1": "d5e0e676748b39cac44612f2030c6619d07bcfdd",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d5e0e676748b39cac44612f2030c6619d07bcfdd"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-skyscraper-d.obj",
+   "type": "stage",
+   "name": "building-skyscraper-d",
+   "bytes": 184014,
+   "git_blob_sha1": "498f65ccee3da124cefaaf2427959f6661002c7e",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "498f65ccee3da124cefaaf2427959f6661002c7e"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/building-skyscraper-e.obj",
+   "type": "stage",
+   "name": "building-skyscraper-e",
+   "bytes": 95108,
+   "git_blob_sha1": "f899311591a8c70f7875f43563c25d4a6223e481",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f899311591a8c70f7875f43563c25d4a6223e481"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/detail-awning-wide.obj",
+   "type": "stage",
+   "name": "detail-awning-wide",
+   "bytes": 3570,
+   "git_blob_sha1": "731f02855d7b7beca55f3be8e62b5e62395cbb6e",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "731f02855d7b7beca55f3be8e62b5e62395cbb6e"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/detail-awning.obj",
+   "type": "stage",
+   "name": "detail-awning",
+   "bytes": 3555,
+   "git_blob_sha1": "0db8f3174c6c72c070491d207f3e8cd7c825d763",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0db8f3174c6c72c070491d207f3e8cd7c825d763"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/detail-overhang-wide.obj",
+   "type": "stage",
+   "name": "detail-overhang-wide",
+   "bytes": 4747,
+   "git_blob_sha1": "9b1cd01e89ecd8fe5a7b01a9298e6f302a2bcafa",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9b1cd01e89ecd8fe5a7b01a9298e6f302a2bcafa"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/detail-overhang.obj",
+   "type": "stage",
+   "name": "detail-overhang",
+   "bytes": 4740,
+   "git_blob_sha1": "5a33c28150a3f0012a46da2778d76bf96bd20387",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5a33c28150a3f0012a46da2778d76bf96bd20387"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/detail-parasol-a.obj",
+   "type": "stage",
+   "name": "detail-parasol-a",
+   "bytes": 7340,
+   "git_blob_sha1": "5b6aa40361ddf683a31cca70f0ed3afafa9b0888",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5b6aa40361ddf683a31cca70f0ed3afafa9b0888"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/detail-parasol-b.obj",
+   "type": "stage",
+   "name": "detail-parasol-b",
+   "bytes": 9073,
+   "git_blob_sha1": "27130b8c14d60b7a6902be97a8687447a8b0caa4",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "27130b8c14d60b7a6902be97a8687447a8b0caa4"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-a.obj",
+   "type": "stage",
+   "name": "low-detail-building-a",
+   "bytes": 12263,
+   "git_blob_sha1": "bd471509eeabb2fc49c350b1e3b466b9f93c5340",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bd471509eeabb2fc49c350b1e3b466b9f93c5340"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-b.obj",
+   "type": "stage",
+   "name": "low-detail-building-b",
+   "bytes": 13493,
+   "git_blob_sha1": "e85f4a724610f99e07e098f57f5c61ae11cab144",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e85f4a724610f99e07e098f57f5c61ae11cab144"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-c.obj",
+   "type": "stage",
+   "name": "low-detail-building-c",
+   "bytes": 10959,
+   "git_blob_sha1": "b1d4a0b6a24b618b11f00443711aa58edf47f100",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b1d4a0b6a24b618b11f00443711aa58edf47f100"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-d.obj",
+   "type": "stage",
+   "name": "low-detail-building-d",
+   "bytes": 7495,
+   "git_blob_sha1": "5e7dfb7e1b92eaafe0aed395f55aceed6a59f822",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5e7dfb7e1b92eaafe0aed395f55aceed6a59f822"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-e.obj",
+   "type": "stage",
+   "name": "low-detail-building-e",
+   "bytes": 8115,
+   "git_blob_sha1": "092a561ee2f26552b32fe3d06b7e65e117ab1832",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "092a561ee2f26552b32fe3d06b7e65e117ab1832"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-f.obj",
+   "type": "stage",
+   "name": "low-detail-building-f",
+   "bytes": 6371,
+   "git_blob_sha1": "7b7b4800a3eab30cd677d1b604f5d398ac24d183",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7b7b4800a3eab30cd677d1b604f5d398ac24d183"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-g.obj",
+   "type": "stage",
+   "name": "low-detail-building-g",
+   "bytes": 12303,
+   "git_blob_sha1": "df574d4e9b2c6fae53913169233df96e92c4705f",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "df574d4e9b2c6fae53913169233df96e92c4705f"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-h.obj",
+   "type": "stage",
+   "name": "low-detail-building-h",
+   "bytes": 25271,
+   "git_blob_sha1": "632a95c8496b51ba4f3d334b33d58efd968d494b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "632a95c8496b51ba4f3d334b33d58efd968d494b"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-i.obj",
+   "type": "stage",
+   "name": "low-detail-building-i",
+   "bytes": 10741,
+   "git_blob_sha1": "aef5aef5e70d1e6f290983dcebfdcd45ee843f12",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "aef5aef5e70d1e6f290983dcebfdcd45ee843f12"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-j.obj",
+   "type": "stage",
+   "name": "low-detail-building-j",
+   "bytes": 13662,
+   "git_blob_sha1": "17d74faea194ea814102b8808dcce8fa823e5a25",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "17d74faea194ea814102b8808dcce8fa823e5a25"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-k.obj",
+   "type": "stage",
+   "name": "low-detail-building-k",
+   "bytes": 6042,
+   "git_blob_sha1": "49479743c47f7fd2eebd91271af8b96274ba3e59",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "49479743c47f7fd2eebd91271af8b96274ba3e59"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-l.obj",
+   "type": "stage",
+   "name": "low-detail-building-l",
+   "bytes": 10767,
+   "git_blob_sha1": "5371d0efdaf0c0a54a0fb48a34eac03e0c960a41",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5371d0efdaf0c0a54a0fb48a34eac03e0c960a41"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-m.obj",
+   "type": "stage",
+   "name": "low-detail-building-m",
+   "bytes": 12951,
+   "git_blob_sha1": "fd5e3bf4024c464dab77f77ddde1ffa68d226e91",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fd5e3bf4024c464dab77f77ddde1ffa68d226e91"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-n.obj",
+   "type": "stage",
+   "name": "low-detail-building-n",
+   "bytes": 4725,
+   "git_blob_sha1": "7b9b0e7e35a9d557ba7b165bde0f2281162729f7",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7b9b0e7e35a9d557ba7b165bde0f2281162729f7"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-wide-a.obj",
+   "type": "stage",
+   "name": "low-detail-building-wide-a",
+   "bytes": 10014,
+   "git_blob_sha1": "cded6e6968a19a96a44b580435f8b818902104a4",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cded6e6968a19a96a44b580435f8b818902104a4"
+   }
+  },
+  {
+   "path": "game/assets/props/kenney-city-kit-commercial/Models/OBJ format/low-detail-building-wide-b.obj",
+   "type": "stage",
+   "name": "low-detail-building-wide-b",
+   "bytes": 16678,
+   "git_blob_sha1": "bce2c4067c32f5a2af089c1726c21285dd57d3a6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "city",
+    "commercial",
+    "format",
+    "game",
+    "kenney",
+    "kit",
+    "models",
+    "obj",
+    "props",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bce2c4067c32f5a2af089c1726c21285dd57d3a6"
+   }
+  },
+  {
+   "path": "game/assets/sfx/block_clack.wav",
+   "type": "sfx",
+   "name": "block_clack",
+   "bytes": 10628,
+   "git_blob_sha1": "d5b28b88df100c80f83deb1a0b12b4429194bcfc",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d5b28b88df100c80f83deb1a0b12b4429194bcfc"
+   }
+  },
+  {
+   "path": "game/assets/sfx/cash_blip.wav",
+   "type": "sfx",
+   "name": "cash_blip",
+   "bytes": 13274,
+   "git_blob_sha1": "be2c79f5f2de90d2bff9dc046f0e898885233504",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "be2c79f5f2de90d2bff9dc046f0e898885233504"
+   }
+  },
+  {
+   "path": "game/assets/sfx/cheer.wav",
+   "type": "sfx",
+   "name": "cheer",
+   "bytes": 176444,
+   "git_blob_sha1": "9f7e17b72b4f6467396cdf041ccf9171b13fd06a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9f7e17b72b4f6467396cdf041ccf9171b13fd06a"
+   }
+  },
+  {
+   "path": "game/assets/sfx/countdown_beep.wav",
+   "type": "sfx",
+   "name": "countdown_beep",
+   "bytes": 13274,
+   "git_blob_sha1": "ab24f9edecd3822cd8ca9f6f9fdd457407c8fc07",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ab24f9edecd3822cd8ca9f6f9fdd457407c8fc07"
+   }
+  },
+  {
+   "path": "game/assets/sfx/counter_ding.wav",
+   "type": "sfx",
+   "name": "counter_ding",
+   "bytes": 26504,
+   "git_blob_sha1": "d5c1b115e1ebc157aba345eda351089ec313e49c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d5c1b115e1ebc157aba345eda351089ec313e49c"
+   }
+  },
+  {
+   "path": "game/assets/sfx/crowd_ambience_loop.wav",
+   "type": "sfx",
+   "name": "crowd_ambience_loop",
+   "bytes": 5292044,
+   "git_blob_sha1": "2564ffeaae5006d7dddd84c4fb4549ede504e43b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2564ffeaae5006d7dddd84c4fb4549ede504e43b"
+   }
+  },
+  {
+   "path": "game/assets/sfx/go.wav",
+   "type": "sfx",
+   "name": "go",
+   "bytes": 35324,
+   "git_blob_sha1": "4361f3274a6bb90d4337497fa4f287399f771b64",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4361f3274a6bb90d4337497fa4f287399f771b64"
+   }
+  },
+  {
+   "path": "game/assets/sfx/hurt.wav",
+   "type": "sfx",
+   "name": "hurt",
+   "bytes": 17684,
+   "git_blob_sha1": "fd5c6b358f213adc2b3e4b026ae50b645ec47a4c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fd5c6b358f213adc2b3e4b026ae50b645ec47a4c"
+   }
+  },
+  {
+   "path": "game/assets/sfx/jsfxr_coin.wav",
+   "type": "sfx",
+   "name": "jsfxr_coin",
+   "bytes": 5010,
+   "git_blob_sha1": "fb1b216573579c9fdf3b7a21f0969321dc54f8e9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fb1b216573579c9fdf3b7a21f0969321dc54f8e9"
+   }
+  },
+  {
+   "path": "game/assets/sfx/jsfxr_hit.wav",
+   "type": "sfx",
+   "name": "jsfxr_hit",
+   "bytes": 6882,
+   "git_blob_sha1": "bf93e30a674eef9cf5f21296297bb7ea5ce81a34",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bf93e30a674eef9cf5f21296297bb7ea5ce81a34"
+   }
+  },
+  {
+   "path": "game/assets/sfx/jsfxr_ko.wav",
+   "type": "sfx",
+   "name": "jsfxr_ko",
+   "bytes": 17954,
+   "git_blob_sha1": "55d5d16574f9c404aa70ebabf3120a18da4a0ff7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "55d5d16574f9c404aa70ebabf3120a18da4a0ff7"
+   }
+  },
+  {
+   "path": "game/assets/sfx/jsfxr_ui_blip.wav",
+   "type": "sfx",
+   "name": "jsfxr_ui_blip",
+   "bytes": 5402,
+   "git_blob_sha1": "9518282a699651dce9087e5363dcf6248caf4b84",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9518282a699651dce9087e5363dcf6248caf4b84"
+   }
+  },
+  {
+   "path": "game/assets/sfx/kick_whoosh.wav",
+   "type": "sfx",
+   "name": "kick_whoosh",
+   "bytes": 22094,
+   "git_blob_sha1": "bcbeb08169b47a2add59bdab417717b862ead687",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bcbeb08169b47a2add59bdab417717b862ead687"
+   }
+  },
+  {
+   "path": "game/assets/sfx/ko_bell.wav",
+   "type": "sfx",
+   "name": "ko_bell",
+   "bytes": 70604,
+   "git_blob_sha1": "a5da014d60d5c69adb91102f99ba425ab81ab6c3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a5da014d60d5c69adb91102f99ba425ab81ab6c3"
+   }
+  },
+  {
+   "path": "game/assets/sfx/launcher_whoosh.wav",
+   "type": "sfx",
+   "name": "launcher_whoosh",
+   "bytes": 26504,
+   "git_blob_sha1": "080cd658bdc6626c160cd3755550a5b6eee1dd74",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "080cd658bdc6626c160cd3755550a5b6eee1dd74"
+   }
+  },
+  {
+   "path": "game/assets/sfx/punch2.wav",
+   "type": "sfx",
+   "name": "punch2",
+   "bytes": 13274,
+   "git_blob_sha1": "377fb601c7d06db808cbbb15ebc8081516593cbe",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "377fb601c7d06db808cbbb15ebc8081516593cbe"
+   }
+  },
+  {
+   "path": "game/assets/sfx/punch_thump.wav",
+   "type": "sfx",
+   "name": "punch_thump",
+   "bytes": 13274,
+   "git_blob_sha1": "e30c0296286b4f82ed8c74a28c76985d96304d6d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e30c0296286b4f82ed8c74a28c76985d96304d6d"
+   }
+  },
+  {
+   "path": "game/assets/sfx/ui_click.wav",
+   "type": "sfx",
+   "name": "ui_click",
+   "bytes": 5336,
+   "git_blob_sha1": "9664b031f7aa8663ec84652f1f79f511ae63a749",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9664b031f7aa8663ec84652f1f79f511ae63a749"
+   }
+  },
+  {
+   "path": "game/assets/sfx/whiff.wav",
+   "type": "sfx",
+   "name": "whiff",
+   "bytes": 13274,
+   "git_blob_sha1": "f25656e72dbfdc970dabcb5a0e18843517a5b146",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f25656e72dbfdc970dabcb5a0e18843517a5b146"
+   }
+  },
+  {
+   "path": "game/assets/sfx/win_jingle.wav",
+   "type": "sfx",
+   "name": "win_jingle",
+   "bytes": 220544,
+   "git_blob_sha1": "ff1d69493652ebbea854935ad56dcc1bbf33f998",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "game",
+    "sfx"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ff1d69493652ebbea854935ad56dcc1bbf33f998"
+   }
+  },
+  {
+   "path": "game/assets/staging/3d/audio/joyfully_loop_bpm170.mp3",
+   "type": "sfx",
+   "name": "joyfully_loop_bpm170",
+   "bytes": 3729363,
+   "git_blob_sha1": "e298057ba44fabff3e42f138150a2a014cc3f811",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "3d",
+    "assets",
+    "audio",
+    "game",
+    "sfx",
+    "staging"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e298057ba44fabff3e42f138150a2a014cc3f811"
+   }
+  }
+ ]
+}

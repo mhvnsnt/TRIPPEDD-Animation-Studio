@@ -1,0 +1,1157 @@
+{
+ "description": "CMU mocap BVH takes used by the studio (pinned una-dinosauria mirror commit)",
+ "items": [
+  {
+   "source": "github_files",
+   "asset_id": "cmu-002",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/002/02_05.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/002"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-009",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/009/09_12.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/009"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-104",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/104/104_13.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/104"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-111",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/111/111_02.bvh",
+    "data/111/111_19.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/111"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-113",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/113/113_13.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/113"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-118",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/118/118_01.bvh",
+    "data/118/118_02.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/118"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-127",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/127/127_05.bvh",
+    "data/127/127_13.bvh",
+    "data/127/127_14.bvh",
+    "data/127/127_29.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/127"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-013",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/013/13_14.bvh",
+    "data/013/13_17.bvh",
+    "data/013/13_18.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/013"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-135",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/135/135_01.bvh",
+    "data/135/135_02.bvh",
+    "data/135/135_03.bvh",
+    "data/135/135_04.bvh",
+    "data/135/135_05.bvh",
+    "data/135/135_06.bvh",
+    "data/135/135_07.bvh",
+    "data/135/135_08.bvh",
+    "data/135/135_09.bvh",
+    "data/135/135_10.bvh",
+    "data/135/135_11.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/135"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-136",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/136/136_09.bvh",
+    "data/136/136_11.bvh",
+    "data/136/136_25.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/136"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-139",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/139/139_09.bvh",
+    "data/139/139_19.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/139"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-014",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/014/14_01.bvh",
+    "data/014/14_02.bvh",
+    "data/014/14_03.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/014"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-140",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/140/140_01.bvh",
+    "data/140/140_03.bvh",
+    "data/140/140_08.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/140"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-141",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/141/141_14.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/141"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-143",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/143/143_23.bvh",
+    "data/143/143_24.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/143"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-144",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/144/144_01.bvh",
+    "data/144/144_02.bvh",
+    "data/144/144_03.bvh",
+    "data/144/144_04.bvh",
+    "data/144/144_05.bvh",
+    "data/144/144_06.bvh",
+    "data/144/144_07.bvh",
+    "data/144/144_08.bvh",
+    "data/144/144_09.bvh",
+    "data/144/144_10.bvh",
+    "data/144/144_11.bvh",
+    "data/144/144_12.bvh",
+    "data/144/144_13.bvh",
+    "data/144/144_14.bvh",
+    "data/144/144_15.bvh",
+    "data/144/144_16.bvh",
+    "data/144/144_17.bvh",
+    "data/144/144_18.bvh",
+    "data/144/144_19.bvh",
+    "data/144/144_20.bvh",
+    "data/144/144_21.bvh",
+    "data/144/144_22.bvh",
+    "data/144/144_23.bvh",
+    "data/144/144_24.bvh",
+    "data/144/144_25.bvh",
+    "data/144/144_26.bvh",
+    "data/144/144_27.bvh",
+    "data/144/144_28.bvh",
+    "data/144/144_29.bvh",
+    "data/144/144_30.bvh",
+    "data/144/144_31.bvh",
+    "data/144/144_32.bvh",
+    "data/144/144_33.bvh",
+    "data/144/144_34.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/144"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-015",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/015/15_13.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/015"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-016",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/016/16_01.bvh",
+    "data/016/16_08.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/016"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-017",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/017/17_10.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/017"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-018",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/018/18_01.bvh",
+    "data/018/18_02.bvh",
+    "data/018/18_03.bvh",
+    "data/018/18_04.bvh",
+    "data/018/18_05.bvh",
+    "data/018/18_06.bvh",
+    "data/018/18_07.bvh",
+    "data/018/18_08.bvh",
+    "data/018/18_09.bvh",
+    "data/018/18_10.bvh",
+    "data/018/18_11.bvh",
+    "data/018/18_12.bvh",
+    "data/018/18_13.bvh",
+    "data/018/18_14.bvh",
+    "data/018/18_15.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/018"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-019",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/019/19_01.bvh",
+    "data/019/19_02.bvh",
+    "data/019/19_03.bvh",
+    "data/019/19_04.bvh",
+    "data/019/19_05.bvh",
+    "data/019/19_06.bvh",
+    "data/019/19_07.bvh",
+    "data/019/19_08.bvh",
+    "data/019/19_09.bvh",
+    "data/019/19_10.bvh",
+    "data/019/19_11.bvh",
+    "data/019/19_12.bvh",
+    "data/019/19_13.bvh",
+    "data/019/19_14.bvh",
+    "data/019/19_15.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/019"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-020",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/020/20_10.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/020"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-021",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/021/21_10.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/021"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-022",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/022/22_01.bvh",
+    "data/022/22_02.bvh",
+    "data/022/22_03.bvh",
+    "data/022/22_04.bvh",
+    "data/022/22_05.bvh",
+    "data/022/22_06.bvh",
+    "data/022/22_07.bvh",
+    "data/022/22_08.bvh",
+    "data/022/22_09.bvh",
+    "data/022/22_10.bvh",
+    "data/022/22_11.bvh",
+    "data/022/22_12.bvh",
+    "data/022/22_13.bvh",
+    "data/022/22_14.bvh",
+    "data/022/22_15.bvh",
+    "data/022/22_16.bvh",
+    "data/022/22_17.bvh",
+    "data/022/22_18.bvh",
+    "data/022/22_19.bvh",
+    "data/022/22_20.bvh",
+    "data/022/22_21.bvh",
+    "data/022/22_22.bvh",
+    "data/022/22_23.bvh",
+    "data/022/22_24.bvh",
+    "data/022/22_25.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/022"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-023",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/023/23_01.bvh",
+    "data/023/23_02.bvh",
+    "data/023/23_03.bvh",
+    "data/023/23_04.bvh",
+    "data/023/23_05.bvh",
+    "data/023/23_06.bvh",
+    "data/023/23_07.bvh",
+    "data/023/23_08.bvh",
+    "data/023/23_09.bvh",
+    "data/023/23_10.bvh",
+    "data/023/23_11.bvh",
+    "data/023/23_12.bvh",
+    "data/023/23_13.bvh",
+    "data/023/23_14.bvh",
+    "data/023/23_15.bvh",
+    "data/023/23_16.bvh",
+    "data/023/23_17.bvh",
+    "data/023/23_18.bvh",
+    "data/023/23_19.bvh",
+    "data/023/23_20.bvh",
+    "data/023/23_21.bvh",
+    "data/023/23_22.bvh",
+    "data/023/23_23.bvh",
+    "data/023/23_24.bvh",
+    "data/023/23_25.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/023"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-041",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/041/41_02.bvh",
+    "data/041/41_03.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/041"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-056",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/056/56_02.bvh",
+    "data/056/56_03.bvh",
+    "data/056/56_06.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/056"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-069",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/069/69_39.bvh",
+    "data/069/69_50.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/069"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-074",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/074/74_01.bvh",
+    "data/074/74_02.bvh",
+    "data/074/74_03.bvh",
+    "data/074/74_04.bvh",
+    "data/074/74_05.bvh",
+    "data/074/74_06.bvh",
+    "data/074/74_07.bvh",
+    "data/074/74_08.bvh",
+    "data/074/74_09.bvh",
+    "data/074/74_10.bvh",
+    "data/074/74_11.bvh",
+    "data/074/74_12.bvh",
+    "data/074/74_13.bvh",
+    "data/074/74_14.bvh",
+    "data/074/74_15.bvh",
+    "data/074/74_16.bvh",
+    "data/074/74_17.bvh",
+    "data/074/74_18.bvh",
+    "data/074/74_19.bvh",
+    "data/074/74_20.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/074"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-075",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/075/75_08.bvh",
+    "data/075/75_16.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/075"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-076",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/076/76_01.bvh",
+    "data/076/76_02.bvh",
+    "data/076/76_03.bvh",
+    "data/076/76_04.bvh",
+    "data/076/76_05.bvh",
+    "data/076/76_06.bvh",
+    "data/076/76_07.bvh",
+    "data/076/76_08.bvh",
+    "data/076/76_09.bvh",
+    "data/076/76_10.bvh",
+    "data/076/76_11.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/076"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-077",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/077/77_09.bvh",
+    "data/077/77_16.bvh",
+    "data/077/77_17.bvh",
+    "data/077/77_18.bvh",
+    "data/077/77_19.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/077"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-079",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/079/79_08.bvh",
+    "data/079/79_70.bvh",
+    "data/079/79_71.bvh",
+    "data/079/79_94.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/079"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-080",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/080/80_10.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/080"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-081",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/081/81_05.bvh",
+    "data/081/81_07.bvh",
+    "data/081/81_12.bvh",
+    "data/081/81_13.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/081"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-083",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/083/83_01.bvh",
+    "data/083/83_02.bvh",
+    "data/083/83_03.bvh",
+    "data/083/83_04.bvh",
+    "data/083/83_05.bvh",
+    "data/083/83_06.bvh",
+    "data/083/83_07.bvh",
+    "data/083/83_08.bvh",
+    "data/083/83_09.bvh",
+    "data/083/83_10.bvh",
+    "data/083/83_11.bvh",
+    "data/083/83_12.bvh",
+    "data/083/83_13.bvh",
+    "data/083/83_14.bvh",
+    "data/083/83_15.bvh",
+    "data/083/83_16.bvh",
+    "data/083/83_17.bvh",
+    "data/083/83_18.bvh",
+    "data/083/83_19.bvh",
+    "data/083/83_20.bvh",
+    "data/083/83_21.bvh",
+    "data/083/83_22.bvh",
+    "data/083/83_23.bvh",
+    "data/083/83_24.bvh",
+    "data/083/83_25.bvh",
+    "data/083/83_26.bvh",
+    "data/083/83_27.bvh",
+    "data/083/83_28.bvh",
+    "data/083/83_29.bvh",
+    "data/083/83_30.bvh",
+    "data/083/83_31.bvh",
+    "data/083/83_32.bvh",
+    "data/083/83_33.bvh",
+    "data/083/83_34.bvh",
+    "data/083/83_35.bvh",
+    "data/083/83_36.bvh",
+    "data/083/83_37.bvh",
+    "data/083/83_38.bvh",
+    "data/083/83_39.bvh",
+    "data/083/83_40.bvh",
+    "data/083/83_41.bvh",
+    "data/083/83_42.bvh",
+    "data/083/83_43.bvh",
+    "data/083/83_44.bvh",
+    "data/083/83_45.bvh",
+    "data/083/83_46.bvh",
+    "data/083/83_47.bvh",
+    "data/083/83_48.bvh",
+    "data/083/83_49.bvh",
+    "data/083/83_50.bvh",
+    "data/083/83_51.bvh",
+    "data/083/83_52.bvh",
+    "data/083/83_53.bvh",
+    "data/083/83_54.bvh",
+    "data/083/83_55.bvh",
+    "data/083/83_56.bvh",
+    "data/083/83_57.bvh",
+    "data/083/83_58.bvh",
+    "data/083/83_59.bvh",
+    "data/083/83_60.bvh",
+    "data/083/83_61.bvh",
+    "data/083/83_62.bvh",
+    "data/083/83_63.bvh",
+    "data/083/83_64.bvh",
+    "data/083/83_65.bvh",
+    "data/083/83_66.bvh",
+    "data/083/83_67.bvh",
+    "data/083/83_68.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/083"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-085",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/085/85_07.bvh",
+    "data/085/85_15.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/085"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-086",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/086/86_01.bvh",
+    "data/086/86_02.bvh",
+    "data/086/86_03.bvh",
+    "data/086/86_04.bvh",
+    "data/086/86_05.bvh",
+    "data/086/86_06.bvh",
+    "data/086/86_07.bvh",
+    "data/086/86_08.bvh",
+    "data/086/86_09.bvh",
+    "data/086/86_10.bvh",
+    "data/086/86_11.bvh",
+    "data/086/86_12.bvh",
+    "data/086/86_13.bvh",
+    "data/086/86_14.bvh",
+    "data/086/86_15.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/086"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-087",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/087/87_01.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/087"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-088",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/088/88_04.bvh",
+    "data/088/88_06.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/088"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-090",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/090/90_05.bvh",
+    "data/090/90_06.bvh",
+    "data/090/90_07.bvh",
+    "data/090/90_12.bvh",
+    "data/090/90_16.bvh",
+    "data/090/90_18.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/090"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "cmu-091",
+   "repo": "una-dinosauria/cmu-mocap",
+   "ref": "09a07f54f3bbb58797325f009282d0b2048a2871",
+   "files": [
+    "data/091/91_13.bvh",
+    "data/091/91_33.bvh",
+    "data/091/91_53.bvh",
+    "data/091/91_59.bvh"
+   ],
+   "kind": "mocap",
+   "group": "motion/cmu",
+   "tags": [
+    "mocap",
+    "cmu",
+    "bvh"
+   ],
+   "license": "CMU-free-use",
+   "license_evidence": "mocap.cs.cmu.edu: \"free for all uses\"; commercial OK; not CC0",
+   "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+   "source_url": "http://mocap.cs.cmu.edu/",
+   "skip_if_exists": "$STUDIO_BOX_ROOT/oss-anim-staging/cmu-mocap-bvh/bvh/091"
+  }
+ ]
+}

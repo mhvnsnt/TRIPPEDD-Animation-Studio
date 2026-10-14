@@ -1,0 +1,160 @@
+{
+ "repo": "God-Molecule-Show-Studio",
+ "ref": "HEAD",
+ "commit": "aa3eb3ada5e41c134e76ad39235185173918b808",
+ "generated_at": "2026-10-08T00:29:25-0400",
+ "default_license": "PROPRIETARY-TRIPPEDD",
+ "counts_by_type": {
+  "stage": 4,
+  "video": 2,
+  "sfx": 2
+ },
+ "lfs_patterns": [],
+ "note": "repo-original media contributed to the shared TRIPPEDD-Animation-Studio index; sha256 UNKNOWN until verified",
+ "assets": [
+  {
+   "path": ".trippedd_assets/mars_proxy.glb",
+   "type": "stage",
+   "name": "mars_proxy",
+   "bytes": 332124,
+   "git_blob_sha1": "88fe02b688df9c0cc50d38ccacccde77a935cefd",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "stage",
+    "trippedd"
+   ],
+   "metrics": {
+    "git_blob_sha1": "88fe02b688df9c0cc50d38ccacccde77a935cefd"
+   }
+  },
+  {
+   "path": ".trippedd_assets/mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl.blend",
+   "type": "stage",
+   "name": "mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl",
+   "bytes": 860756,
+   "git_blob_sha1": "b42f8ffa1bbfdba7817682ddcd86c8059dae9c26",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "stage",
+    "trippedd"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b42f8ffa1bbfdba7817682ddcd86c8059dae9c26"
+   }
+  },
+  {
+   "path": ".trippedd_assets/mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_proxy.blend",
+   "type": "stage",
+   "name": "mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_proxy",
+   "bytes": 1993560,
+   "git_blob_sha1": "581828b3e20d3a4675ae93ce2f823c76096dcd85",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "stage",
+    "trippedd"
+   ],
+   "metrics": {
+    "git_blob_sha1": "581828b3e20d3a4675ae93ce2f823c76096dcd85"
+   }
+  },
+  {
+   "path": ".trippedd_assets/mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_proxy.glb",
+   "type": "stage",
+   "name": "mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_proxy",
+   "bytes": 332124,
+   "git_blob_sha1": "88fe02b688df9c0cc50d38ccacccde77a935cefd",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "stage",
+    "trippedd"
+   ],
+   "metrics": {
+    "git_blob_sha1": "88fe02b688df9c0cc50d38ccacccde77a935cefd"
+   }
+  },
+  {
+   "path": ".trippedd_assets/mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_proxy_render.mp4",
+   "type": "video",
+   "name": "mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_proxy_render",
+   "bytes": 7145,
+   "git_blob_sha1": "9d7708d2074f99e26e0dc8ec4c517e4cb31b05d4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "trippedd",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9d7708d2074f99e26e0dc8ec4c517e4cb31b05d4"
+   }
+  },
+  {
+   "path": ".trippedd_assets/mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_render.mp4",
+   "type": "video",
+   "name": "mars_source_1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl_render",
+   "bytes": 9143,
+   "git_blob_sha1": "9ccb8cb4e6ca4857bb78727dd1910a5945f6364d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "assets",
+    "trippedd",
+    "video"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9ccb8cb4e6ca4857bb78727dd1910a5945f6364d"
+   }
+  },
+  {
+   "path": "tools/voice/kokoro_test.wav",
+   "type": "sfx",
+   "name": "kokoro_test",
+   "bytes": 170444,
+   "git_blob_sha1": "b9dc1ad419d0d08ee5ebd2987f20ca368b3627a5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "sfx",
+    "tools",
+    "voice"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b9dc1ad419d0d08ee5ebd2987f20ca368b3627a5"
+   }
+  },
+  {
+   "path": "tools/voice/piper_test.wav",
+   "type": "sfx",
+   "name": "piper_test",
+   "bytes": 134700,
+   "git_blob_sha1": "a533f9d6f04f034e504ebecb95f25cc246bd163b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "sfx",
+    "tools",
+    "voice"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a533f9d6f04f034e504ebecb95f25cc246bd163b"
+   }
+  }
+ ]
+}

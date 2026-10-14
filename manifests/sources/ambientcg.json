@@ -1,0 +1,805 @@
+{
+ "description": "ambientCG PBR materials 1K-JPG; CC0",
+ "items": [
+  {
+   "source": "ambientcg",
+   "asset_id": "Asphalt031",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Asphalt031"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Concrete046",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Concrete046"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Concrete044A",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Concrete044A"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Bricks101",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Bricks101"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Bricks088",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Bricks088"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Metal049A",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Metal049A"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Metal053C",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Metal053C"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "MetalPlates013",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=MetalPlates013"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "DiamondPlate008C",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=DiamondPlate008C"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "CorrugatedSteel005A",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=CorrugatedSteel005A"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Rust007",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Rust007"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "PaintedMetal017",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=PaintedMetal017"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Wood092",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Wood092"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "WoodFloor051",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=WoodFloor051"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "WoodFloor064",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=WoodFloor064"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Planks037B",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Planks037B"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Plastic018A",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Plastic018A"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Leather037",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Leather037"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Fabric062",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Fabric062"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Carpet016",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Carpet016"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Tiles132A",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Tiles132A"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Tiles074",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Tiles074"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Marble016",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Marble016"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Ground068",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Ground068"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Ground054",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Ground054"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Gravel040",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Gravel040"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Rock051",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Rock051"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Grass004",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Grass004"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Moss002",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Moss002"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Snow010A",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Snow010A"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "PavingStones138",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=PavingStones138"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Plaster003",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Plaster003"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "PaintedPlaster017",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=PaintedPlaster017"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Facade020A",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Facade020A"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Graffiti002",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Graffiti002"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Chainmail004",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Chainmail004"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Fence007A",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Fence007A"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Lava004",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Lava004"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Ice004",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Ice004"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Sponge003",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Sponge003"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Rubber004",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Rubber004"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Cardboard004",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Cardboard004"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Paper006",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Paper006"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Terrazzo018",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Terrazzo018"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Leather026",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Leather026"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "SheetMetal004",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=SheetMetal004"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Foil002",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Foil002"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "MetalWalkway010",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=MetalWalkway010"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "OfficeCeiling006",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=OfficeCeiling006"
+  },
+  {
+   "source": "ambientcg",
+   "asset_id": "Road007",
+   "kind": "texture",
+   "res": "1K-JPG",
+   "group": "env/texture",
+   "tags": [
+    "pbr"
+   ],
+   "authors": [
+    "ambientCG (Lennart Demes)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "https://docs.ambientcg.com/license/",
+   "source_url": "https://ambientcg.com/view?id=Road007"
+  }
+ ]
+}

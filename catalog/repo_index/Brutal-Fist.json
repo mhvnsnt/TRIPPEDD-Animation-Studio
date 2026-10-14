@@ -1,0 +1,2677 @@
+{
+ "repo": "Brutal-Fist",
+ "ref": "HEAD",
+ "commit": "9e468a5c41e6bba46371d1cf9fe82d8549aa5bf2",
+ "generated_at": "2026-10-08T00:29:26-0400",
+ "default_license": "PROPRIETARY-TRIPPEDD",
+ "counts_by_type": {
+  "character": 72,
+  "stage": 5,
+  "motion": 75
+ },
+ "lfs_patterns": [],
+ "note": "repo-original media contributed to the shared TRIPPEDD-Animation-Studio index; sha256 UNKNOWN until verified",
+ "assets": [
+  {
+   "path": "public/models/AARON_RUBEN.glb",
+   "type": "character",
+   "name": "AARON_RUBEN",
+   "bytes": 483820,
+   "git_blob_sha1": "ddbc554c8b46f16ca8bbdfb7b8888f9208aa251c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ddbc554c8b46f16ca8bbdfb7b8888f9208aa251c"
+   }
+  },
+  {
+   "path": "public/models/BANNON.glb",
+   "type": "character",
+   "name": "BANNON",
+   "bytes": 474584,
+   "git_blob_sha1": "61335d634d27bf945b3618441b56cfee7e03693b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "61335d634d27bf945b3618441b56cfee7e03693b"
+   }
+  },
+  {
+   "path": "public/models/BANNON_muscular.glb",
+   "type": "character",
+   "name": "BANNON_muscular",
+   "bytes": 721264,
+   "git_blob_sha1": "f007a3f26f1a5a118c9af70c002b82308ae6adfb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f007a3f26f1a5a118c9af70c002b82308ae6adfb"
+   }
+  },
+  {
+   "path": "public/models/BANNON_muscular_rig28.glb",
+   "type": "character",
+   "name": "BANNON_muscular_rig28",
+   "bytes": 583236,
+   "git_blob_sha1": "cfd89f183b83cb44e155893f9be9ba76b749372a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cfd89f183b83cb44e155893f9be9ba76b749372a"
+   }
+  },
+  {
+   "path": "public/models/BANNON_muscular_rigready.glb",
+   "type": "character",
+   "name": "BANNON_muscular_rigready",
+   "bytes": 814996,
+   "git_blob_sha1": "9bf5967a4f034ac109c7520e306c47458f33a697",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9bf5967a4f034ac109c7520e306c47458f33a697"
+   }
+  },
+  {
+   "path": "public/models/BANNON_muscular_skinned.glb",
+   "type": "character",
+   "name": "BANNON_muscular_skinned",
+   "bytes": 519636,
+   "git_blob_sha1": "5b2755e6ff4d303edb3715d06289f0b6eab93110",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5b2755e6ff4d303edb3715d06289f0b6eab93110"
+   }
+  },
+  {
+   "path": "public/models/BANNON_rigged.glb",
+   "type": "character",
+   "name": "BANNON_rigged",
+   "bytes": 4203544,
+   "git_blob_sha1": "1842af42f6777c6f04b79c8c5a877dcc27b3f3e9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1842af42f6777c6f04b79c8c5a877dcc27b3f3e9"
+   }
+  },
+  {
+   "path": "public/models/BRUTUS.glb",
+   "type": "character",
+   "name": "BRUTUS",
+   "bytes": 625560,
+   "git_blob_sha1": "48be04ad7e54267d3bb6a79231f67604fd2dd5e4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "48be04ad7e54267d3bb6a79231f67604fd2dd5e4"
+   }
+  },
+  {
+   "path": "public/models/CAIN_ELIAS_gear.glb",
+   "type": "character",
+   "name": "CAIN_ELIAS_gear",
+   "bytes": 558992,
+   "git_blob_sha1": "499874b531af3423a82285ffd2427dcf3c688169",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "499874b531af3423a82285ffd2427dcf3c688169"
+   }
+  },
+  {
+   "path": "public/models/CAIN_ELIAS_godwithin.glb",
+   "type": "character",
+   "name": "CAIN_ELIAS_godwithin",
+   "bytes": 599080,
+   "git_blob_sha1": "b1a62d2cf04724cface7e864020b9408e659d761",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b1a62d2cf04724cface7e864020b9408e659d761"
+   }
+  },
+  {
+   "path": "public/models/CAIN_ELIAS_ring.glb",
+   "type": "stage",
+   "name": "CAIN_ELIAS_ring",
+   "bytes": 573388,
+   "git_blob_sha1": "fb3b54b70131f2acef83cf5bfd027afa9eb81098",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "public",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fb3b54b70131f2acef83cf5bfd027afa9eb81098"
+   }
+  },
+  {
+   "path": "public/models/CAIN_ELIAS_snakeskin.glb",
+   "type": "character",
+   "name": "CAIN_ELIAS_snakeskin",
+   "bytes": 678260,
+   "git_blob_sha1": "47427034ea58c39c33d3ac06ec6e9792b35bb8e3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "47427034ea58c39c33d3ac06ec6e9792b35bb8e3"
+   }
+  },
+  {
+   "path": "public/models/CIPHER.glb",
+   "type": "character",
+   "name": "CIPHER",
+   "bytes": 496812,
+   "git_blob_sha1": "19d361787478179a813966423d0d685014be08ea",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "19d361787478179a813966423d0d685014be08ea"
+   }
+  },
+  {
+   "path": "public/models/CIPHER_feral.glb",
+   "type": "character",
+   "name": "CIPHER_feral",
+   "bytes": 500472,
+   "git_blob_sha1": "3af5054ae975f7205aaf18c5d9aa72d391244990",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3af5054ae975f7205aaf18c5d9aa72d391244990"
+   }
+  },
+  {
+   "path": "public/models/CIPHER_minion.glb",
+   "type": "character",
+   "name": "CIPHER_minion",
+   "bytes": 577700,
+   "git_blob_sha1": "abf0f03471e05891e98d450061837aa170ce3f58",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "abf0f03471e05891e98d450061837aa170ce3f58"
+   }
+  },
+  {
+   "path": "public/models/CIPHER_rigged.glb",
+   "type": "character",
+   "name": "CIPHER_rigged",
+   "bytes": 512472,
+   "git_blob_sha1": "858953a2b9e9c2b46cd72096b1b85aa531158387",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "858953a2b9e9c2b46cd72096b1b85aa531158387"
+   }
+  },
+  {
+   "path": "public/models/CIPHER_rigged_rig28.glb",
+   "type": "character",
+   "name": "CIPHER_rigged_rig28",
+   "bytes": 497652,
+   "git_blob_sha1": "aacc636727fe6e5f8267aa1f6d58330afe72122e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "aacc636727fe6e5f8267aa1f6d58330afe72122e"
+   }
+  },
+  {
+   "path": "public/models/CODY_gear.glb",
+   "type": "character",
+   "name": "CODY_gear",
+   "bytes": 1857148,
+   "git_blob_sha1": "b25d8fe3c40a888d8577acf762ef4f92b27792a6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b25d8fe3c40a888d8577acf762ef4f92b27792a6"
+   }
+  },
+  {
+   "path": "public/models/CODY_gear_rig28.glb",
+   "type": "character",
+   "name": "CODY_gear_rig28",
+   "bytes": 483608,
+   "git_blob_sha1": "af3d3fda30c150ac84f0a26e4ba3803f4f8b739a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "af3d3fda30c150ac84f0a26e4ba3803f4f8b739a"
+   }
+  },
+  {
+   "path": "public/models/CODY_gear_rigready.glb",
+   "type": "character",
+   "name": "CODY_gear_rigready",
+   "bytes": 2378332,
+   "git_blob_sha1": "5206a2b7eeadb9095e40f8cf3f5ecc5e5816971a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5206a2b7eeadb9095e40f8cf3f5ecc5e5816971a"
+   }
+  },
+  {
+   "path": "public/models/CODY_gear_skinned.glb",
+   "type": "character",
+   "name": "CODY_gear_skinned",
+   "bytes": 381428,
+   "git_blob_sha1": "d3b29c83a868a32ec060957da25e0156b399e998",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d3b29c83a868a32ec060957da25e0156b399e998"
+   }
+  },
+  {
+   "path": "public/models/CODY_sober.glb",
+   "type": "character",
+   "name": "CODY_sober",
+   "bytes": 561388,
+   "git_blob_sha1": "07fc907dfd9558e4d5b0e2d5ead2b2f7e379a63b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "07fc907dfd9558e4d5b0e2d5ead2b2f7e379a63b"
+   }
+  },
+  {
+   "path": "public/models/CODY_stressed.glb",
+   "type": "character",
+   "name": "CODY_stressed",
+   "bytes": 546528,
+   "git_blob_sha1": "e439aa88d541a5611b2a9b61c676a16b01040a64",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e439aa88d541a5611b2a9b61c676a16b01040a64"
+   }
+  },
+  {
+   "path": "public/models/ECHO.glb",
+   "type": "character",
+   "name": "ECHO",
+   "bytes": 664240,
+   "git_blob_sha1": "164242cadeefe694ff8e58a8c889c152e5b7a81b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "164242cadeefe694ff8e58a8c889c152e5b7a81b"
+   }
+  },
+  {
+   "path": "public/models/EDWIN_KENNEDY.glb",
+   "type": "character",
+   "name": "EDWIN_KENNEDY",
+   "bytes": 476892,
+   "git_blob_sha1": "632be1f0eab54e44e36e23b5138e759ba7387a12",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "632be1f0eab54e44e36e23b5138e759ba7387a12"
+   }
+  },
+  {
+   "path": "public/models/EDWIN_KENNEDY_unchained.glb",
+   "type": "character",
+   "name": "EDWIN_KENNEDY_unchained",
+   "bytes": 584464,
+   "git_blob_sha1": "8737834979c4e9fbd78e206fda515f57906a19a0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8737834979c4e9fbd78e206fda515f57906a19a0"
+   }
+  },
+  {
+   "path": "public/models/EDWIN_KENNEDY_unchained_rig28.glb",
+   "type": "character",
+   "name": "EDWIN_KENNEDY_unchained_rig28",
+   "bytes": 592092,
+   "git_blob_sha1": "716626478b14ebb261583de877ef2c518234ce59",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "716626478b14ebb261583de877ef2c518234ce59"
+   }
+  },
+  {
+   "path": "public/models/EL_TORO_DE_ORO.glb",
+   "type": "character",
+   "name": "EL_TORO_DE_ORO",
+   "bytes": 660764,
+   "git_blob_sha1": "29cdbb8575a1d12d74d1f5bc69e08a490cf421d4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "29cdbb8575a1d12d74d1f5bc69e08a490cf421d4"
+   }
+  },
+  {
+   "path": "public/models/HALL_NIGHTER.glb",
+   "type": "character",
+   "name": "HALL_NIGHTER",
+   "bytes": 645920,
+   "git_blob_sha1": "ac1d39872387cac3f03e325d2a787343330f9496",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ac1d39872387cac3f03e325d2a787343330f9496"
+   }
+  },
+  {
+   "path": "public/models/HOLLOW.glb",
+   "type": "character",
+   "name": "HOLLOW",
+   "bytes": 536692,
+   "git_blob_sha1": "9095e456feac36b2cf40c550c0ce07d18ece2153",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9095e456feac36b2cf40c550c0ce07d18ece2153"
+   }
+  },
+  {
+   "path": "public/models/JAGER.glb",
+   "type": "character",
+   "name": "JAGER",
+   "bytes": 4809028,
+   "git_blob_sha1": "4af0fbd53f69c1f962a0299998304f5ab6eeae7f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4af0fbd53f69c1f962a0299998304f5ab6eeae7f"
+   }
+  },
+  {
+   "path": "public/models/JAGER_beard.glb",
+   "type": "character",
+   "name": "JAGER_beard",
+   "bytes": 4700344,
+   "git_blob_sha1": "6ec2c1230346da8cea17d4e07a5be87e751964d9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6ec2c1230346da8cea17d4e07a5be87e751964d9"
+   }
+  },
+  {
+   "path": "public/models/KOBRA.glb",
+   "type": "character",
+   "name": "KOBRA",
+   "bytes": 588676,
+   "git_blob_sha1": "e147d9a9793a4c7c6aad447d1297aeb2f50d5aa9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e147d9a9793a4c7c6aad447d1297aeb2f50d5aa9"
+   }
+  },
+  {
+   "path": "public/models/MAIME.glb",
+   "type": "character",
+   "name": "MAIME",
+   "bytes": 471300,
+   "git_blob_sha1": "2c99d157107abe1af8359ebdcb25e0310d097a88",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2c99d157107abe1af8359ebdcb25e0310d097a88"
+   }
+  },
+  {
+   "path": "public/models/MAIME_skinned.glb",
+   "type": "character",
+   "name": "MAIME_skinned",
+   "bytes": 728172,
+   "git_blob_sha1": "60557c919248b51054be26f5af350f90526dc621",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "60557c919248b51054be26f5af350f90526dc621"
+   }
+  },
+  {
+   "path": "public/models/MAIME_tattered.glb",
+   "type": "character",
+   "name": "MAIME_tattered",
+   "bytes": 293612,
+   "git_blob_sha1": "ccc21f0a4609d7e7bb3b082987db02ae0f121ffd",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ccc21f0a4609d7e7bb3b082987db02ae0f121ffd"
+   }
+  },
+  {
+   "path": "public/models/MAIME_tattered_skinned.glb",
+   "type": "character",
+   "name": "MAIME_tattered_skinned",
+   "bytes": 316004,
+   "git_blob_sha1": "1725a0cdf3d84e6ac6ded7f96d38bded11159329",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1725a0cdf3d84e6ac6ded7f96d38bded11159329"
+   }
+  },
+  {
+   "path": "public/models/MASTER_SENSEI.glb",
+   "type": "character",
+   "name": "MASTER_SENSEI",
+   "bytes": 592608,
+   "git_blob_sha1": "c3d48226fb7e78e05605bed457594cb905ebbbe2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c3d48226fb7e78e05605bed457594cb905ebbbe2"
+   }
+  },
+  {
+   "path": "public/models/MASTER_SENSEI_rose.glb",
+   "type": "character",
+   "name": "MASTER_SENSEI_rose",
+   "bytes": 543332,
+   "git_blob_sha1": "60d9202935e666d6c7a1fb27febcc648772010f1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "60d9202935e666d6c7a1fb27febcc648772010f1"
+   }
+  },
+  {
+   "path": "public/models/NPC_FINXSSE.glb",
+   "type": "character",
+   "name": "NPC_FINXSSE",
+   "bytes": 559896,
+   "git_blob_sha1": "6299803963efc75616958521a23724b5de944066",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6299803963efc75616958521a23724b5de944066"
+   }
+  },
+  {
+   "path": "public/models/ONYX.glb",
+   "type": "character",
+   "name": "ONYX",
+   "bytes": 717232,
+   "git_blob_sha1": "7a9daf3287a284987fa9fc818ecf4c6e24adf2ed",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7a9daf3287a284987fa9fc818ecf4c6e24adf2ed"
+   }
+  },
+  {
+   "path": "public/models/ONYX_corset.glb",
+   "type": "stage",
+   "name": "ONYX_corset",
+   "bytes": 661256,
+   "git_blob_sha1": "b1d110d6041c22f7177870c27e9d3127ca71953a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "public",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b1d110d6041c22f7177870c27e9d3127ca71953a"
+   }
+  },
+  {
+   "path": "public/models/ONYX_corset_rig28.glb",
+   "type": "stage",
+   "name": "ONYX_corset_rig28",
+   "bytes": 513956,
+   "git_blob_sha1": "b9862b338bd387094825a24309ce9efe6aad684c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "public",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b9862b338bd387094825a24309ce9efe6aad684c"
+   }
+  },
+  {
+   "path": "public/models/ONYX_corset_rigready.glb",
+   "type": "stage",
+   "name": "ONYX_corset_rigready",
+   "bytes": 741320,
+   "git_blob_sha1": "cb8a884f1dc645784add4811a5be6e9082f7d938",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "public",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cb8a884f1dc645784add4811a5be6e9082f7d938"
+   }
+  },
+  {
+   "path": "public/models/ONYX_corset_skinned.glb",
+   "type": "stage",
+   "name": "ONYX_corset_skinned",
+   "bytes": 522964,
+   "git_blob_sha1": "e7ac4cd18d9c42b2572309f029fa290032fe49dc",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "public",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e7ac4cd18d9c42b2572309f029fa290032fe49dc"
+   }
+  },
+  {
+   "path": "public/models/ONYX_rig28.glb",
+   "type": "character",
+   "name": "ONYX_rig28",
+   "bytes": 568156,
+   "git_blob_sha1": "75e0ffa3cfce50bd40f29ffad72c2ce35c2a46f5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "75e0ffa3cfce50bd40f29ffad72c2ce35c2a46f5"
+   }
+  },
+  {
+   "path": "public/models/ONYX_rigready.glb",
+   "type": "character",
+   "name": "ONYX_rigready",
+   "bytes": 804300,
+   "git_blob_sha1": "fd469f2bf93c134f71df105abd9dc98cd6a975b5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fd469f2bf93c134f71df105abd9dc98cd6a975b5"
+   }
+  },
+  {
+   "path": "public/models/ONYX_skinned.glb",
+   "type": "character",
+   "name": "ONYX_skinned",
+   "bytes": 573220,
+   "git_blob_sha1": "8e792b04ddd1f479204345736e13e2fe6ebeb361",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8e792b04ddd1f479204345736e13e2fe6ebeb361"
+   }
+  },
+  {
+   "path": "public/models/ONYX_straightjacket.glb",
+   "type": "character",
+   "name": "ONYX_straightjacket",
+   "bytes": 634796,
+   "git_blob_sha1": "2d67876eead2318a480a3342f54b4082c3884a61",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2d67876eead2318a480a3342f54b4082c3884a61"
+   }
+  },
+  {
+   "path": "public/models/ONYX_street.glb",
+   "type": "character",
+   "name": "ONYX_street",
+   "bytes": 657372,
+   "git_blob_sha1": "d7232779115496d19ce8719c765bc383ecfe5fd9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d7232779115496d19ce8719c765bc383ecfe5fd9"
+   }
+  },
+  {
+   "path": "public/models/PABLO.glb",
+   "type": "character",
+   "name": "PABLO",
+   "bytes": 671872,
+   "git_blob_sha1": "02f65024d9d03f6f53c0e9b51664e400e1abce0f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "02f65024d9d03f6f53c0e9b51664e400e1abce0f"
+   }
+  },
+  {
+   "path": "public/models/PABLO_blackreign.glb",
+   "type": "character",
+   "name": "PABLO_blackreign",
+   "bytes": 610472,
+   "git_blob_sha1": "a6dbaddb7f228030771adc6c30f434e38cf53bb5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a6dbaddb7f228030771adc6c30f434e38cf53bb5"
+   }
+  },
+  {
+   "path": "public/models/PABLO_goldenbull.glb",
+   "type": "character",
+   "name": "PABLO_goldenbull",
+   "bytes": 629540,
+   "git_blob_sha1": "d991fc575b23706f316f6c21e214b471583b03fe",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d991fc575b23706f316f6c21e214b471583b03fe"
+   }
+  },
+  {
+   "path": "public/models/STAN_COMBS_gear.glb",
+   "type": "character",
+   "name": "STAN_COMBS_gear",
+   "bytes": 488448,
+   "git_blob_sha1": "ce1dc94bc6f17862d5753adcc942e6b647e16be4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ce1dc94bc6f17862d5753adcc942e6b647e16be4"
+   }
+  },
+  {
+   "path": "public/models/STATIC.glb",
+   "type": "character",
+   "name": "STATIC",
+   "bytes": 626396,
+   "git_blob_sha1": "358f47108dec188129839f85f8741f9d24169450",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "358f47108dec188129839f85f8741f9d24169450"
+   }
+  },
+  {
+   "path": "public/models/STATIC_alt.glb",
+   "type": "character",
+   "name": "STATIC_alt",
+   "bytes": 662424,
+   "git_blob_sha1": "97c27815ee8a26b15b7feb6e7cf15c8422f0279f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "97c27815ee8a26b15b7feb6e7cf15c8422f0279f"
+   }
+  },
+  {
+   "path": "public/models/STICKUP.glb",
+   "type": "character",
+   "name": "STICKUP",
+   "bytes": 497092,
+   "git_blob_sha1": "4994aa8f83b6a5083e9d5f835cd4c602705ab492",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4994aa8f83b6a5083e9d5f835cd4c602705ab492"
+   }
+  },
+  {
+   "path": "public/models/TARZANIAN_DEVIL_dec.glb",
+   "type": "character",
+   "name": "TARZANIAN_DEVIL_dec",
+   "bytes": 3960100,
+   "git_blob_sha1": "d0cc042c41a44fc2dde6030e31915e2d4bb6a4b5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d0cc042c41a44fc2dde6030e31915e2d4bb6a4b5"
+   }
+  },
+  {
+   "path": "public/models/TARZANIAN_DEVIL_dec_rig28.glb",
+   "type": "character",
+   "name": "TARZANIAN_DEVIL_dec_rig28",
+   "bytes": 742696,
+   "git_blob_sha1": "8365815c3838e31b3d18e5b4a3579a7d36b4010c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8365815c3838e31b3d18e5b4a3579a7d36b4010c"
+   }
+  },
+  {
+   "path": "public/models/TARZANIAN_DEVIL_skinned.glb",
+   "type": "character",
+   "name": "TARZANIAN_DEVIL_skinned",
+   "bytes": 776940,
+   "git_blob_sha1": "faaf95a4fe12360610f3fc046c4352362f176fb9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "faaf95a4fe12360610f3fc046c4352362f176fb9"
+   }
+  },
+  {
+   "path": "public/models/TITAN.glb",
+   "type": "character",
+   "name": "TITAN",
+   "bytes": 602712,
+   "git_blob_sha1": "285bdc6d167a97d85ad930f2d22ca8faebf29e6a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "285bdc6d167a97d85ad930f2d22ca8faebf29e6a"
+   }
+  },
+  {
+   "path": "public/models/TITAN_unmasked.glb",
+   "type": "character",
+   "name": "TITAN_unmasked",
+   "bytes": 582588,
+   "git_blob_sha1": "43cbf930bfa41b1ddac374776c8b4d2854f497cc",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "43cbf930bfa41b1ddac374776c8b4d2854f497cc"
+   }
+  },
+  {
+   "path": "public/models/TITAN_white.glb",
+   "type": "character",
+   "name": "TITAN_white",
+   "bytes": 569568,
+   "git_blob_sha1": "9805a4fb973bcc93b1f5c9d7918ce63608843a0f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9805a4fb973bcc93b1f5c9d7918ce63608843a0f"
+   }
+  },
+  {
+   "path": "public/models/TRIPLE_XXX.glb",
+   "type": "character",
+   "name": "TRIPLE_XXX",
+   "bytes": 526004,
+   "git_blob_sha1": "c6253d3b9f11c08c6911af91c9b0d1f74b8c9894",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c6253d3b9f11c08c6911af91c9b0d1f74b8c9894"
+   }
+  },
+  {
+   "path": "public/models/TRIPLE_XXX_suit.glb",
+   "type": "character",
+   "name": "TRIPLE_XXX_suit",
+   "bytes": 483876,
+   "git_blob_sha1": "869e7de69946ac774f363aa12830588bb85387bb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "869e7de69946ac774f363aa12830588bb85387bb"
+   }
+  },
+  {
+   "path": "public/models/TRIPLE_XXX_tights.glb",
+   "type": "character",
+   "name": "TRIPLE_XXX_tights",
+   "bytes": 513140,
+   "git_blob_sha1": "68c19befcea81e8851539450b77871c95b928fe3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "68c19befcea81e8851539450b77871c95b928fe3"
+   }
+  },
+  {
+   "path": "public/models/TRIPLE_XXX_trunks.glb",
+   "type": "character",
+   "name": "TRIPLE_XXX_trunks",
+   "bytes": 527204,
+   "git_blob_sha1": "d4d2beeeb082e45d406d59649b083ceec44fccfe",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d4d2beeeb082e45d406d59649b083ceec44fccfe"
+   }
+  },
+  {
+   "path": "public/models/TYNESHIA.glb",
+   "type": "character",
+   "name": "TYNESHIA",
+   "bytes": 696852,
+   "git_blob_sha1": "a23209a3f49a8acbe7dde0ba463829f12ac6832c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a23209a3f49a8acbe7dde0ba463829f12ac6832c"
+   }
+  },
+  {
+   "path": "public/models/TYNESHIA_street.glb",
+   "type": "character",
+   "name": "TYNESHIA_street",
+   "bytes": 620032,
+   "git_blob_sha1": "78cebece25c8a4dec98b10f19a283d077596172f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "78cebece25c8a4dec98b10f19a283d077596172f"
+   }
+  },
+  {
+   "path": "public/models/VIPER.glb",
+   "type": "character",
+   "name": "VIPER",
+   "bytes": 564960,
+   "git_blob_sha1": "d30c811cabb64c8daf19e17291c474dced66ccdf",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d30c811cabb64c8daf19e17291c474dced66ccdf"
+   }
+  },
+  {
+   "path": "public/models/WRECK_PATTERSON.glb",
+   "type": "character",
+   "name": "WRECK_PATTERSON",
+   "bytes": 537932,
+   "git_blob_sha1": "afd866aecb877c8ee2dfeae9fc1b721ae1d9646b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "afd866aecb877c8ee2dfeae9fc1b721ae1d9646b"
+   }
+  },
+  {
+   "path": "public/models/WRECK_PATTERSON_attire2.glb",
+   "type": "character",
+   "name": "WRECK_PATTERSON_attire2",
+   "bytes": 620516,
+   "git_blob_sha1": "6811238b222baf6dd2d3e181cf54683dff349a09",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6811238b222baf6dd2d3e181cf54683dff349a09"
+   }
+  },
+  {
+   "path": "public/models/WRECK_PATTERSON_attire3.glb",
+   "type": "character",
+   "name": "WRECK_PATTERSON_attire3",
+   "bytes": 623364,
+   "git_blob_sha1": "ab299f959177167b978af70a40c17866353b0803",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ab299f959177167b978af70a40c17866353b0803"
+   }
+  },
+  {
+   "path": "public/models/WRECK_PATTERSON_godwithin.glb",
+   "type": "character",
+   "name": "WRECK_PATTERSON_godwithin",
+   "bytes": 640100,
+   "git_blob_sha1": "5736475d1305b65db37ec27a87c9a1b69a092c65",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5736475d1305b65db37ec27a87c9a1b69a092c65"
+   }
+  },
+  {
+   "path": "public/models/wrestler_base.glb",
+   "type": "character",
+   "name": "wrestler_base",
+   "bytes": 466432,
+   "git_blob_sha1": "39ee377b7e9e8a40b61b1c39b7342f0af0666740",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "39ee377b7e9e8a40b61b1c39b7342f0af0666740"
+   }
+  },
+  {
+   "path": "public/models/wrestler_base_rig28.glb",
+   "type": "character",
+   "name": "wrestler_base_rig28",
+   "bytes": 45780,
+   "git_blob_sha1": "266170fd7346f9fb8a9d7013c0b19d4f3d8a4896",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "266170fd7346f9fb8a9d7013c0b19d4f3d8a4896"
+   }
+  },
+  {
+   "path": "public/models/xbot.glb",
+   "type": "character",
+   "name": "xbot",
+   "bytes": 277244,
+   "git_blob_sha1": "04c4fb2ded1237c8f77dbd1ede02bc8f628f665f",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "04c4fb2ded1237c8f77dbd1ede02bc8f628f665f"
+   }
+  },
+  {
+   "path": "public/motion/ACTION_IDLE_TO_STANDING_IDLE.json",
+   "type": "motion",
+   "name": "ACTION_IDLE_TO_STANDING_IDLE",
+   "bytes": 91763,
+   "git_blob_sha1": "1b998d99aba16a98d45d720000448e12fa963469",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1b998d99aba16a98d45d720000448e12fa963469"
+   }
+  },
+  {
+   "path": "public/motion/AU.json",
+   "type": "motion",
+   "name": "AU",
+   "bytes": 91869,
+   "git_blob_sha1": "506443daeeba9450a051bd33127f4c2f5ebac330",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "506443daeeba9450a051bd33127f4c2f5ebac330"
+   }
+  },
+  {
+   "path": "public/motion/BASEBALL_HIT.json",
+   "type": "motion",
+   "name": "BASEBALL_HIT",
+   "bytes": 91956,
+   "git_blob_sha1": "59c54a586a2074035bc1e8cd132aee816b9ac231",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "59c54a586a2074035bc1e8cd132aee816b9ac231"
+   }
+  },
+  {
+   "path": "public/motion/BASH.json",
+   "type": "motion",
+   "name": "BASH",
+   "bytes": 92815,
+   "git_blob_sha1": "b4a2bfc5bf4b15f80d5b777c3e4bf548e3428ad7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b4a2bfc5bf4b15f80d5b777c3e4bf548e3428ad7"
+   }
+  },
+  {
+   "path": "public/motion/BIG_BODY_BLOW.json",
+   "type": "motion",
+   "name": "BIG_BODY_BLOW",
+   "bytes": 91679,
+   "git_blob_sha1": "525f2e4f8957e0f1f2cab95994551ded518d6d7a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "525f2e4f8957e0f1f2cab95994551ded518d6d7a"
+   }
+  },
+  {
+   "path": "public/motion/BIG_JUMP.json",
+   "type": "motion",
+   "name": "BIG_JUMP",
+   "bytes": 91578,
+   "git_blob_sha1": "d2c61109edfb819b216295041b0fee7f389c0092",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d2c61109edfb819b216295041b0fee7f389c0092"
+   }
+  },
+  {
+   "path": "public/motion/BIG_RIB_HIT.json",
+   "type": "motion",
+   "name": "BIG_RIB_HIT",
+   "bytes": 91900,
+   "git_blob_sha1": "2be5e4f27a42566d0e0bae177b30cfdc06715539",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2be5e4f27a42566d0e0bae177b30cfdc06715539"
+   }
+  },
+  {
+   "path": "public/motion/BODY_JAB_CROSS.json",
+   "type": "motion",
+   "name": "BODY_JAB_CROSS",
+   "bytes": 92001,
+   "git_blob_sha1": "e3beb51c3f98b559d310c7e00548076b76ae93f6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e3beb51c3f98b559d310c7e00548076b76ae93f6"
+   }
+  },
+  {
+   "path": "public/motion/BOXING.json",
+   "type": "motion",
+   "name": "BOXING",
+   "bytes": 92194,
+   "git_blob_sha1": "f6cd76d22a0178b01960b510f922380d7e316e95",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f6cd76d22a0178b01960b510f922380d7e316e95"
+   }
+  },
+  {
+   "path": "public/motion/BOXING__1_.json",
+   "type": "motion",
+   "name": "BOXING__1_",
+   "bytes": 91855,
+   "git_blob_sha1": "e09b39ef646c2e0dfe7120ef97fcca2311f2e6e0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e09b39ef646c2e0dfe7120ef97fcca2311f2e6e0"
+   }
+  },
+  {
+   "path": "public/motion/BOXING__2_.json",
+   "type": "motion",
+   "name": "BOXING__2_",
+   "bytes": 91939,
+   "git_blob_sha1": "1b93a78941e7a4255e56a2c3665c07c344d21c36",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1b93a78941e7a4255e56a2c3665c07c344d21c36"
+   }
+  },
+  {
+   "path": "public/motion/BOXING__3_.json",
+   "type": "motion",
+   "name": "BOXING__3_",
+   "bytes": 91781,
+   "git_blob_sha1": "b74662f233e8ebebd4c9bd7268865b0721be0270",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b74662f233e8ebebd4c9bd7268865b0721be0270"
+   }
+  },
+  {
+   "path": "public/motion/BOXING__4_.json",
+   "type": "motion",
+   "name": "BOXING__4_",
+   "bytes": 92037,
+   "git_blob_sha1": "4bccec75b96483369a2da38d4c5d24462fcd7900",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4bccec75b96483369a2da38d4c5d24462fcd7900"
+   }
+  },
+  {
+   "path": "public/motion/BOXING__5_.json",
+   "type": "motion",
+   "name": "BOXING__5_",
+   "bytes": 92828,
+   "git_blob_sha1": "938b419ccc71f93d6524d4f3830e05c402acd4c6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "938b419ccc71f93d6524d4f3830e05c402acd4c6"
+   }
+  },
+  {
+   "path": "public/motion/BOX_IDLE.json",
+   "type": "motion",
+   "name": "BOX_IDLE",
+   "bytes": 91868,
+   "git_blob_sha1": "d52a81fb1c46d71157b5c671c2177df852103e79",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d52a81fb1c46d71157b5c671c2177df852103e79"
+   }
+  },
+  {
+   "path": "public/motion/BREAKDANCE_READY.json",
+   "type": "motion",
+   "name": "BREAKDANCE_READY",
+   "bytes": 91850,
+   "git_blob_sha1": "11ff8d8d04447ca514711212c7dbc42262b89e20",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "11ff8d8d04447ca514711212c7dbc42262b89e20"
+   }
+  },
+  {
+   "path": "public/motion/CAPOEIRA.json",
+   "type": "motion",
+   "name": "CAPOEIRA",
+   "bytes": 91585,
+   "git_blob_sha1": "b91117cbebf1a605311cb190432f3ac80f0d7f21",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b91117cbebf1a605311cb190432f3ac80f0d7f21"
+   }
+  },
+  {
+   "path": "public/motion/CENTER_BLOCK.json",
+   "type": "motion",
+   "name": "CENTER_BLOCK",
+   "bytes": 91726,
+   "git_blob_sha1": "08165c203ec2ebfce9ac563678a794896f09d917",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "08165c203ec2ebfce9ac563678a794896f09d917"
+   }
+  },
+  {
+   "path": "public/motion/CHOKESLAM.json",
+   "type": "motion",
+   "name": "CHOKESLAM",
+   "bytes": 519044,
+   "git_blob_sha1": "dd435c23a99c9b429547640f3a9b0cb0865a74c4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dd435c23a99c9b429547640f3a9b0cb0865a74c4"
+   }
+  },
+  {
+   "path": "public/motion/COMBO_PUNCH.json",
+   "type": "motion",
+   "name": "COMBO_PUNCH",
+   "bytes": 91832,
+   "git_blob_sha1": "346d0edfdacb818dd03573e43caf41894976ce75",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "346d0edfdacb818dd03573e43caf41894976ce75"
+   }
+  },
+  {
+   "path": "public/motion/CORKSCREW_EVADE.json",
+   "type": "motion",
+   "name": "CORKSCREW_EVADE",
+   "bytes": 91939,
+   "git_blob_sha1": "ad5d3cc3801bee1d4be7c09591db5af451329aa4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ad5d3cc3801bee1d4be7c09591db5af451329aa4"
+   }
+  },
+  {
+   "path": "public/motion/CORKSCREW_KIP_UP.json",
+   "type": "motion",
+   "name": "CORKSCREW_KIP_UP",
+   "bytes": 93004,
+   "git_blob_sha1": "a3cf008e8f8f5ef6dd888cfbfdb1f7b1b7101fb8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a3cf008e8f8f5ef6dd888cfbfdb1f7b1b7101fb8"
+   }
+  },
+  {
+   "path": "public/motion/CROSS_JUMPS.json",
+   "type": "motion",
+   "name": "CROSS_JUMPS",
+   "bytes": 91923,
+   "git_blob_sha1": "2f10729afa90f5abfc0408753ec49f72ccf1668f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2f10729afa90f5abfc0408753ec49f72ccf1668f"
+   }
+  },
+  {
+   "path": "public/motion/CROUCH_IDLE_02_LOOKING_AROUND.json",
+   "type": "motion",
+   "name": "CROUCH_IDLE_02_LOOKING_AROUND",
+   "bytes": 93115,
+   "git_blob_sha1": "55335be4df484ba8b024c36f1a7fecc55481973d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "55335be4df484ba8b024c36f1a7fecc55481973d"
+   }
+  },
+  {
+   "path": "public/motion/CROUCH_TORCH_WALK_RIGHT.json",
+   "type": "motion",
+   "name": "CROUCH_TORCH_WALK_RIGHT",
+   "bytes": 92152,
+   "git_blob_sha1": "7f2f856d26966a6b5d9b0a910f33456d44aa8e16",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7f2f856d26966a6b5d9b0a910f33456d44aa8e16"
+   }
+  },
+  {
+   "path": "public/motion/CROUCH_WALK_FORWARD.json",
+   "type": "motion",
+   "name": "CROUCH_WALK_FORWARD",
+   "bytes": 93343,
+   "git_blob_sha1": "92862cf32d4055b3b0f926d32fd05951a7442fc7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "92862cf32d4055b3b0f926d32fd05951a7442fc7"
+   }
+  },
+  {
+   "path": "public/motion/DDT.json",
+   "type": "motion",
+   "name": "DDT",
+   "bytes": 758172,
+   "git_blob_sha1": "53603dc46ee617777f43e0915d32d40eb2d77b17",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "53603dc46ee617777f43e0915d32d40eb2d77b17"
+   }
+  },
+  {
+   "path": "public/motion/DEFEAT.json",
+   "type": "motion",
+   "name": "DEFEAT",
+   "bytes": 91908,
+   "git_blob_sha1": "597243e2c4c1692b1762f0021d78e61d4a032e63",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "597243e2c4c1692b1762f0021d78e61d4a032e63"
+   }
+  },
+  {
+   "path": "public/motion/DEFENDER.json",
+   "type": "motion",
+   "name": "DEFENDER",
+   "bytes": 91714,
+   "git_blob_sha1": "e4889962188dadd7791f0f493b615a5baf7a3307",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e4889962188dadd7791f0f493b615a5baf7a3307"
+   }
+  },
+  {
+   "path": "public/motion/DOUBLE_LEG_TAKEDOWN___VICTIM.json",
+   "type": "motion",
+   "name": "DOUBLE_LEG_TAKEDOWN___VICTIM",
+   "bytes": 91974,
+   "git_blob_sha1": "ff7b3839e969090679bdbca49f64683bb3a68898",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ff7b3839e969090679bdbca49f64683bb3a68898"
+   }
+  },
+  {
+   "path": "public/motion/DROP_KICK.json",
+   "type": "motion",
+   "name": "DROP_KICK",
+   "bytes": 91848,
+   "git_blob_sha1": "a1d1a1ce60e6552ae3632357a8038f57ab1e3fe1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a1d1a1ce60e6552ae3632357a8038f57ab1e3fe1"
+   }
+  },
+  {
+   "path": "public/motion/DRUNK_IDLE_VARIATION.json",
+   "type": "motion",
+   "name": "DRUNK_IDLE_VARIATION",
+   "bytes": 91877,
+   "git_blob_sha1": "df4e5349030f82f4b2fa3cd20678f1272530e9d8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "df4e5349030f82f4b2fa3cd20678f1272530e9d8"
+   }
+  },
+  {
+   "path": "public/motion/DRUNK_RUN_FORWARD.json",
+   "type": "motion",
+   "name": "DRUNK_RUN_FORWARD",
+   "bytes": 91896,
+   "git_blob_sha1": "cfd35b7bd7eeaf1e7e0abe376c64384c0d48fca4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cfd35b7bd7eeaf1e7e0abe376c64384c0d48fca4"
+   }
+  },
+  {
+   "path": "public/motion/DRUNK_WALK.json",
+   "type": "motion",
+   "name": "DRUNK_WALK",
+   "bytes": 91755,
+   "git_blob_sha1": "7502290b340df1d640fa6ced526c082fb6a11c85",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7502290b340df1d640fa6ced526c082fb6a11c85"
+   }
+  },
+  {
+   "path": "public/motion/DWARF_WALK.json",
+   "type": "motion",
+   "name": "DWARF_WALK",
+   "bytes": 92012,
+   "git_blob_sha1": "1a254cc6cb6bf9a8b7c36c3cfd58ae701c3b67e1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1a254cc6cb6bf9a8b7c36c3cfd58ae701c3b67e1"
+   }
+  },
+  {
+   "path": "public/motion/DYING_BACKWARDS.json",
+   "type": "motion",
+   "name": "DYING_BACKWARDS",
+   "bytes": 90574,
+   "git_blob_sha1": "29c524d821475e798237ceae0e5150ac367c1a14",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "29c524d821475e798237ceae0e5150ac367c1a14"
+   }
+  },
+  {
+   "path": "public/motion/ESQUIVA_4.json",
+   "type": "motion",
+   "name": "ESQUIVA_4",
+   "bytes": 91342,
+   "git_blob_sha1": "d5e7e07a06f22cfd217734dc17c5da9b93d869dd",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d5e7e07a06f22cfd217734dc17c5da9b93d869dd"
+   }
+  },
+  {
+   "path": "public/motion/FALLING_FLAT_IMPACT.json",
+   "type": "motion",
+   "name": "FALLING_FLAT_IMPACT",
+   "bytes": 91021,
+   "git_blob_sha1": "e053eeea40d95e17fb48a5a712b889990c4f0aca",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e053eeea40d95e17fb48a5a712b889990c4f0aca"
+   }
+  },
+  {
+   "path": "public/motion/FALLING_FORWARD_DEATH.json",
+   "type": "motion",
+   "name": "FALLING_FORWARD_DEATH",
+   "bytes": 92663,
+   "git_blob_sha1": "d406e9b6cd4440cb77df723a3244d10b241184c3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d406e9b6cd4440cb77df723a3244d10b241184c3"
+   }
+  },
+  {
+   "path": "public/motion/GERMANSUPLEX.json",
+   "type": "motion",
+   "name": "GERMANSUPLEX",
+   "bytes": 503917,
+   "git_blob_sha1": "2722b9f1ad2b11163b847ba47cc8292190f63b5c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2722b9f1ad2b11163b847ba47cc8292190f63b5c"
+   }
+  },
+  {
+   "path": "public/motion/GINGA_BACKWARD.json",
+   "type": "motion",
+   "name": "GINGA_BACKWARD",
+   "bytes": 91738,
+   "git_blob_sha1": "d1e75be4455f6a17b2455f571f1cda158be45c10",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d1e75be4455f6a17b2455f571f1cda158be45c10"
+   }
+  },
+  {
+   "path": "public/motion/GINGA_FORWARD.json",
+   "type": "motion",
+   "name": "GINGA_FORWARD",
+   "bytes": 93097,
+   "git_blob_sha1": "754741ae8e5e490c51f685951e77609f73335db5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "754741ae8e5e490c51f685951e77609f73335db5"
+   }
+  },
+  {
+   "path": "public/motion/GINGA_SIDEWAYS_2.json",
+   "type": "motion",
+   "name": "GINGA_SIDEWAYS_2",
+   "bytes": 91941,
+   "git_blob_sha1": "0926b66f76c1b8c3e98d8d321b432c006b6555fb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0926b66f76c1b8c3e98d8d321b432c006b6555fb"
+   }
+  },
+  {
+   "path": "public/motion/GUARD_HIGH.json",
+   "type": "motion",
+   "name": "GUARD_HIGH",
+   "bytes": 52320,
+   "git_blob_sha1": "507b14b099d8e1e8f535bfa75012dec8e1a8e045",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "507b14b099d8e1e8f535bfa75012dec8e1a8e045"
+   }
+  },
+  {
+   "path": "public/motion/GUARD_LOW.json",
+   "type": "motion",
+   "name": "GUARD_LOW",
+   "bytes": 52540,
+   "git_blob_sha1": "a423ca3ccb443ca7e3c48bba3775ad27b8c1087a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a423ca3ccb443ca7e3c48bba3775ad27b8c1087a"
+   }
+  },
+  {
+   "path": "public/motion/HIT_ON_SIDE_OF_HEAD.json",
+   "type": "motion",
+   "name": "HIT_ON_SIDE_OF_HEAD",
+   "bytes": 92050,
+   "git_blob_sha1": "199755bb0c0658827e31e639aa8e3043359720e2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "199755bb0c0658827e31e639aa8e3043359720e2"
+   }
+  },
+  {
+   "path": "public/motion/HIT_ON_THE_BACK.json",
+   "type": "motion",
+   "name": "HIT_ON_THE_BACK",
+   "bytes": 92012,
+   "git_blob_sha1": "bc0beb8a78c10e282df4d6c1a748ca93b671183c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bc0beb8a78c10e282df4d6c1a748ca93b671183c"
+   }
+  },
+  {
+   "path": "public/motion/HIT_REACTION.json",
+   "type": "motion",
+   "name": "HIT_REACTION",
+   "bytes": 91753,
+   "git_blob_sha1": "aadee5c7485d015fd2433218f7e86e11d6d862e8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "aadee5c7485d015fd2433218f7e86e11d6d862e8"
+   }
+  },
+  {
+   "path": "public/motion/HIT_TO_BODY.json",
+   "type": "motion",
+   "name": "HIT_TO_BODY",
+   "bytes": 91868,
+   "git_blob_sha1": "9408eee17f4e93dbb69494df9ec431a9ff9e4643",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9408eee17f4e93dbb69494df9ec431a9ff9e4643"
+   }
+  },
+  {
+   "path": "public/motion/HIT_TO_HEAD.json",
+   "type": "motion",
+   "name": "HIT_TO_HEAD",
+   "bytes": 91641,
+   "git_blob_sha1": "619a2da3f1b34dada96720ef014fdfd240359668",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "619a2da3f1b34dada96720ef014fdfd240359668"
+   }
+  },
+  {
+   "path": "public/motion/HURRICANE_KICK.json",
+   "type": "motion",
+   "name": "HURRICANE_KICK",
+   "bytes": 91761,
+   "git_blob_sha1": "22e1b83b9ff30945daa02d81af366dbef589e1be",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "22e1b83b9ff30945daa02d81af366dbef589e1be"
+   }
+  },
+  {
+   "path": "public/motion/IDLE.json",
+   "type": "motion",
+   "name": "IDLE",
+   "bytes": 89175,
+   "git_blob_sha1": "dafa5b989be106a368846da3b44398d8794c4317",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dafa5b989be106a368846da3b44398d8794c4317"
+   }
+  },
+  {
+   "path": "public/motion/ILLEGAL_ELBOW_PUNCH.json",
+   "type": "motion",
+   "name": "ILLEGAL_ELBOW_PUNCH",
+   "bytes": 91962,
+   "git_blob_sha1": "8a02057acc07c25e3f0a8ae2cfbee6668798471c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8a02057acc07c25e3f0a8ae2cfbee6668798471c"
+   }
+  },
+  {
+   "path": "public/motion/ILLEGAL_ELBOW_PUNCH__1_.json",
+   "type": "motion",
+   "name": "ILLEGAL_ELBOW_PUNCH__1_",
+   "bytes": 91789,
+   "git_blob_sha1": "dbcea622d45b442694029e38fd90509f4fe7fa90",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dbcea622d45b442694029e38fd90509f4fe7fa90"
+   }
+  },
+  {
+   "path": "public/motion/ILLEGAL_KNEE.json",
+   "type": "motion",
+   "name": "ILLEGAL_KNEE",
+   "bytes": 91815,
+   "git_blob_sha1": "4198e0d728ef03a814be23678ffa66540c6ab8ca",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4198e0d728ef03a814be23678ffa66540c6ab8ca"
+   }
+  },
+  {
+   "path": "public/motion/INJURED_RUN_BACKWARDS_RIGHT_TURN.json",
+   "type": "motion",
+   "name": "INJURED_RUN_BACKWARDS_RIGHT_TURN",
+   "bytes": 92316,
+   "git_blob_sha1": "470665c74b6892ef1c1056bbf738e277b6770a7b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "470665c74b6892ef1c1056bbf738e277b6770a7b"
+   }
+  },
+  {
+   "path": "public/motion/INJURED_TURN_RIGHT.json",
+   "type": "motion",
+   "name": "INJURED_TURN_RIGHT",
+   "bytes": 92221,
+   "git_blob_sha1": "bb3ea66f5a6628ea5d91177f5c3b6615ccbd3ca6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bb3ea66f5a6628ea5d91177f5c3b6615ccbd3ca6"
+   }
+  },
+  {
+   "path": "public/motion/KIP_UP.json",
+   "type": "motion",
+   "name": "KIP_UP",
+   "bytes": 93095,
+   "git_blob_sha1": "718a1b7394e14071ff80b2b711691440f43c1792",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "718a1b7394e14071ff80b2b711691440f43c1792"
+   }
+  },
+  {
+   "path": "public/motion/LOCO_LIGHT.json",
+   "type": "motion",
+   "name": "LOCO_LIGHT",
+   "bytes": 52354,
+   "git_blob_sha1": "30836018c9c6c92dd8a4072f0e6d7ddb5011f718",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "30836018c9c6c92dd8a4072f0e6d7ddb5011f718"
+   }
+  },
+  {
+   "path": "public/motion/LOCO_LUMBER.json",
+   "type": "motion",
+   "name": "LOCO_LUMBER",
+   "bytes": 52353,
+   "git_blob_sha1": "5f56db447fddd7ad82d3cb6df5b3431485f470f5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5f56db447fddd7ad82d3cb6df5b3431485f470f5"
+   }
+  },
+  {
+   "path": "public/motion/LOCO_PROWL.json",
+   "type": "motion",
+   "name": "LOCO_PROWL",
+   "bytes": 52370,
+   "git_blob_sha1": "2a21b15ce514eb5d0bf0b0a7d8b07de6b1ad2149",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2a21b15ce514eb5d0bf0b0a7d8b07de6b1ad2149"
+   }
+  },
+  {
+   "path": "public/motion/LOCO_STALK.json",
+   "type": "motion",
+   "name": "LOCO_STALK",
+   "bytes": 52414,
+   "git_blob_sha1": "cefd965dc709a22bfd190ad994a5a004a0955828",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cefd965dc709a22bfd190ad994a5a004a0955828"
+   }
+  },
+  {
+   "path": "public/motion/LOCO_STRUT.json",
+   "type": "motion",
+   "name": "LOCO_STRUT",
+   "bytes": 52532,
+   "git_blob_sha1": "0267257ea9818c175598d71ed8789193e1715466",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0267257ea9818c175598d71ed8789193e1715466"
+   }
+  },
+  {
+   "path": "public/motion/STANCE_BLADED.json",
+   "type": "motion",
+   "name": "STANCE_BLADED",
+   "bytes": 52301,
+   "git_blob_sha1": "5b1532391e959da1fab7a02f4f38cb2de63d91e8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5b1532391e959da1fab7a02f4f38cb2de63d91e8"
+   }
+  },
+  {
+   "path": "public/motion/STANCE_CROUCH.json",
+   "type": "motion",
+   "name": "STANCE_CROUCH",
+   "bytes": 52299,
+   "git_blob_sha1": "d4aabf8a8122ce598d0402771f9abc663681e164",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d4aabf8a8122ce598d0402771f9abc663681e164"
+   }
+  },
+  {
+   "path": "public/motion/STANCE_WIDE.json",
+   "type": "motion",
+   "name": "STANCE_WIDE",
+   "bytes": 52598,
+   "git_blob_sha1": "1101c8ab2cbdbe5321e91aed44fee447f113bebe",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1101c8ab2cbdbe5321e91aed44fee447f113bebe"
+   }
+  },
+  {
+   "path": "public/motion/SUPLEX.json",
+   "type": "motion",
+   "name": "SUPLEX",
+   "bytes": 608986,
+   "git_blob_sha1": "933fe0154df82f0b27d122f53b7b6589d338da20",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "933fe0154df82f0b27d122f53b7b6589d338da20"
+   }
+  },
+  {
+   "path": "public/motion/TAUNT_ARMS_WIDE.json",
+   "type": "motion",
+   "name": "TAUNT_ARMS_WIDE",
+   "bytes": 52509,
+   "git_blob_sha1": "0dc99a910575008a2f100b905a6b4befa88ea8c1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0dc99a910575008a2f100b905a6b4befa88ea8c1"
+   }
+  },
+  {
+   "path": "public/motion/TAUNT_CALLOUT.json",
+   "type": "motion",
+   "name": "TAUNT_CALLOUT",
+   "bytes": 52519,
+   "git_blob_sha1": "c318a5d1fdc3b38f37616e048a711005c7dc5607",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c318a5d1fdc3b38f37616e048a711005c7dc5607"
+   }
+  },
+  {
+   "path": "public/motion/TAUNT_FLEX.json",
+   "type": "motion",
+   "name": "TAUNT_FLEX",
+   "bytes": 52473,
+   "git_blob_sha1": "2d0f8b633afa02f4a29f52cff53da72e6675072f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2d0f8b633afa02f4a29f52cff53da72e6675072f"
+   }
+  },
+  {
+   "path": "public/motion/TAUNT_POINT.json",
+   "type": "motion",
+   "name": "TAUNT_POINT",
+   "bytes": 52463,
+   "git_blob_sha1": "e37ab52202afec885e3be71b002b7bdf1ecfbe17",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e37ab52202afec885e3be71b002b7bdf1ecfbe17"
+   }
+  },
+  {
+   "path": "public/motion/TIGER_FEINT_KICK.json",
+   "type": "motion",
+   "name": "TIGER_FEINT_KICK",
+   "bytes": 47066,
+   "git_blob_sha1": "4d33566b5f08225ee4522fa9336164b1b89b4bb4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4d33566b5f08225ee4522fa9336164b1b89b4bb4"
+   }
+  },
+  {
+   "path": "public/motion/combat_clip_map.json",
+   "type": "motion",
+   "name": "combat_clip_map",
+   "bytes": 13690,
+   "git_blob_sha1": "0519b0d5e8aabbb919c6475d133216e16834a13d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0519b0d5e8aabbb919c6475d133216e16834a13d"
+   }
+  },
+  {
+   "path": "public/motion/index.json",
+   "type": "motion",
+   "name": "index",
+   "bytes": 34787,
+   "git_blob_sha1": "bcf0059a927b3c558a13eca91d53f10d1547abdf",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bcf0059a927b3c558a13eca91d53f10d1547abdf"
+   }
+  },
+  {
+   "path": "public/motion/local.json",
+   "type": "motion",
+   "name": "local",
+   "bytes": 1417,
+   "git_blob_sha1": "9963bc5eed5a639ee4010dccdbff289366b99669",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9963bc5eed5a639ee4010dccdbff289366b99669"
+   }
+  }
+ ]
+}

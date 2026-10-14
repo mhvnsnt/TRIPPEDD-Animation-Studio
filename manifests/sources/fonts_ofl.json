@@ -1,0 +1,957 @@
+{
+ "description": "OFL display/title fonts from google/fonts",
+ "items": [
+  {
+   "source": "github_files",
+   "asset_id": "anton",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/anton/Anton-Regular.ttf",
+    "ofl/anton/METADATA.pb",
+    "ofl/anton/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/anton"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "bebasneue",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/bebasneue/BebasNeue-Regular.ttf",
+    "ofl/bebasneue/METADATA.pb",
+    "ofl/bebasneue/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/bebasneue"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "oswald",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/oswald/METADATA.pb",
+    "ofl/oswald/OFL.txt",
+    "ofl/oswald/Oswald[wght].ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/oswald"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "blackopsone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/blackopsone/BlackOpsOne-Regular.ttf",
+    "ofl/blackopsone/METADATA.pb",
+    "ofl/blackopsone/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/blackopsone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "bungee",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/bungee/Bungee-Regular.ttf",
+    "ofl/bungee/METADATA.pb",
+    "ofl/bungee/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/bungee"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "russoone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/russoone/METADATA.pb",
+    "ofl/russoone/OFL.txt",
+    "ofl/russoone/RussoOne-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/russoone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "teko",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/teko/METADATA.pb",
+    "ofl/teko/OFL.txt",
+    "ofl/teko/Teko[wght].ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/teko"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "orbitron",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/orbitron/METADATA.pb",
+    "ofl/orbitron/OFL.txt",
+    "ofl/orbitron/Orbitron[wght].ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/orbitron"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "monoton",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/monoton/METADATA.pb",
+    "ofl/monoton/Monoton-Regular.ttf",
+    "ofl/monoton/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/monoton"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "rubikmonoone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/rubikmonoone/METADATA.pb",
+    "ofl/rubikmonoone/OFL.txt",
+    "ofl/rubikmonoone/RubikMonoOne-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/rubikmonoone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "bangers",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/bangers/Bangers-Regular.ttf",
+    "ofl/bangers/METADATA.pb",
+    "ofl/bangers/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/bangers"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "metalmania",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/metalmania/METADATA.pb",
+    "ofl/metalmania/MetalMania-Regular.ttf",
+    "ofl/metalmania/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/metalmania"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "pirataone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/pirataone/METADATA.pb",
+    "ofl/pirataone/OFL.txt",
+    "ofl/pirataone/PirataOne-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/pirataone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "staatliches",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/staatliches/METADATA.pb",
+    "ofl/staatliches/OFL.txt",
+    "ofl/staatliches/Staatliches-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/staatliches"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "archivoblack",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/archivoblack/ArchivoBlack-Regular.ttf",
+    "ofl/archivoblack/METADATA.pb",
+    "ofl/archivoblack/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/archivoblack"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "righteous",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/righteous/METADATA.pb",
+    "ofl/righteous/OFL.txt",
+    "ofl/righteous/Righteous-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/righteous"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "audiowide",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/audiowide/Audiowide-Regular.ttf",
+    "ofl/audiowide/METADATA.pb",
+    "ofl/audiowide/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/audiowide"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "pressstart2p",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/pressstart2p/METADATA.pb",
+    "ofl/pressstart2p/OFL.txt",
+    "ofl/pressstart2p/PressStart2P-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/pressstart2p"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "sairastencilone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/sairastencilone/METADATA.pb",
+    "ofl/sairastencilone/OFL.txt",
+    "ofl/sairastencilone/SairaStencilOne-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/sairastencilone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "creepster",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/creepster/Creepster-Regular.ttf",
+    "ofl/creepster/METADATA.pb",
+    "ofl/creepster/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/creepster"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "nosifer",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/nosifer/METADATA.pb",
+    "ofl/nosifer/Nosifer-Regular.ttf",
+    "ofl/nosifer/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/nosifer"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "rye",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/rye/METADATA.pb",
+    "ofl/rye/OFL.txt",
+    "ofl/rye/Rye-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/rye"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "graduate",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/graduate/Graduate-Regular.ttf",
+    "ofl/graduate/METADATA.pb",
+    "ofl/graduate/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/graduate"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "squadaone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/squadaone/METADATA.pb",
+    "ofl/squadaone/OFL.txt",
+    "ofl/squadaone/SquadaOne-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/squadaone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "fjallaone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/fjallaone/FjallaOne-Regular.ttf",
+    "ofl/fjallaone/METADATA.pb",
+    "ofl/fjallaone/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/fjallaone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "barlowcondensed",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/barlowcondensed/BarlowCondensed-Black.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-BlackItalic.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-Bold.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-BoldItalic.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-ExtraBold.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-ExtraBoldItalic.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-ExtraLight.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-ExtraLightItalic.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-Italic.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-Light.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-LightItalic.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-Medium.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-MediumItalic.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-Regular.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-SemiBoldItalic.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-Thin.ttf",
+    "ofl/barlowcondensed/BarlowCondensed-ThinItalic.ttf",
+    "ofl/barlowcondensed/METADATA.pb",
+    "ofl/barlowcondensed/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/barlowcondensed"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "bigshouldersdisplay",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/bigshouldersdisplay/BigShouldersDisplay[wght].ttf",
+    "ofl/bigshouldersdisplay/METADATA.pb",
+    "ofl/bigshouldersdisplay/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/bigshouldersdisplay"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "exo2",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/exo2/Exo2-Italic[wght].ttf",
+    "ofl/exo2/Exo2[wght].ttf",
+    "ofl/exo2/METADATA.pb",
+    "ofl/exo2/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/exo2"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "kanit",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/kanit/Kanit-Black.ttf",
+    "ofl/kanit/Kanit-BlackItalic.ttf",
+    "ofl/kanit/Kanit-Bold.ttf",
+    "ofl/kanit/Kanit-BoldItalic.ttf",
+    "ofl/kanit/Kanit-ExtraBold.ttf",
+    "ofl/kanit/Kanit-ExtraBoldItalic.ttf",
+    "ofl/kanit/Kanit-ExtraLight.ttf",
+    "ofl/kanit/Kanit-ExtraLightItalic.ttf",
+    "ofl/kanit/Kanit-Italic.ttf",
+    "ofl/kanit/Kanit-Light.ttf",
+    "ofl/kanit/Kanit-LightItalic.ttf",
+    "ofl/kanit/Kanit-Medium.ttf",
+    "ofl/kanit/Kanit-MediumItalic.ttf",
+    "ofl/kanit/Kanit-Regular.ttf",
+    "ofl/kanit/Kanit-SemiBold.ttf",
+    "ofl/kanit/Kanit-SemiBoldItalic.ttf",
+    "ofl/kanit/Kanit-Thin.ttf",
+    "ofl/kanit/Kanit-ThinItalic.ttf",
+    "ofl/kanit/METADATA.pb",
+    "ofl/kanit/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/kanit"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "chakrapetch",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/chakrapetch/ChakraPetch-Bold.ttf",
+    "ofl/chakrapetch/ChakraPetch-BoldItalic.ttf",
+    "ofl/chakrapetch/ChakraPetch-ExtraLight.ttf",
+    "ofl/chakrapetch/ChakraPetch-ExtraLightItalic.ttf",
+    "ofl/chakrapetch/ChakraPetch-Italic.ttf",
+    "ofl/chakrapetch/ChakraPetch-Light.ttf",
+    "ofl/chakrapetch/ChakraPetch-LightItalic.ttf",
+    "ofl/chakrapetch/ChakraPetch-Medium.ttf",
+    "ofl/chakrapetch/ChakraPetch-MediumItalic.ttf",
+    "ofl/chakrapetch/ChakraPetch-Regular.ttf",
+    "ofl/chakrapetch/ChakraPetch-SemiBold.ttf",
+    "ofl/chakrapetch/ChakraPetch-SemiBoldItalic.ttf",
+    "ofl/chakrapetch/METADATA.pb",
+    "ofl/chakrapetch/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/chakrapetch"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "blackhansans",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/blackhansans/BlackHanSans-Regular.ttf",
+    "ofl/blackhansans/METADATA.pb",
+    "ofl/blackhansans/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/blackhansans"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "bowlbyone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/bowlbyone/BowlbyOne-Regular.ttf",
+    "ofl/bowlbyone/METADATA.pb",
+    "ofl/bowlbyone/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/bowlbyone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "alfaslabone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/alfaslabone/AlfaSlabOne-Regular.ttf",
+    "ofl/alfaslabone/METADATA.pb",
+    "ofl/alfaslabone/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/alfaslabone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "shrikhand",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/shrikhand/METADATA.pb",
+    "ofl/shrikhand/OFL.txt",
+    "ofl/shrikhand/Shrikhand-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/shrikhand"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "faustina",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/faustina/Faustina-Italic[wght].ttf",
+    "ofl/faustina/Faustina[wght].ttf",
+    "ofl/faustina/METADATA.pb",
+    "ofl/faustina/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/faustina"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "unifrakturmaguntia",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/unifrakturmaguntia/METADATA.pb",
+    "ofl/unifrakturmaguntia/OFL.txt",
+    "ofl/unifrakturmaguntia/UnifrakturMaguntia-Book.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/unifrakturmaguntia"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "newrocker",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/newrocker/METADATA.pb",
+    "ofl/newrocker/NewRocker-Regular.ttf",
+    "ofl/newrocker/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/newrocker"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "vt323",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/vt323/METADATA.pb",
+    "ofl/vt323/OFL.txt",
+    "ofl/vt323/VT323-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/vt323"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "michroma",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/michroma/METADATA.pb",
+    "ofl/michroma/Michroma-Regular.ttf",
+    "ofl/michroma/OFL.txt"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/michroma"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "sixcaps",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/sixcaps/METADATA.pb",
+    "ofl/sixcaps/OFL.txt",
+    "ofl/sixcaps/SixCaps.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/sixcaps"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "passionone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/passionone/METADATA.pb",
+    "ofl/passionone/OFL.txt",
+    "ofl/passionone/PassionOne-Black.ttf",
+    "ofl/passionone/PassionOne-Bold.ttf",
+    "ofl/passionone/PassionOne-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/passionone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "titanone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/titanone/METADATA.pb",
+    "ofl/titanone/OFL.txt",
+    "ofl/titanone/TitanOne-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/titanone"
+  },
+  {
+   "source": "github_files",
+   "asset_id": "rammettoone",
+   "repo": "google/fonts",
+   "ref": "main",
+   "files": [
+    "ofl/rammettoone/METADATA.pb",
+    "ofl/rammettoone/OFL.txt",
+    "ofl/rammettoone/RammettoOne-Regular.ttf"
+   ],
+   "kind": "font",
+   "group": "fonts",
+   "tags": [
+    "font",
+    "display",
+    "title"
+   ],
+   "license": "OFL-1.1",
+   "license_evidence": "OFL.txt shipped alongside (google/fonts ofl/)",
+   "source_url": "https://github.com/google/fonts/tree/main/ofl/rammettoone"
+  }
+ ]
+}

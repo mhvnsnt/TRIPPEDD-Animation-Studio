@@ -1,0 +1,68 @@
+# TEMPLATE: wrestler entrance (walk-on toward camera, pyro, strobes, crowd/arena music). 10 s, 2.39 scope.
+scene: entrance_walkon
+fps: 24
+duration: 10
+resolution: [1280, 720]
+engine: cycles
+samples: 12
+look: AgX - High Contrast
+render: {bounces: 3, noise_threshold: 0.1, texture_limit: '1024'}
+
+hdri: {asset: library:env/hdri/polyhaven/blue_lagoon_night/blue_lagoon_night_2k.hdr, strength: 0.05, background_strength: 0.02, rotation: 0}
+fog: {density: 0.02, color: [0.5, 0.55, 0.8]}
+
+set:
+  ground: {texture: library:env/texture/polyhaven/metal_plate_02, size: 50, uv_scale: 16, z: 0}
+  arrays:
+    - {asset: "library:env/model/polyhaven/street_lamp_02/street_lamp_02_1k.gltf", start: [-2.2, 10, 0], step: [0, -3, 0], count: 5}
+    - {asset: "library:env/model/polyhaven/street_lamp_02/street_lamp_02_1k.gltf", start: [2.2, 10, 0], step: [0, -3, 0], count: 5, rot: [0, 0, 180]}
+
+characters:
+  - name: El Toro de Oro
+    glb: box:vten-main-audit/public/models/EL_TORO_DE_ORO.glb
+    clip: ["box:oss-anim-staging/quaternius-ual-1/extracted/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb", "library:motion/itch/universal-animation-library/**/UAL1_Standard.glb"]
+    clip_name: Walk_Formal_Loop
+    in_place: true
+    height: 1.9
+    mark: [0, 9, 0]
+    facing: 0
+    path:
+      - {t: 0, pos: [0, 9, 0]}
+      - {t: 8.5, pos: [0, 1.0, 0]}
+      - {t: 10, pos: [0, 1.0, 0]}
+
+camera:
+  lens: 35
+  follow: char0
+  follow_z: 1.3
+  path:
+    - {t: 0,  pos: [0.6, 3.5, 1.2],  target: [0, 0, 0]}
+    - {t: 8.5, pos: [0.4, -3.2, 1.0], target: [0, 0, 0], lens: 28}
+    - {t: 10, pos: [0.3, -3.6, 0.9], target: [0, 0, 0], lens: 26}
+  dof: {fstop: 2.0, focus: char0:spine1}
+
+lights:
+  - {type: spot, pos: [-3, 0, 6], target: char0:spine1, power: 2000, color: [1.0, 0.8, 0.3], cone: 30, flicker: 0.5}
+  - {type: spot, pos: [3, 0, 6],  target: char0:spine1, power: 2000, color: [1.0, 0.25, 0.1], cone: 30, flicker: 0.5}
+  - {type: area, pos: [0, 12, 3], target: char0:head, power: 600, color: [0.4, 0.5, 1.0], size: 4}
+
+vfx:
+  - {type: sparks, at: [-2.2, 1.0, 0.1], start: 0.2, end: 2.0, count: 400, life: 1.2}
+  - {type: sparks, at: [2.2, 1.0, 0.1],  start: 0.2, end: 2.0, count: 400, life: 1.2}
+  - {type: light_pulse, at: [0, 1.0, 1.0], start: 0.2, power: 4000, life: 0.4}
+  - {type: smoke, at: [0, 6.0, 0.2], images: ["library:vfx/kenney/smoke-particles/PNG/White puff/whitePuff00.png", "library:vfx/kenney/smoke-particles/PNG/White puff/whitePuff08.png"], count: 10, start: 0.0, stagger: 0.8, life: 5.0, scale: [1.0, 3.0], strength: 0.08, color: [0.6, 0.6, 0.9], jitter: 2.0}
+  - {type: embers, at: [0, 4, 2.0], radius: 3.0, count: 200, start: 0, end: 10, life: 3.0, strength: 3, color: [1.0, 0.6, 0.15]}
+
+audio:
+  music: {asset: library:audio/music/oga/boss-battle-2-symphonic-metal/boss_battle_#2_metal_pack/boss_battle_#2_metal_opening.wav, gain_db: -2, fade_out: 1.0}
+  sfx:
+    - {asset: library:audio/sfx/oga/bombexplosion8bit/8bit_bomb_explosion.wav, t: 0.2, gain_db: -4}
+
+post:
+  grade: neon_night
+  grain: 6
+  vignette: true
+  letterbox: 2.39
+  fade_in: 0.3
+  fade_out: 0.8
+  lower_third: {name: EL TORO DE ORO, sub: "6'3\"  |  Guadalajara, MX", start: 6.0, end: 9.6, font: Anton, sub_font: Oswald}

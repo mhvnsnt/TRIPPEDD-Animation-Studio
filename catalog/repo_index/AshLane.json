@@ -1,0 +1,7455 @@
+{
+ "repo": "AshLane",
+ "ref": "HEAD",
+ "commit": "82d2ad9fe62bd41be38c2de07f7d2fe4271e2720",
+ "generated_at": "2026-10-08T00:29:34-0400",
+ "default_license": "PROPRIETARY-TRIPPEDD",
+ "counts_by_type": {
+  "character": 206,
+  "stage": 18,
+  "prop": 134,
+  "motion": 8
+ },
+ "lfs_patterns": [],
+ "note": "repo-original media contributed to the shared TRIPPEDD-Animation-Studio index; sha256 UNKNOWN until verified",
+ "assets": [
+  {
+   "path": ".vercel/output/static/models/cast/AARON_RUBEN.glb",
+   "type": "character",
+   "name": "AARON_RUBEN",
+   "bytes": 483820,
+   "git_blob_sha1": "35b829124150e0d1b835b157e235039053930fd3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "35b829124150e0d1b835b157e235039053930fd3"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/BANNON_muscular_skinned.glb",
+   "type": "character",
+   "name": "BANNON_muscular_skinned",
+   "bytes": 519636,
+   "git_blob_sha1": "bbee352a316064d555e4426973f1d9a625ebbcdf",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bbee352a316064d555e4426973f1d9a625ebbcdf"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/BRUTUS.glb",
+   "type": "character",
+   "name": "BRUTUS",
+   "bytes": 625560,
+   "git_blob_sha1": "e02decd7f9c581a698648257d5bfda08831b5cd5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e02decd7f9c581a698648257d5bfda08831b5cd5"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/CAIN_ELIAS_gear.glb",
+   "type": "character",
+   "name": "CAIN_ELIAS_gear",
+   "bytes": 558992,
+   "git_blob_sha1": "3b3c650a5f08cb13007be2a8c65613877d6756d3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3b3c650a5f08cb13007be2a8c65613877d6756d3"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/CAIN_ELIAS_snakeskin.glb",
+   "type": "character",
+   "name": "CAIN_ELIAS_snakeskin",
+   "bytes": 678260,
+   "git_blob_sha1": "fa691395dd80a88201a749f1130683b8fb6930b1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fa691395dd80a88201a749f1130683b8fb6930b1"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/CIPHER_rigged.glb",
+   "type": "character",
+   "name": "CIPHER_rigged",
+   "bytes": 512472,
+   "git_blob_sha1": "858953a2b9e9c2b46cd72096b1b85aa531158387",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "858953a2b9e9c2b46cd72096b1b85aa531158387"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/CODY_gear_skinned.glb",
+   "type": "character",
+   "name": "CODY_gear_skinned",
+   "bytes": 381428,
+   "git_blob_sha1": "36ebf67d962de0c00dacf5f958c8f1f77ed335c5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "36ebf67d962de0c00dacf5f958c8f1f77ed335c5"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/CODY_sober.glb",
+   "type": "character",
+   "name": "CODY_sober",
+   "bytes": 561388,
+   "git_blob_sha1": "ba9165fc14a9c980a4a08bdc4ff4761ee14ea6b2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ba9165fc14a9c980a4a08bdc4ff4761ee14ea6b2"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/CODY_stressed.glb",
+   "type": "character",
+   "name": "CODY_stressed",
+   "bytes": 546528,
+   "git_blob_sha1": "846856e87048309ee7fb59b8850a238e04bec6ce",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "846856e87048309ee7fb59b8850a238e04bec6ce"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/ECHO.glb",
+   "type": "character",
+   "name": "ECHO",
+   "bytes": 664240,
+   "git_blob_sha1": "b1af9b4509d2180df3d7b9bee7aecf99b08e8504",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b1af9b4509d2180df3d7b9bee7aecf99b08e8504"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/EDWIN_KENNEDY.glb",
+   "type": "character",
+   "name": "EDWIN_KENNEDY",
+   "bytes": 476892,
+   "git_blob_sha1": "4f06b62fcd8298043ba0cb0a3e146f3fb08eba12",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4f06b62fcd8298043ba0cb0a3e146f3fb08eba12"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/EL_TORO_DE_ORO.glb",
+   "type": "character",
+   "name": "EL_TORO_DE_ORO",
+   "bytes": 660764,
+   "git_blob_sha1": "dadbd34d4b9337fd5c06c4753198f26e9d7bfc08",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dadbd34d4b9337fd5c06c4753198f26e9d7bfc08"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/HALL_NIGHTER.glb",
+   "type": "character",
+   "name": "HALL_NIGHTER",
+   "bytes": 645920,
+   "git_blob_sha1": "1ad011d5d44fa8e81c56843b229b867b16a1b349",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1ad011d5d44fa8e81c56843b229b867b16a1b349"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/HOLLOW.glb",
+   "type": "character",
+   "name": "HOLLOW",
+   "bytes": 536692,
+   "git_blob_sha1": "e11b9cd2c1d8e970341433c8b40bcfc2c64962fc",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e11b9cd2c1d8e970341433c8b40bcfc2c64962fc"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/JAGER.glb",
+   "type": "character",
+   "name": "JAGER",
+   "bytes": 3027088,
+   "git_blob_sha1": "51fbd89d4c6c704cf4e636f3a1127892cd2caae3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "51fbd89d4c6c704cf4e636f3a1127892cd2caae3"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/KOBRA.glb",
+   "type": "character",
+   "name": "KOBRA",
+   "bytes": 588676,
+   "git_blob_sha1": "7bd5a673a6239a13e1859b10d2114f6ea8126c06",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7bd5a673a6239a13e1859b10d2114f6ea8126c06"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/MAIME_skinned.glb",
+   "type": "character",
+   "name": "MAIME_skinned",
+   "bytes": 847608,
+   "git_blob_sha1": "288f8475c9f1cd6be36fa817b83964f07b8484bb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "288f8475c9f1cd6be36fa817b83964f07b8484bb"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/MAIME_tattered_skinned.glb",
+   "type": "character",
+   "name": "MAIME_tattered_skinned",
+   "bytes": 326732,
+   "git_blob_sha1": "0d39416023471c742b71c6c3a1a23d35c29248b8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0d39416023471c742b71c6c3a1a23d35c29248b8"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/MASTER_SENSEI.glb",
+   "type": "character",
+   "name": "MASTER_SENSEI",
+   "bytes": 592608,
+   "git_blob_sha1": "fadf9a42b2045d43268f39d11745ad73484fe5c7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fadf9a42b2045d43268f39d11745ad73484fe5c7"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/NPC_FINXSSE.glb",
+   "type": "character",
+   "name": "NPC_FINXSSE",
+   "bytes": 559896,
+   "git_blob_sha1": "ffcc0f28e8a0b67f0af2b17ccc10da2492556623",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ffcc0f28e8a0b67f0af2b17ccc10da2492556623"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/ONYX_corset_skinned.glb",
+   "type": "stage",
+   "name": "ONYX_corset_skinned",
+   "bytes": 522964,
+   "git_blob_sha1": "a4a3ad505c1c29f0f0337c7a2795e4e51228aca4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "models",
+    "output",
+    "stage",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a4a3ad505c1c29f0f0337c7a2795e4e51228aca4"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/ONYX_skinned.glb",
+   "type": "character",
+   "name": "ONYX_skinned",
+   "bytes": 573220,
+   "git_blob_sha1": "dfb4a94cf23c1602e973cab3272180642ff43f22",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dfb4a94cf23c1602e973cab3272180642ff43f22"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/ONYX_straightjacket.glb",
+   "type": "character",
+   "name": "ONYX_straightjacket",
+   "bytes": 634796,
+   "git_blob_sha1": "b52aa7ec360cb2bd17aedec9205cc4ebc3f75e18",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b52aa7ec360cb2bd17aedec9205cc4ebc3f75e18"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/ONYX_street.glb",
+   "type": "character",
+   "name": "ONYX_street",
+   "bytes": 657372,
+   "git_blob_sha1": "b16a621bc5b23d985cd2f78b91bc429903648712",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b16a621bc5b23d985cd2f78b91bc429903648712"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/PABLO.glb",
+   "type": "character",
+   "name": "PABLO",
+   "bytes": 671872,
+   "git_blob_sha1": "d758f65574b2ed78ccd6a72400c80cdf613e23a0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d758f65574b2ed78ccd6a72400c80cdf613e23a0"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/SOMBRA_NEGRA_rigged.glb",
+   "type": "character",
+   "name": "SOMBRA_NEGRA_rigged",
+   "bytes": 25010988,
+   "git_blob_sha1": "eff89dac2d42174231d80744572fe0a7f32973a8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "eff89dac2d42174231d80744572fe0a7f32973a8"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/STAN_COMBS_gear.glb",
+   "type": "character",
+   "name": "STAN_COMBS_gear",
+   "bytes": 488448,
+   "git_blob_sha1": "207236a2db3035a04b0a89a8d9425f9f35614f62",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "207236a2db3035a04b0a89a8d9425f9f35614f62"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/STATIC.glb",
+   "type": "character",
+   "name": "STATIC",
+   "bytes": 626396,
+   "git_blob_sha1": "08b339d04276c8f4b6a746145327a226baaf521f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "08b339d04276c8f4b6a746145327a226baaf521f"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/STICKUP.glb",
+   "type": "character",
+   "name": "STICKUP",
+   "bytes": 497092,
+   "git_blob_sha1": "5b821cb7b242c433955041eaa674bf66ec19a8b3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5b821cb7b242c433955041eaa674bf66ec19a8b3"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/TARZANIAN_DEVIL_skinned.glb",
+   "type": "character",
+   "name": "TARZANIAN_DEVIL_skinned",
+   "bytes": 776940,
+   "git_blob_sha1": "d6107aded181085c3e7747d8258023458e3366c2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d6107aded181085c3e7747d8258023458e3366c2"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/TITAN.glb",
+   "type": "character",
+   "name": "TITAN",
+   "bytes": 602712,
+   "git_blob_sha1": "d6064b31edcb2a5b0dd305041b2dd57563bb3183",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d6064b31edcb2a5b0dd305041b2dd57563bb3183"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/TITAN_unmasked.glb",
+   "type": "character",
+   "name": "TITAN_unmasked",
+   "bytes": 582588,
+   "git_blob_sha1": "10e4a9046b7e0ca2874aeda5caa2fe5bc2e79631",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "10e4a9046b7e0ca2874aeda5caa2fe5bc2e79631"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/TRIPLE_XXX.glb",
+   "type": "character",
+   "name": "TRIPLE_XXX",
+   "bytes": 526004,
+   "git_blob_sha1": "26048a465b807707d7f85ccce9f6639399e2f8ae",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "26048a465b807707d7f85ccce9f6639399e2f8ae"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/TYNESHIA.glb",
+   "type": "character",
+   "name": "TYNESHIA",
+   "bytes": 696852,
+   "git_blob_sha1": "28a5236dc06b36366e4d64bc18faa625d7a4fe44",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "28a5236dc06b36366e4d64bc18faa625d7a4fe44"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/TYNESHIA_street.glb",
+   "type": "character",
+   "name": "TYNESHIA_street",
+   "bytes": 620032,
+   "git_blob_sha1": "291fba0e91c2577c5c3a1c12b27be8a4eff4ec14",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "291fba0e91c2577c5c3a1c12b27be8a4eff4ec14"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/VIPER.glb",
+   "type": "character",
+   "name": "VIPER",
+   "bytes": 564960,
+   "git_blob_sha1": "e1017011b5bfd338e2e0569797b9a2d3567c39b7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e1017011b5bfd338e2e0569797b9a2d3567c39b7"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/WRECK_PATTERSON.glb",
+   "type": "character",
+   "name": "WRECK_PATTERSON",
+   "bytes": 537932,
+   "git_blob_sha1": "f732452c7ca086a07d989abe65dfefa749d17867",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f732452c7ca086a07d989abe65dfefa749d17867"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Eyebrows_Female.glb",
+   "type": "character",
+   "name": "Eyebrows_Female",
+   "bytes": 118584,
+   "git_blob_sha1": "18634fa4d3b4d63ccea91ce69b4ebfe4defaae78",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "18634fa4d3b4d63ccea91ce69b4ebfe4defaae78"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Eyebrows_Regular.glb",
+   "type": "character",
+   "name": "Eyebrows_Regular",
+   "bytes": 60148,
+   "git_blob_sha1": "c7a5fc0b25dd718bb9f2ba6be24acc743abf5db8",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c7a5fc0b25dd718bb9f2ba6be24acc743abf5db8"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Hair_Beard.glb",
+   "type": "character",
+   "name": "Hair_Beard",
+   "bytes": 57844,
+   "git_blob_sha1": "559a5c54bc6bb46ac7d9d27fa8e4ab4ea9e480f8",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "559a5c54bc6bb46ac7d9d27fa8e4ab4ea9e480f8"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Hair_Buns.glb",
+   "type": "character",
+   "name": "Hair_Buns",
+   "bytes": 222988,
+   "git_blob_sha1": "66f0bd6f4617b4ec16a1ff46177237de61727f95",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "66f0bd6f4617b4ec16a1ff46177237de61727f95"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Hair_Buzzed.glb",
+   "type": "character",
+   "name": "Hair_Buzzed",
+   "bytes": 49860,
+   "git_blob_sha1": "7db426477902486f92d8be975852964993b4922b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7db426477902486f92d8be975852964993b4922b"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Hair_BuzzedFemale.glb",
+   "type": "character",
+   "name": "Hair_BuzzedFemale",
+   "bytes": 50412,
+   "git_blob_sha1": "64cd91a44081364f4194be32f5cf705adcba46aa",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "64cd91a44081364f4194be32f5cf705adcba46aa"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Hair_Long.glb",
+   "type": "character",
+   "name": "Hair_Long",
+   "bytes": 198832,
+   "git_blob_sha1": "4499ffb5b21864e3e37d4aae44e81326d2760f8c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4499ffb5b21864e3e37d4aae44e81326d2760f8c"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Hair_SimpleParted.glb",
+   "type": "character",
+   "name": "Hair_SimpleParted",
+   "bytes": 67820,
+   "git_blob_sha1": "bffb61fed250b6b372441f440200e9a0c2e04ee5",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bffb61fed250b6b372441f440200e9a0c2e04ee5"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Superhero_Female_FullBody.glb",
+   "type": "character",
+   "name": "Superhero_Female_FullBody",
+   "bytes": 16041520,
+   "git_blob_sha1": "dc453772f8e23703ecf60545bc4fac5bccd194e4",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dc453772f8e23703ecf60545bc4fac5bccd194e4"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/cast/quaternius/Superhero_Male_FullBody.glb",
+   "type": "character",
+   "name": "Superhero_Male_FullBody",
+   "bytes": 15479692,
+   "git_blob_sha1": "921a55e976e1c720b2d538c1be4976a1f663d134",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "output",
+    "quaternius",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "921a55e976e1c720b2d538c1be4976a1f663d134"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Sign_NoParking.glb",
+   "type": "character",
+   "name": "Sign_NoParking",
+   "bytes": 17892,
+   "git_blob_sha1": "6aa4bf6be40f71f802d5cb81ccfc69abc22bfc79",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6aa4bf6be40f71f802d5cb81ccfc69abc22bfc79"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Sign_Stop.glb",
+   "type": "character",
+   "name": "Sign_Stop",
+   "bytes": 21668,
+   "git_blob_sha1": "99ec76214a29c359189fcbfb1d8e8f7a454a6289",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "99ec76214a29c359189fcbfb1d8e8f7a454a6289"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Sign_Triangle.glb",
+   "type": "character",
+   "name": "Sign_Triangle",
+   "bytes": 6864,
+   "git_blob_sha1": "937e285499b01e5daadafd1c3621fde10ca34edf",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "937e285499b01e5daadafd1c3621fde10ca34edf"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_3Way.glb",
+   "type": "character",
+   "name": "Street_3Way",
+   "bytes": 35824,
+   "git_blob_sha1": "4712f6e07a1484e3ed0b0d121cdbee1e1d879d71",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4712f6e07a1484e3ed0b0d121cdbee1e1d879d71"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_3Way_2.glb",
+   "type": "character",
+   "name": "Street_3Way_2",
+   "bytes": 12680,
+   "git_blob_sha1": "a16c23b99c33297beebcbff88c33ef2f8dc4bd84",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a16c23b99c33297beebcbff88c33ef2f8dc4bd84"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_4Way.glb",
+   "type": "character",
+   "name": "Street_4Way",
+   "bytes": 46480,
+   "git_blob_sha1": "b6889e483c2e33b7d47c1c87b6a21b9ef09fe74f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b6889e483c2e33b7d47c1c87b6a21b9ef09fe74f"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_4Way_2.glb",
+   "type": "character",
+   "name": "Street_4Way_2",
+   "bytes": 14604,
+   "git_blob_sha1": "58a45b413c6abb6c7d5e051866a8daddf7347f4a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "58a45b413c6abb6c7d5e051866a8daddf7347f4a"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Bridge.glb",
+   "type": "character",
+   "name": "Street_Bridge",
+   "bytes": 53300,
+   "git_blob_sha1": "446b6ebd3552ab179a7a0a6d93987a877ecd0a25",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "446b6ebd3552ab179a7a0a6d93987a877ecd0a25"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Bridge_Ramp.glb",
+   "type": "character",
+   "name": "Street_Bridge_Ramp",
+   "bytes": 83060,
+   "git_blob_sha1": "01917e35dd0379ebb328f9866cecd1ffbbaf034b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "01917e35dd0379ebb328f9866cecd1ffbbaf034b"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Bridge_Underpass.glb",
+   "type": "character",
+   "name": "Street_Bridge_Underpass",
+   "bytes": 45876,
+   "git_blob_sha1": "47beb45af58157752bbd5ac3b348d69fa56202f0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "47beb45af58157752bbd5ac3b348d69fa56202f0"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Bridge_Water.glb",
+   "type": "character",
+   "name": "Street_Bridge_Water",
+   "bytes": 54360,
+   "git_blob_sha1": "921d11622b0be5342f438019c96a4c65098f2984",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "921d11622b0be5342f438019c96a4c65098f2984"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Bridge_WaterRamp.glb",
+   "type": "character",
+   "name": "Street_Bridge_WaterRamp",
+   "bytes": 56972,
+   "git_blob_sha1": "86ee968f1af9ebd891b84d63d55a45a47d1dab4d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "86ee968f1af9ebd891b84d63d55a45a47d1dab4d"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Curve.glb",
+   "type": "character",
+   "name": "Street_Curve",
+   "bytes": 16228,
+   "git_blob_sha1": "05b09148e2aef46ce16d1e1ed2d393dca06e42c7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "05b09148e2aef46ce16d1e1ed2d393dca06e42c7"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Deadend.glb",
+   "type": "character",
+   "name": "Street_Deadend",
+   "bytes": 17728,
+   "git_blob_sha1": "023a88925832c3b78f0b5bb09c54027939e9d49e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "023a88925832c3b78f0b5bb09c54027939e9d49e"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Elevated.glb",
+   "type": "character",
+   "name": "Street_Elevated",
+   "bytes": 21088,
+   "git_blob_sha1": "a9b142924e8c5dffd00ddfe508f55bb075bdcff3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a9b142924e8c5dffd00ddfe508f55bb075bdcff3"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Elevated_Ramp.glb",
+   "type": "character",
+   "name": "Street_Elevated_Ramp",
+   "bytes": 22800,
+   "git_blob_sha1": "a806cca280c10744fd54b081e0c42fa880c4f99b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a806cca280c10744fd54b081e0c42fa880c4f99b"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Empty.glb",
+   "type": "character",
+   "name": "Street_Empty",
+   "bytes": 2336,
+   "git_blob_sha1": "dd4cc5ea82ade6b240a60488ad6a41ed29f801d0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dd4cc5ea82ade6b240a60488ad6a41ed29f801d0"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Empty_Water.glb",
+   "type": "character",
+   "name": "Street_Empty_Water",
+   "bytes": 3876,
+   "git_blob_sha1": "9ea377f6b5bbf688fe3e24f50951d82b9c4ce632",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9ea377f6b5bbf688fe3e24f50951d82b9c4ce632"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Street_Straight.glb",
+   "type": "character",
+   "name": "Street_Straight",
+   "bytes": 19752,
+   "git_blob_sha1": "cbafa74a720219340c81c0004212e6ed569b05b2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cbafa74a720219340c81c0004212e6ed569b05b2"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Streetlight_Double.glb",
+   "type": "character",
+   "name": "Streetlight_Double",
+   "bytes": 135776,
+   "git_blob_sha1": "0cd6c7e944cfea7b53e979b4d02fe13e866f96e6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0cd6c7e944cfea7b53e979b4d02fe13e866f96e6"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Streetlight_Single.glb",
+   "type": "character",
+   "name": "Streetlight_Single",
+   "bytes": 58844,
+   "git_blob_sha1": "e4d712d8f72eb33f51351b138cee771dfde6486d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e4d712d8f72eb33f51351b138cee771dfde6486d"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Streetlight_Triple.glb",
+   "type": "character",
+   "name": "Streetlight_Triple",
+   "bytes": 152632,
+   "git_blob_sha1": "5bd011188ee1ada52ab5e348581b400df9f84b52",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5bd011188ee1ada52ab5e348581b400df9f84b52"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/Streets_all.glb",
+   "type": "character",
+   "name": "Streets_all",
+   "bytes": 603628,
+   "git_blob_sha1": "d0ee33c394e003431847914d62656486adc574cf",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d0ee33c394e003431847914d62656486adc574cf"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/TrafficLight.glb",
+   "type": "character",
+   "name": "TrafficLight",
+   "bytes": 27560,
+   "git_blob_sha1": "fa714f149bd26fee5c960af85436fa9aa78e7fd8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fa714f149bd26fee5c960af85436fa9aa78e7fd8"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/env/street/TrafficLight_2.glb",
+   "type": "character",
+   "name": "TrafficLight_2",
+   "bytes": 30056,
+   "git_blob_sha1": "21a257fa55c5122394922787ef43efbfd1739246",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "output",
+    "static",
+    "street",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "21a257fa55c5122394922787ef43efbfd1739246"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/gen/cart.glb",
+   "type": "character",
+   "name": "cart",
+   "bytes": 393412,
+   "git_blob_sha1": "3f8f47e3b187b9527e4effda1c8130a6fbe02eb0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "gen",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3f8f47e3b187b9527e4effda1c8130a6fbe02eb0"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/humanoid/Soldier_Female.glb",
+   "type": "character",
+   "name": "Soldier_Female",
+   "bytes": 1796096,
+   "git_blob_sha1": "7aa8536dc4f4298e90bdaa8a41f6087383083bcd",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7aa8536dc4f4298e90bdaa8a41f6087383083bcd"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/humanoid/Soldier_Male.glb",
+   "type": "character",
+   "name": "Soldier_Male",
+   "bytes": 1587008,
+   "git_blob_sha1": "96782d74bdd2bd2e8aa8372c17dbd58e91b5a99d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "96782d74bdd2bd2e8aa8372c17dbd58e91b5a99d"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/humanoid/Zombie_Female.glb",
+   "type": "character",
+   "name": "Zombie_Female",
+   "bytes": 1986996,
+   "git_blob_sha1": "80cbabf62701744c8bd7a4bab2b7ebbc3530520f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "80cbabf62701744c8bd7a4bab2b7ebbc3530520f"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/humanoid/Zombie_Male.glb",
+   "type": "character",
+   "name": "Zombie_Male",
+   "bytes": 1691836,
+   "git_blob_sha1": "d7aa2a862427500d890ec5e42ec68eefaf51b4f6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d7aa2a862427500d890ec5e42ec68eefaf51b4f6"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/humanoid/drifter.glb",
+   "type": "character",
+   "name": "drifter",
+   "bytes": 6671104,
+   "git_blob_sha1": "8ce67624ba3bb4d2ca20a4ac188fe38ceaaab97e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8ce67624ba3bb4d2ca20a4ac188fe38ceaaab97e"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/humanoid/mannequin.glb",
+   "type": "character",
+   "name": "mannequin",
+   "bytes": 466432,
+   "git_blob_sha1": "39ee377b7e9e8a40b61b1c39b7342f0af0666740",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "39ee377b7e9e8a40b61b1c39b7342f0af0666740"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/Barbarian.glb",
+   "type": "character",
+   "name": "Barbarian",
+   "bytes": 3613268,
+   "git_blob_sha1": "66d312ab6dc02b35fb648e7585bfdddb4e02eeef",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "66d312ab6dc02b35fb648e7585bfdddb4e02eeef"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/Knight.glb",
+   "type": "character",
+   "name": "Knight",
+   "bytes": 3659532,
+   "git_blob_sha1": "717b56ca2b5ff5392679774725201ba03a3eefab",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "717b56ca2b5ff5392679774725201ba03a3eefab"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/Mage.glb",
+   "type": "character",
+   "name": "Mage",
+   "bytes": 3589240,
+   "git_blob_sha1": "c89f19f6e707f6e07e4632a08876bd6d0172b082",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c89f19f6e707f6e07e4632a08876bd6d0172b082"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/Rogue.glb",
+   "type": "character",
+   "name": "Rogue",
+   "bytes": 3616284,
+   "git_blob_sha1": "c8827661105eef7b2bfbef3bc676d41a47625733",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c8827661105eef7b2bfbef3bc676d41a47625733"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/Rogue_Hooded.glb",
+   "type": "character",
+   "name": "Rogue_Hooded",
+   "bytes": 3597652,
+   "git_blob_sha1": "5d2b1403240d5f9ffff12e02c007572038eca2a8",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5d2b1403240d5f9ffff12e02c007572038eca2a8"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/Skeleton_Mage.glb",
+   "type": "character",
+   "name": "Skeleton_Mage",
+   "bytes": 4761048,
+   "git_blob_sha1": "5f85aea26b4f33b88080d6eb57d25d1ae5d84d14",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5f85aea26b4f33b88080d6eb57d25d1ae5d84d14"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/Skeleton_Minion.glb",
+   "type": "character",
+   "name": "Skeleton_Minion",
+   "bytes": 4814296,
+   "git_blob_sha1": "3b7e7ee4f1c8dd6dd99ddad27824ef1dc52ff12d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3b7e7ee4f1c8dd6dd99ddad27824ef1dc52ff12d"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/Skeleton_Rogue.glb",
+   "type": "character",
+   "name": "Skeleton_Rogue",
+   "bytes": 4827024,
+   "git_blob_sha1": "182403932e4d4e00aa4182f2ac882ac27326dd19",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "182403932e4d4e00aa4182f2ac882ac27326dd19"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/Skeleton_Warrior.glb",
+   "type": "character",
+   "name": "Skeleton_Warrior",
+   "bytes": 4863620,
+   "git_blob_sha1": "769e85c9e4cee8d1bd0952ddb3e9d26293144581",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "769e85c9e4cee8d1bd0952ddb3e9d26293144581"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/banner_patternA_red.gltf.glb",
+   "type": "prop",
+   "name": "banner_patternA_red.gltf",
+   "bytes": 25164,
+   "git_blob_sha1": "e7185427cdfadf0c560b162bd5147acba99d8174",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e7185427cdfadf0c560b162bd5147acba99d8174"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/banner_red.gltf.glb",
+   "type": "prop",
+   "name": "banner_red.gltf",
+   "bytes": 24216,
+   "git_blob_sha1": "aa438c0140ed09f613e3334264d0df58e83f0575",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "aa438c0140ed09f613e3334264d0df58e83f0575"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/barrel_large.gltf.glb",
+   "type": "prop",
+   "name": "barrel_large.gltf",
+   "bytes": 44292,
+   "git_blob_sha1": "7a88d9bcca79d21b2033a1681b71577fe06e8717",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7a88d9bcca79d21b2033a1681b71577fe06e8717"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/barrel_small.gltf.glb",
+   "type": "prop",
+   "name": "barrel_small.gltf",
+   "bytes": 32060,
+   "git_blob_sha1": "327119c21a6e5c13ee7ffa0d02f408c0a09281fe",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "327119c21a6e5c13ee7ffa0d02f408c0a09281fe"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/barrel_small_stack.gltf.glb",
+   "type": "prop",
+   "name": "barrel_small_stack.gltf",
+   "bytes": 98092,
+   "git_blob_sha1": "8e34afa28ef8a9a3b8124e1c8bf961b61eb093e9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8e34afa28ef8a9a3b8124e1c8bf961b61eb093e9"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/barrier.gltf.glb",
+   "type": "prop",
+   "name": "barrier.gltf",
+   "bytes": 23292,
+   "git_blob_sha1": "94b189369d0685e9e054eaed18c2bd5dd5be4bb6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "94b189369d0685e9e054eaed18c2bd5dd5be4bb6"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/box_large.gltf.glb",
+   "type": "prop",
+   "name": "box_large.gltf",
+   "bytes": 28740,
+   "git_blob_sha1": "ba2666dcffae6e59f6c36e592d84f0732f369b07",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ba2666dcffae6e59f6c36e592d84f0732f369b07"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/box_small.gltf.glb",
+   "type": "prop",
+   "name": "box_small.gltf",
+   "bytes": 28692,
+   "git_blob_sha1": "afe14e93cf5f5068e270184116eb6eab2ec4d7eb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "afe14e93cf5f5068e270184116eb6eab2ec4d7eb"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/column.gltf.glb",
+   "type": "prop",
+   "name": "column.gltf",
+   "bytes": 20260,
+   "git_blob_sha1": "a4b5779f50f006cb49524742d489b49ae2249c66",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a4b5779f50f006cb49524742d489b49ae2249c66"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/floor_tile_large.gltf.glb",
+   "type": "prop",
+   "name": "floor_tile_large.gltf",
+   "bytes": 28100,
+   "git_blob_sha1": "953468a2f75ae10a673f7f064ccea4b088628f53",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "953468a2f75ae10a673f7f064ccea4b088628f53"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/floor_tile_small.gltf.glb",
+   "type": "prop",
+   "name": "floor_tile_small.gltf",
+   "bytes": 20740,
+   "git_blob_sha1": "18fd07c66d68c040f3f24f0095fc63334307d865",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "18fd07c66d68c040f3f24f0095fc63334307d865"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/pillar.gltf.glb",
+   "type": "prop",
+   "name": "pillar.gltf",
+   "bytes": 25552,
+   "git_blob_sha1": "3b228d747c4ef1f9552743880906fc647dabcec3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3b228d747c4ef1f9552743880906fc647dabcec3"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/stairs.gltf.glb",
+   "type": "prop",
+   "name": "stairs.gltf",
+   "bytes": 43368,
+   "git_blob_sha1": "e780d3d62d3fb62055ded1f0c7aaf0e917f60e32",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e780d3d62d3fb62055ded1f0c7aaf0e917f60e32"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/stairs_wood.gltf.glb",
+   "type": "prop",
+   "name": "stairs_wood.gltf",
+   "bytes": 34632,
+   "git_blob_sha1": "1852cd6ec6994479d0a3f25090943c51ab35297c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1852cd6ec6994479d0a3f25090943c51ab35297c"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/stool.gltf.glb",
+   "type": "prop",
+   "name": "stool.gltf",
+   "bytes": 28528,
+   "git_blob_sha1": "cbac1e0ebbafad7dbc9761fbbeedc3cef801eb3e",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cbac1e0ebbafad7dbc9761fbbeedc3cef801eb3e"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/table_medium.gltf.glb",
+   "type": "prop",
+   "name": "table_medium.gltf",
+   "bytes": 33832,
+   "git_blob_sha1": "eee20e6273e9fd1ecb4111bd74b5b298fc8bb12d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "eee20e6273e9fd1ecb4111bd74b5b298fc8bb12d"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/table_small.gltf.glb",
+   "type": "prop",
+   "name": "table_small.gltf",
+   "bytes": 29908,
+   "git_blob_sha1": "f17e5b25518f59ce298c3a0ae43a77fd2d90da19",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f17e5b25518f59ce298c3a0ae43a77fd2d90da19"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/torch.gltf.glb",
+   "type": "prop",
+   "name": "torch.gltf",
+   "bytes": 29380,
+   "git_blob_sha1": "5fcf9a8ab8818adf2630e5260c50589593855da2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5fcf9a8ab8818adf2630e5260c50589593855da2"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/torch_mounted.gltf.glb",
+   "type": "prop",
+   "name": "torch_mounted.gltf",
+   "bytes": 33220,
+   "git_blob_sha1": "5c3892703d75e029192aa63b9cbfb1c1f11efa01",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5c3892703d75e029192aa63b9cbfb1c1f11efa01"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/wall.gltf.glb",
+   "type": "prop",
+   "name": "wall.gltf",
+   "bytes": 53132,
+   "git_blob_sha1": "5bb502fe4392ee9813760794b583acbfa71814a3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5bb502fe4392ee9813760794b583acbfa71814a3"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/wall_arched.gltf.glb",
+   "type": "prop",
+   "name": "wall_arched.gltf",
+   "bytes": 69124,
+   "git_blob_sha1": "d049ace889b606edb5d638b9996aeb580f095387",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d049ace889b606edb5d638b9996aeb580f095387"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/wall_corner.gltf.glb",
+   "type": "prop",
+   "name": "wall_corner.gltf",
+   "bytes": 49212,
+   "git_blob_sha1": "e594aa8ebfedf0bb92ebc5d1603cd4a18ef3f637",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e594aa8ebfedf0bb92ebc5d1603cd4a18ef3f637"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kaykit/props/wall_gated.gltf.glb",
+   "type": "prop",
+   "name": "wall_gated.gltf",
+   "bytes": 46364,
+   "git_blob_sha1": "9213fa89f7e78d86271d159d8f5a0e1db0d0c86c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "kaykit",
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9213fa89f7e78d86271d159d8f5a0e1db0d0c86c"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/arms/weapon-spear.glb",
+   "type": "prop",
+   "name": "weapon-spear",
+   "bytes": 7168,
+   "git_blob_sha1": "9a4b4c18acc21174f7064267d2b7098786d5ca51",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "arms",
+    "kenney",
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9a4b4c18acc21174f7064267d2b7098786d5ca51"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/arms/weapon-sword.glb",
+   "type": "prop",
+   "name": "weapon-sword",
+   "bytes": 9360,
+   "git_blob_sha1": "0825a24fec6ab815d4225bccbdaab15c1d792f55",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "arms",
+    "kenney",
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0825a24fec6ab815d4225bccbdaab15c1d792f55"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/building-a.glb",
+   "type": "character",
+   "name": "building-a",
+   "bytes": 108936,
+   "git_blob_sha1": "0b56b4920f87b81168d5cd0ff98f90a04325d5e7",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0b56b4920f87b81168d5cd0ff98f90a04325d5e7"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/building-skyscraper-a.glb",
+   "type": "character",
+   "name": "building-skyscraper-a",
+   "bytes": 111336,
+   "git_blob_sha1": "449484194633ce36e17d478f831dba88ac4049c3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "449484194633ce36e17d478f831dba88ac4049c3"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/low-detail-building-a.glb",
+   "type": "character",
+   "name": "low-detail-building-a",
+   "bytes": 14340,
+   "git_blob_sha1": "b1c9e7b6c8d164b23d371fd170fc2abfadaa55ed",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b1c9e7b6c8d164b23d371fd170fc2abfadaa55ed"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/low-detail-building-b.glb",
+   "type": "character",
+   "name": "low-detail-building-b",
+   "bytes": 16336,
+   "git_blob_sha1": "32f18ea9736c9fc41e3bc41823cdf7233028c587",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "32f18ea9736c9fc41e3bc41823cdf7233028c587"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/low-detail-building-c.glb",
+   "type": "character",
+   "name": "low-detail-building-c",
+   "bytes": 12284,
+   "git_blob_sha1": "3baf97c7b649168bb2146066a0890bb890e91278",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3baf97c7b649168bb2146066a0890bb890e91278"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/low-detail-building-wide-a.glb",
+   "type": "character",
+   "name": "low-detail-building-wide-a",
+   "bytes": 12736,
+   "git_blob_sha1": "ac1c9f20b980498ff1ff5689ca8b515e6850b110",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ac1c9f20b980498ff1ff5689ca8b515e6850b110"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/nature/fence_simple.glb",
+   "type": "character",
+   "name": "fence_simple",
+   "bytes": 5712,
+   "git_blob_sha1": "9b4839f428b9f5b8d9efd201232eae3753ed2874",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9b4839f428b9f5b8d9efd201232eae3753ed2874"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/nature/flower_redA.glb",
+   "type": "character",
+   "name": "flower_redA",
+   "bytes": 7104,
+   "git_blob_sha1": "00e9c0627d4de09ec51cfd341fe688e0c85ee1ff",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "00e9c0627d4de09ec51cfd341fe688e0c85ee1ff"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/nature/grass.glb",
+   "type": "character",
+   "name": "grass",
+   "bytes": 11496,
+   "git_blob_sha1": "d05a177e9eac864c1f3331b45ce49ab9d30544e0",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d05a177e9eac864c1f3331b45ce49ab9d30544e0"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/nature/grass_large.glb",
+   "type": "character",
+   "name": "grass_large",
+   "bytes": 18504,
+   "git_blob_sha1": "c7c7557cea4e5877f03ccba676c5340d9bde6ced",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c7c7557cea4e5877f03ccba676c5340d9bde6ced"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/nature/plant_bush.glb",
+   "type": "character",
+   "name": "plant_bush",
+   "bytes": 4396,
+   "git_blob_sha1": "185be95ecccc59f8edc874587508c44b6a39431b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "185be95ecccc59f8edc874587508c44b6a39431b"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/nature/rock_largeA.glb",
+   "type": "character",
+   "name": "rock_largeA",
+   "bytes": 7552,
+   "git_blob_sha1": "40e1365a43b706bd78c2658b48b189c9a35f8923",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "40e1365a43b706bd78c2658b48b189c9a35f8923"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/nature/tree_default.glb",
+   "type": "character",
+   "name": "tree_default",
+   "bytes": 9428,
+   "git_blob_sha1": "13247443438a210c252d3324c511aba3cb3b392a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "13247443438a210c252d3324c511aba3cb3b392a"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/nature/tree_oak.glb",
+   "type": "character",
+   "name": "tree_oak",
+   "bytes": 14644,
+   "git_blob_sha1": "b136723ada4b5574b71f727120ab21fa579bf2fb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b136723ada4b5574b71f727120ab21fa579bf2fb"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/pets/animal-cat.glb",
+   "type": "character",
+   "name": "animal-cat",
+   "bytes": 165164,
+   "git_blob_sha1": "91f9b1bccbe0aa4c4c563b298def62b4f8054dcc",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "output",
+    "pets",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "91f9b1bccbe0aa4c4c563b298def62b4f8054dcc"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/kenney/pets/animal-dog.glb",
+   "type": "character",
+   "name": "animal-dog",
+   "bytes": 119544,
+   "git_blob_sha1": "61d4728b475498f38fd6232f7ff8d43f78c2934b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "output",
+    "pets",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "61d4728b475498f38fd6232f7ff8d43f78c2934b"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/BedDouble.glb",
+   "type": "prop",
+   "name": "BedDouble",
+   "bytes": 258208,
+   "git_blob_sha1": "90fce17d96a92a3dfd63f5b5a8d539e2eb93be0d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "90fce17d96a92a3dfd63f5b5a8d539e2eb93be0d"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/BedTwin.glb",
+   "type": "prop",
+   "name": "BedTwin",
+   "bytes": 204632,
+   "git_blob_sha1": "4dac2f983628f52a28070d47636090f5f797d5e7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4dac2f983628f52a28070d47636090f5f797d5e7"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Bookcase.glb",
+   "type": "prop",
+   "name": "Bookcase",
+   "bytes": 160856,
+   "git_blob_sha1": "9dc4faa333e4fdc7c46cf50a192dabd45979b3f5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9dc4faa333e4fdc7c46cf50a192dabd45979b3f5"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Bookcase_Books.glb",
+   "type": "prop",
+   "name": "Bookcase_Books",
+   "bytes": 589464,
+   "git_blob_sha1": "f77d70e7f791af60215f850399b6d8c43e642e9e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f77d70e7f791af60215f850399b6d8c43e642e9e"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Chair.glb",
+   "type": "prop",
+   "name": "Chair",
+   "bytes": 42052,
+   "git_blob_sha1": "89e1a5849b484eed37e5f6aa3186b0c247078bab",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "89e1a5849b484eed37e5f6aa3186b0c247078bab"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Closet.glb",
+   "type": "stage",
+   "name": "Closet",
+   "bytes": 162868,
+   "git_blob_sha1": "f9b89f6461457504394081b334ef0d4c1e34fc63",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "props",
+    "stage",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f9b89f6461457504394081b334ef0d4c1e34fc63"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Desk.glb",
+   "type": "prop",
+   "name": "Desk",
+   "bytes": 135916,
+   "git_blob_sha1": "6c4e8d7143d4c261c367dac431ec22a1faa4e2fe",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6c4e8d7143d4c261c367dac431ec22a1faa4e2fe"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Door1.glb",
+   "type": "prop",
+   "name": "Door1",
+   "bytes": 101576,
+   "git_blob_sha1": "efcffa221527c36f5c020ba7ac9390fa1635446e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "efcffa221527c36f5c020ba7ac9390fa1635446e"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Door2.glb",
+   "type": "prop",
+   "name": "Door2",
+   "bytes": 55192,
+   "git_blob_sha1": "71536259b02f02335b335c6a84a003d541f86359",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "71536259b02f02335b335c6a84a003d541f86359"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Door3.glb",
+   "type": "prop",
+   "name": "Door3",
+   "bytes": 46136,
+   "git_blob_sha1": "bd35bd65910a264f14baf3f3c3477a0eddc2d0a8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bd35bd65910a264f14baf3f3c3477a0eddc2d0a8"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/NightStand.glb",
+   "type": "prop",
+   "name": "NightStand",
+   "bytes": 107636,
+   "git_blob_sha1": "d63961fc3abd8a6215594ed06d16013f9283658d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d63961fc3abd8a6215594ed06d16013f9283658d"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/OfficeChair.glb",
+   "type": "prop",
+   "name": "OfficeChair",
+   "bytes": 115760,
+   "git_blob_sha1": "d2e1f1c2acb886a54a3746a4d68b5aa7eaf09f38",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d2e1f1c2acb886a54a3746a4d68b5aa7eaf09f38"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/ShortCloset.glb",
+   "type": "stage",
+   "name": "ShortCloset",
+   "bytes": 223944,
+   "git_blob_sha1": "b2035a4b41c7d0dbe51a86aed9e3c5a0516c1848",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "props",
+    "stage",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b2035a4b41c7d0dbe51a86aed9e3c5a0516c1848"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Sofa.glb",
+   "type": "prop",
+   "name": "Sofa",
+   "bytes": 129812,
+   "git_blob_sha1": "9b96288abb21f287e6be26dbf8ba988637b5d500",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9b96288abb21f287e6be26dbf8ba988637b5d500"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Sofa2.glb",
+   "type": "prop",
+   "name": "Sofa2",
+   "bytes": 200528,
+   "git_blob_sha1": "2834e47dd9b2bd198bde15182b85914b0e53c530",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2834e47dd9b2bd198bde15182b85914b0e53c530"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Sofa3.glb",
+   "type": "prop",
+   "name": "Sofa3",
+   "bytes": 210980,
+   "git_blob_sha1": "d7b6582cdfac9cb2b2509fbce3b6c7c41a4b502b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d7b6582cdfac9cb2b2509fbce3b6c7c41a4b502b"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Sofa_individual.glb",
+   "type": "prop",
+   "name": "Sofa_individual",
+   "bytes": 140544,
+   "git_blob_sha1": "3276534c44c6f06ff23007fbbc58ffa6097008ff",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3276534c44c6f06ff23007fbbc58ffa6097008ff"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Stool.glb",
+   "type": "prop",
+   "name": "Stool",
+   "bytes": 30508,
+   "git_blob_sha1": "2060c6a8d8eeb599147bb56c7e1f8aa96c09f5b7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2060c6a8d8eeb599147bb56c7e1f8aa96c09f5b7"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Table.glb",
+   "type": "prop",
+   "name": "Table",
+   "bytes": 52156,
+   "git_blob_sha1": "a6e758ad0b784e9d36a43b5fadf6f271b02c47ea",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a6e758ad0b784e9d36a43b5fadf6f271b02c47ea"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/props/Table2.glb",
+   "type": "prop",
+   "name": "Table2",
+   "bytes": 73616,
+   "git_blob_sha1": "3634233b1cf7e0051b9e993ca70f7d05486cf258",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "props",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3634233b1cf7e0051b9e993ca70f7d05486cf258"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Arrow.glb",
+   "type": "prop",
+   "name": "Arrow",
+   "bytes": 16828,
+   "git_blob_sha1": "36cd59c5908a6b0ff890fddc967a3dc38c96ec29",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "36cd59c5908a6b0ff890fddc967a3dc38c96ec29"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Axe.glb",
+   "type": "prop",
+   "name": "Axe",
+   "bytes": 63764,
+   "git_blob_sha1": "f3e800ffba303f8f57f0f2511e1aa4026c34558a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f3e800ffba303f8f57f0f2511e1aa4026c34558a"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Axe_Double.glb",
+   "type": "prop",
+   "name": "Axe_Double",
+   "bytes": 101596,
+   "git_blob_sha1": "ca5c95baa599e2ff59c1b2ade231571d6536a05f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ca5c95baa599e2ff59c1b2ade231571d6536a05f"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Axe_Small.glb",
+   "type": "prop",
+   "name": "Axe_Small",
+   "bytes": 54740,
+   "git_blob_sha1": "da2ae71651f7a21828b76d63e000c0455ca7e679",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "da2ae71651f7a21828b76d63e000c0455ca7e679"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Bow_Evil.glb",
+   "type": "prop",
+   "name": "Bow_Evil",
+   "bytes": 44556,
+   "git_blob_sha1": "625b6932b09ed1ad1c6395474c92a5bcef023538",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "625b6932b09ed1ad1c6395474c92a5bcef023538"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Bow_Golden.glb",
+   "type": "prop",
+   "name": "Bow_Golden",
+   "bytes": 45448,
+   "git_blob_sha1": "5a1f9dea8ee895006ef4e2493c09bdeb3cd0c61a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5a1f9dea8ee895006ef4e2493c09bdeb3cd0c61a"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Bow_Wooden.glb",
+   "type": "prop",
+   "name": "Bow_Wooden",
+   "bytes": 42668,
+   "git_blob_sha1": "ed8ba33364cdd631dc3b615c033867ccc144d5be",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ed8ba33364cdd631dc3b615c033867ccc144d5be"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Bow_Wooden2.glb",
+   "type": "prop",
+   "name": "Bow_Wooden2",
+   "bytes": 39308,
+   "git_blob_sha1": "0a8bc695eeb35fb10754b24d3b529cc48a3ffc35",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0a8bc695eeb35fb10754b24d3b529cc48a3ffc35"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Claymore.glb",
+   "type": "prop",
+   "name": "Claymore",
+   "bytes": 54980,
+   "git_blob_sha1": "7e2bc34db535a5983012c09930a1ffd3b1cce720",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7e2bc34db535a5983012c09930a1ffd3b1cce720"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Dagger.glb",
+   "type": "prop",
+   "name": "Dagger",
+   "bytes": 43740,
+   "git_blob_sha1": "2d2f3ff09a4c97879384f81ce03bd83ac068ed7c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2d2f3ff09a4c97879384f81ce03bd83ac068ed7c"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Dagger_2.glb",
+   "type": "prop",
+   "name": "Dagger_2",
+   "bytes": 40368,
+   "git_blob_sha1": "bfa7f2fed8e3d3be18d7a5d6b7342a7fd3db2af1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bfa7f2fed8e3d3be18d7a5d6b7342a7fd3db2af1"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Hammer_Double.glb",
+   "type": "prop",
+   "name": "Hammer_Double",
+   "bytes": 105748,
+   "git_blob_sha1": "7b3f80d837776c7fd33fa99c6dec6229afc67f74",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7b3f80d837776c7fd33fa99c6dec6229afc67f74"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Hammer_Small.glb",
+   "type": "prop",
+   "name": "Hammer_Small",
+   "bytes": 82540,
+   "git_blob_sha1": "9b6d6ebc4b9b98fc70c48c81c1478614d1e98c0a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9b6d6ebc4b9b98fc70c48c81c1478614d1e98c0a"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Scythe.glb",
+   "type": "prop",
+   "name": "Scythe",
+   "bytes": 75252,
+   "git_blob_sha1": "be496056bbaaf22576ef77121bcd1402d8d8baa5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "be496056bbaaf22576ef77121bcd1402d8d8baa5"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Shield_Celtic_Golden.glb",
+   "type": "prop",
+   "name": "Shield_Celtic_Golden",
+   "bytes": 47584,
+   "git_blob_sha1": "e8f8bb1e1103bff4377bb2032f6e68f69176d3d2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e8f8bb1e1103bff4377bb2032f6e68f69176d3d2"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Shield_Heater.glb",
+   "type": "prop",
+   "name": "Shield_Heater",
+   "bytes": 97820,
+   "git_blob_sha1": "da6627ef6a41898013b944f330a30f413eb8985a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "da6627ef6a41898013b944f330a30f413eb8985a"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Shield_Heater_2.glb",
+   "type": "prop",
+   "name": "Shield_Heater_2",
+   "bytes": 63424,
+   "git_blob_sha1": "3a46607aa4d38044cfb453ebc7d26bb01df3a65c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3a46607aa4d38044cfb453ebc7d26bb01df3a65c"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Shield_Round.glb",
+   "type": "prop",
+   "name": "Shield_Round",
+   "bytes": 60448,
+   "git_blob_sha1": "1b2884b6a6ada7a4519d58accf9d7bc720ef5c54",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1b2884b6a6ada7a4519d58accf9d7bc720ef5c54"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Shield_Round_2.glb",
+   "type": "prop",
+   "name": "Shield_Round_2",
+   "bytes": 69492,
+   "git_blob_sha1": "178a5aa7e51d086e0f57c589982ff11e4783ef5c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "178a5aa7e51d086e0f57c589982ff11e4783ef5c"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Spear.glb",
+   "type": "prop",
+   "name": "Spear",
+   "bytes": 69892,
+   "git_blob_sha1": "32453de78544e74b4461b25482cd86b3252970ae",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "32453de78544e74b4461b25482cd86b3252970ae"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Sword.glb",
+   "type": "prop",
+   "name": "Sword",
+   "bytes": 48384,
+   "git_blob_sha1": "d79773820a686fd56c9c76eb38aeca2706adcb75",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d79773820a686fd56c9c76eb38aeca2706adcb75"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Sword_2.glb",
+   "type": "prop",
+   "name": "Sword_2",
+   "bytes": 54156,
+   "git_blob_sha1": "a291d99aff3ec173fa1ae4cca2e29607ee259aa2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a291d99aff3ec173fa1ae4cca2e29607ee259aa2"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Sword_Big.glb",
+   "type": "prop",
+   "name": "Sword_Big",
+   "bytes": 50336,
+   "git_blob_sha1": "5485c518b599d6ef0cc8dea6a02e3cadca9849d2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5485c518b599d6ef0cc8dea6a02e3cadca9849d2"
+   }
+  },
+  {
+   "path": ".vercel/output/static/models/weapons/Sword_Golden.glb",
+   "type": "prop",
+   "name": "Sword_Golden",
+   "bytes": 58220,
+   "git_blob_sha1": "283303c890ba2d081ecd9cc01cef541b541572b3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "models",
+    "output",
+    "prop",
+    "static",
+    "vercel",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "283303c890ba2d081ecd9cc01cef541b541572b3"
+   }
+  },
+  {
+   "path": ".vercel/output/static/motion/bank.json",
+   "type": "motion",
+   "name": "bank",
+   "bytes": 662551,
+   "git_blob_sha1": "fe190d31664de323228d7c2f779209729bac1849",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "motion",
+    "output",
+    "static",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fe190d31664de323228d7c2f779209729bac1849"
+   }
+  },
+  {
+   "path": ".vercel/output/static/motion/ual/AnimationLibrary_Godot_Standard.gltf",
+   "type": "motion",
+   "name": "AnimationLibrary_Godot_Standard",
+   "bytes": 2459987,
+   "git_blob_sha1": "d9e132ad1d41089f8f96488775829d220a4beb05",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": false,
+   "tags": [
+    "motion",
+    "output",
+    "static",
+    "ual",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d9e132ad1d41089f8f96488775829d220a4beb05"
+   }
+  },
+  {
+   "path": ".vercel/output/static/motion/ual/UAL1_Standard.glb",
+   "type": "motion",
+   "name": "UAL1_Standard",
+   "bytes": 7618436,
+   "git_blob_sha1": "473e59080288428d0b6da826ba19324d07b191f0",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "motion",
+    "output",
+    "static",
+    "ual",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "473e59080288428d0b6da826ba19324d07b191f0"
+   }
+  },
+  {
+   "path": ".vercel/output/static/motion/ual/UAL2_Standard.glb",
+   "type": "motion",
+   "name": "UAL2_Standard",
+   "bytes": 8091444,
+   "git_blob_sha1": "9a30163d96d890e8849a7956e2d6a61df0276049",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "motion",
+    "output",
+    "static",
+    "ual",
+    "vercel"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9a30163d96d890e8849a7956e2d6a61df0276049"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Eyebrows_Female.glb",
+   "type": "stage",
+   "name": "Eyebrows_Female",
+   "bytes": 122680,
+   "git_blob_sha1": "d344c39928f4d11f45051569daf31bfaf397ebd6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d344c39928f4d11f45051569daf31bfaf397ebd6"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Eyebrows_Regular.glb",
+   "type": "stage",
+   "name": "Eyebrows_Regular",
+   "bytes": 64244,
+   "git_blob_sha1": "b5b20b89e2ecc948a285b562a32161d1b4e955c9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b5b20b89e2ecc948a285b562a32161d1b4e955c9"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Hair_Beard.glb",
+   "type": "stage",
+   "name": "Hair_Beard",
+   "bytes": 61936,
+   "git_blob_sha1": "b695bb54464ec9c21d74bae66976f12d1da1bf53",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b695bb54464ec9c21d74bae66976f12d1da1bf53"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Hair_Buns.glb",
+   "type": "stage",
+   "name": "Hair_Buns",
+   "bytes": 227080,
+   "git_blob_sha1": "3186904f1f662cba89126637a3fc087317365865",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3186904f1f662cba89126637a3fc087317365865"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Hair_Buzzed.glb",
+   "type": "stage",
+   "name": "Hair_Buzzed",
+   "bytes": 53956,
+   "git_blob_sha1": "685329e7322be4f01b725ec37a583e4d021ad1b8",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "685329e7322be4f01b725ec37a583e4d021ad1b8"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Hair_BuzzedFemale.glb",
+   "type": "stage",
+   "name": "Hair_BuzzedFemale",
+   "bytes": 54504,
+   "git_blob_sha1": "61e84a78bc1c66fdafaeb6106835438ad1d29e17",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "61e84a78bc1c66fdafaeb6106835438ad1d29e17"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Hair_Long.glb",
+   "type": "stage",
+   "name": "Hair_Long",
+   "bytes": 202928,
+   "git_blob_sha1": "dece49aef7a2a0c5646de9186780cd8df11b9fd9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dece49aef7a2a0c5646de9186780cd8df11b9fd9"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Hair_SimpleParted.glb",
+   "type": "stage",
+   "name": "Hair_SimpleParted",
+   "bytes": 71916,
+   "git_blob_sha1": "e51d301fe567c8ef369b2634a55b6070cc4c23cb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e51d301fe567c8ef369b2634a55b6070cc4c23cb"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Superhero_Female_FullBody.glb",
+   "type": "stage",
+   "name": "Superhero_Female_FullBody",
+   "bytes": 16045620,
+   "git_blob_sha1": "67498f22e9d5de5725a87947ac60309f01a348bb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "67498f22e9d5de5725a87947ac60309f01a348bb"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/Superhero_Male_FullBody.glb",
+   "type": "stage",
+   "name": "Superhero_Male_FullBody",
+   "bytes": 15483788,
+   "git_blob_sha1": "fd67e7e63ee485ced38fb2801d4ad85173aa17b5",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fd67e7e63ee485ced38fb2801d4ad85173aa17b5"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/UAL1_Standard.glb",
+   "type": "stage",
+   "name": "UAL1_Standard",
+   "bytes": 7441024,
+   "git_blob_sha1": "70670eb48b48dee32cad2228820c51850fb1705e",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "70670eb48b48dee32cad2228820c51850fb1705e"
+   }
+  },
+  {
+   "path": "assets/characters/quaternius/UAL2_Standard.glb",
+   "type": "stage",
+   "name": "UAL2_Standard",
+   "bytes": 7914300,
+   "git_blob_sha1": "563a38e4070ecb3de3e377a82202595d5420ff30",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": false,
+   "tags": [
+    "assets",
+    "characters",
+    "quaternius",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "563a38e4070ecb3de3e377a82202595d5420ff30"
+   }
+  },
+  {
+   "path": "public/models/cast/AARON_RUBEN.glb",
+   "type": "character",
+   "name": "AARON_RUBEN",
+   "bytes": 483932,
+   "git_blob_sha1": "2c73e5d6f3e815705e8b0106eb08d401aa9e21f2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2c73e5d6f3e815705e8b0106eb08d401aa9e21f2"
+   }
+  },
+  {
+   "path": "public/models/cast/BANNON_muscular_skinned.glb",
+   "type": "character",
+   "name": "BANNON_muscular_skinned",
+   "bytes": 519752,
+   "git_blob_sha1": "1fc652cb941e0f4b4d082beb06057502ad35eb76",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1fc652cb941e0f4b4d082beb06057502ad35eb76"
+   }
+  },
+  {
+   "path": "public/models/cast/BRUTUS.glb",
+   "type": "character",
+   "name": "BRUTUS",
+   "bytes": 625676,
+   "git_blob_sha1": "e9f1626b6b4c0b721e49ade6513d29b59dd33075",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e9f1626b6b4c0b721e49ade6513d29b59dd33075"
+   }
+  },
+  {
+   "path": "public/models/cast/CAIN_ELIAS_gear.glb",
+   "type": "character",
+   "name": "CAIN_ELIAS_gear",
+   "bytes": 559108,
+   "git_blob_sha1": "4fb45160df5ac8cb61527bb438858ee9d92a3ae9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4fb45160df5ac8cb61527bb438858ee9d92a3ae9"
+   }
+  },
+  {
+   "path": "public/models/cast/CAIN_ELIAS_snakeskin.glb",
+   "type": "character",
+   "name": "CAIN_ELIAS_snakeskin",
+   "bytes": 678376,
+   "git_blob_sha1": "ee285ffbf802b8d0b447f60c470d1d2fabe49861",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ee285ffbf802b8d0b447f60c470d1d2fabe49861"
+   }
+  },
+  {
+   "path": "public/models/cast/CIPHER_rigged.glb",
+   "type": "character",
+   "name": "CIPHER_rigged",
+   "bytes": 512472,
+   "git_blob_sha1": "858953a2b9e9c2b46cd72096b1b85aa531158387",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "858953a2b9e9c2b46cd72096b1b85aa531158387"
+   }
+  },
+  {
+   "path": "public/models/cast/CODY_gear_skinned.glb",
+   "type": "character",
+   "name": "CODY_gear_skinned",
+   "bytes": 381544,
+   "git_blob_sha1": "abb194ed9eac531b2e430a381e0c90c6e2a46ea4",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "abb194ed9eac531b2e430a381e0c90c6e2a46ea4"
+   }
+  },
+  {
+   "path": "public/models/cast/CODY_sober.glb",
+   "type": "character",
+   "name": "CODY_sober",
+   "bytes": 561504,
+   "git_blob_sha1": "7f855d427b20ed4b7b69ec1c8710a1e1d235b2b3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7f855d427b20ed4b7b69ec1c8710a1e1d235b2b3"
+   }
+  },
+  {
+   "path": "public/models/cast/CODY_stressed.glb",
+   "type": "character",
+   "name": "CODY_stressed",
+   "bytes": 546644,
+   "git_blob_sha1": "1b4100f544aeea56712e25df51e15d73cf6d8eb8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1b4100f544aeea56712e25df51e15d73cf6d8eb8"
+   }
+  },
+  {
+   "path": "public/models/cast/ECHO.glb",
+   "type": "character",
+   "name": "ECHO",
+   "bytes": 664356,
+   "git_blob_sha1": "0124d40f4635840fc7f322ad12656bb8be78823e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0124d40f4635840fc7f322ad12656bb8be78823e"
+   }
+  },
+  {
+   "path": "public/models/cast/EDWIN_KENNEDY.glb",
+   "type": "character",
+   "name": "EDWIN_KENNEDY",
+   "bytes": 477004,
+   "git_blob_sha1": "1c05cc0b1abf6aa05adb8d1247b85088fd1c395a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1c05cc0b1abf6aa05adb8d1247b85088fd1c395a"
+   }
+  },
+  {
+   "path": "public/models/cast/EL_TORO_DE_ORO.glb",
+   "type": "character",
+   "name": "EL_TORO_DE_ORO",
+   "bytes": 660880,
+   "git_blob_sha1": "76b865fcbbf90b560715611bb69b550d643fe2cb",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "76b865fcbbf90b560715611bb69b550d643fe2cb"
+   }
+  },
+  {
+   "path": "public/models/cast/HALL_NIGHTER.glb",
+   "type": "character",
+   "name": "HALL_NIGHTER",
+   "bytes": 646036,
+   "git_blob_sha1": "3bbe7e7413b86bfab937a06e8badc914138e44f3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3bbe7e7413b86bfab937a06e8badc914138e44f3"
+   }
+  },
+  {
+   "path": "public/models/cast/HOLLOW.glb",
+   "type": "character",
+   "name": "HOLLOW",
+   "bytes": 536804,
+   "git_blob_sha1": "1afd616cc8549ddaa45bc3fa20f6b7d51d6cf219",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1afd616cc8549ddaa45bc3fa20f6b7d51d6cf219"
+   }
+  },
+  {
+   "path": "public/models/cast/JAGER.glb",
+   "type": "character",
+   "name": "JAGER",
+   "bytes": 3027152,
+   "git_blob_sha1": "53a9dc75dc5d03b6a6d276ada76758fdda41112e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "53a9dc75dc5d03b6a6d276ada76758fdda41112e"
+   }
+  },
+  {
+   "path": "public/models/cast/KOBRA.glb",
+   "type": "character",
+   "name": "KOBRA",
+   "bytes": 588792,
+   "git_blob_sha1": "d38d1d3c2c053ee8699b01353a12d58131b5bf59",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d38d1d3c2c053ee8699b01353a12d58131b5bf59"
+   }
+  },
+  {
+   "path": "public/models/cast/MAIME_skinned.glb",
+   "type": "character",
+   "name": "MAIME_skinned",
+   "bytes": 847720,
+   "git_blob_sha1": "c5d8789216381b3cb0a7d9e85157c976a0d2d694",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c5d8789216381b3cb0a7d9e85157c976a0d2d694"
+   }
+  },
+  {
+   "path": "public/models/cast/MAIME_tattered_skinned.glb",
+   "type": "character",
+   "name": "MAIME_tattered_skinned",
+   "bytes": 326848,
+   "git_blob_sha1": "693bdb543befcea8f34ae780fa253111c9ed00ff",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "693bdb543befcea8f34ae780fa253111c9ed00ff"
+   }
+  },
+  {
+   "path": "public/models/cast/MASTER_SENSEI.glb",
+   "type": "character",
+   "name": "MASTER_SENSEI",
+   "bytes": 592720,
+   "git_blob_sha1": "f3ebcbe33fa714025bbcf41519012e652202f970",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f3ebcbe33fa714025bbcf41519012e652202f970"
+   }
+  },
+  {
+   "path": "public/models/cast/NPC_FINXSSE.glb",
+   "type": "character",
+   "name": "NPC_FINXSSE",
+   "bytes": 560012,
+   "git_blob_sha1": "6ffa09c44e802171e2383fb5450c5f25f21b37b3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6ffa09c44e802171e2383fb5450c5f25f21b37b3"
+   }
+  },
+  {
+   "path": "public/models/cast/ONYX_corset_skinned.glb",
+   "type": "stage",
+   "name": "ONYX_corset_skinned",
+   "bytes": 523080,
+   "git_blob_sha1": "f4d95ad70c96b9d9e1756e5c75cced46f3694698",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "models",
+    "public",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f4d95ad70c96b9d9e1756e5c75cced46f3694698"
+   }
+  },
+  {
+   "path": "public/models/cast/ONYX_skinned.glb",
+   "type": "character",
+   "name": "ONYX_skinned",
+   "bytes": 573336,
+   "git_blob_sha1": "d7e8920db16c2fb9d7ed2e3c81b29fbfd6a12582",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d7e8920db16c2fb9d7ed2e3c81b29fbfd6a12582"
+   }
+  },
+  {
+   "path": "public/models/cast/ONYX_straightjacket.glb",
+   "type": "character",
+   "name": "ONYX_straightjacket",
+   "bytes": 634908,
+   "git_blob_sha1": "5085db075af88e4e328181e47d650946f7be17e7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5085db075af88e4e328181e47d650946f7be17e7"
+   }
+  },
+  {
+   "path": "public/models/cast/ONYX_street.glb",
+   "type": "character",
+   "name": "ONYX_street",
+   "bytes": 657484,
+   "git_blob_sha1": "44203aca85e210a5c1bc15274cc6b4ad4f79a26d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "44203aca85e210a5c1bc15274cc6b4ad4f79a26d"
+   }
+  },
+  {
+   "path": "public/models/cast/PABLO.glb",
+   "type": "character",
+   "name": "PABLO",
+   "bytes": 671984,
+   "git_blob_sha1": "d096c8fc23604ae60c5278b690d7ab914450bfd9",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d096c8fc23604ae60c5278b690d7ab914450bfd9"
+   }
+  },
+  {
+   "path": "public/models/cast/SOMBRA_NEGRA_rigged.glb",
+   "type": "character",
+   "name": "SOMBRA_NEGRA_rigged",
+   "bytes": 25011056,
+   "git_blob_sha1": "3b6b79215a0453a21971bc0146e9d07f709c9270",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3b6b79215a0453a21971bc0146e9d07f709c9270"
+   }
+  },
+  {
+   "path": "public/models/cast/STAN_COMBS_gear.glb",
+   "type": "character",
+   "name": "STAN_COMBS_gear",
+   "bytes": 488564,
+   "git_blob_sha1": "4d510bf38d3e2430393530d7bbdf76732cc55bd3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4d510bf38d3e2430393530d7bbdf76732cc55bd3"
+   }
+  },
+  {
+   "path": "public/models/cast/STATIC.glb",
+   "type": "character",
+   "name": "STATIC",
+   "bytes": 626508,
+   "git_blob_sha1": "0623eee3fc7aee6b43d13270fff3a2d4f4694940",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0623eee3fc7aee6b43d13270fff3a2d4f4694940"
+   }
+  },
+  {
+   "path": "public/models/cast/STICKUP.glb",
+   "type": "character",
+   "name": "STICKUP",
+   "bytes": 497208,
+   "git_blob_sha1": "dc0609364602989113221b54479fd62d6dbd70df",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dc0609364602989113221b54479fd62d6dbd70df"
+   }
+  },
+  {
+   "path": "public/models/cast/TARZANIAN_DEVIL_skinned.glb",
+   "type": "character",
+   "name": "TARZANIAN_DEVIL_skinned",
+   "bytes": 777056,
+   "git_blob_sha1": "f5a12af0faabafbc20a6947af211b9a411227f56",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f5a12af0faabafbc20a6947af211b9a411227f56"
+   }
+  },
+  {
+   "path": "public/models/cast/TITAN.glb",
+   "type": "character",
+   "name": "TITAN",
+   "bytes": 602828,
+   "git_blob_sha1": "8e1e34f352fdd333d5f4936c4410be205182f69a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8e1e34f352fdd333d5f4936c4410be205182f69a"
+   }
+  },
+  {
+   "path": "public/models/cast/TITAN_unmasked.glb",
+   "type": "character",
+   "name": "TITAN_unmasked",
+   "bytes": 582700,
+   "git_blob_sha1": "62d69fed4facb4b023407c6b5da7e0b4b4f1730f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "62d69fed4facb4b023407c6b5da7e0b4b4f1730f"
+   }
+  },
+  {
+   "path": "public/models/cast/TRIPLE_XXX.glb",
+   "type": "character",
+   "name": "TRIPLE_XXX",
+   "bytes": 526120,
+   "git_blob_sha1": "ad16603e4e90e83aaba3aa0558c6323c04db09ab",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ad16603e4e90e83aaba3aa0558c6323c04db09ab"
+   }
+  },
+  {
+   "path": "public/models/cast/TYNESHIA.glb",
+   "type": "character",
+   "name": "TYNESHIA",
+   "bytes": 696968,
+   "git_blob_sha1": "3ab77683f09e1486338e372b058d0da62e863d8e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3ab77683f09e1486338e372b058d0da62e863d8e"
+   }
+  },
+  {
+   "path": "public/models/cast/TYNESHIA_street.glb",
+   "type": "character",
+   "name": "TYNESHIA_street",
+   "bytes": 620144,
+   "git_blob_sha1": "09cb0c6f27ea23a37e44fb902e47bd41e4c58c8f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "09cb0c6f27ea23a37e44fb902e47bd41e4c58c8f"
+   }
+  },
+  {
+   "path": "public/models/cast/VIPER.glb",
+   "type": "character",
+   "name": "VIPER",
+   "bytes": 565072,
+   "git_blob_sha1": "150d8761ebf47ec258e5f927aac402952917a6b5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "150d8761ebf47ec258e5f927aac402952917a6b5"
+   }
+  },
+  {
+   "path": "public/models/cast/WRECK_PATTERSON.glb",
+   "type": "character",
+   "name": "WRECK_PATTERSON",
+   "bytes": 538048,
+   "git_blob_sha1": "c14a8c0ac56d9e5887c32fbf2b3407dde9addf0d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c14a8c0ac56d9e5887c32fbf2b3407dde9addf0d"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Eyebrows_Female.glb",
+   "type": "character",
+   "name": "Eyebrows_Female",
+   "bytes": 122680,
+   "git_blob_sha1": "d344c39928f4d11f45051569daf31bfaf397ebd6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d344c39928f4d11f45051569daf31bfaf397ebd6"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Eyebrows_Regular.glb",
+   "type": "character",
+   "name": "Eyebrows_Regular",
+   "bytes": 64244,
+   "git_blob_sha1": "b5b20b89e2ecc948a285b562a32161d1b4e955c9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b5b20b89e2ecc948a285b562a32161d1b4e955c9"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Hair_Beard.glb",
+   "type": "character",
+   "name": "Hair_Beard",
+   "bytes": 61936,
+   "git_blob_sha1": "b695bb54464ec9c21d74bae66976f12d1da1bf53",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b695bb54464ec9c21d74bae66976f12d1da1bf53"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Hair_Buns.glb",
+   "type": "character",
+   "name": "Hair_Buns",
+   "bytes": 227080,
+   "git_blob_sha1": "3186904f1f662cba89126637a3fc087317365865",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3186904f1f662cba89126637a3fc087317365865"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Hair_Buzzed.glb",
+   "type": "character",
+   "name": "Hair_Buzzed",
+   "bytes": 53956,
+   "git_blob_sha1": "685329e7322be4f01b725ec37a583e4d021ad1b8",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "685329e7322be4f01b725ec37a583e4d021ad1b8"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Hair_BuzzedFemale.glb",
+   "type": "character",
+   "name": "Hair_BuzzedFemale",
+   "bytes": 54504,
+   "git_blob_sha1": "61e84a78bc1c66fdafaeb6106835438ad1d29e17",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "61e84a78bc1c66fdafaeb6106835438ad1d29e17"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Hair_Long.glb",
+   "type": "character",
+   "name": "Hair_Long",
+   "bytes": 202928,
+   "git_blob_sha1": "dece49aef7a2a0c5646de9186780cd8df11b9fd9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dece49aef7a2a0c5646de9186780cd8df11b9fd9"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Hair_SimpleParted.glb",
+   "type": "character",
+   "name": "Hair_SimpleParted",
+   "bytes": 71916,
+   "git_blob_sha1": "e51d301fe567c8ef369b2634a55b6070cc4c23cb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e51d301fe567c8ef369b2634a55b6070cc4c23cb"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Superhero_Female_FullBody.glb",
+   "type": "character",
+   "name": "Superhero_Female_FullBody",
+   "bytes": 16045620,
+   "git_blob_sha1": "67498f22e9d5de5725a87947ac60309f01a348bb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "67498f22e9d5de5725a87947ac60309f01a348bb"
+   }
+  },
+  {
+   "path": "public/models/cast/quaternius/Superhero_Male_FullBody.glb",
+   "type": "character",
+   "name": "Superhero_Male_FullBody",
+   "bytes": 15483788,
+   "git_blob_sha1": "fd67e7e63ee485ced38fb2801d4ad85173aa17b5",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "cast",
+    "character",
+    "models",
+    "public",
+    "quaternius"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fd67e7e63ee485ced38fb2801d4ad85173aa17b5"
+   }
+  },
+  {
+   "path": "public/models/env/street/Sign_NoParking.glb",
+   "type": "character",
+   "name": "Sign_NoParking",
+   "bytes": 17892,
+   "git_blob_sha1": "6aa4bf6be40f71f802d5cb81ccfc69abc22bfc79",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6aa4bf6be40f71f802d5cb81ccfc69abc22bfc79"
+   }
+  },
+  {
+   "path": "public/models/env/street/Sign_Stop.glb",
+   "type": "character",
+   "name": "Sign_Stop",
+   "bytes": 21668,
+   "git_blob_sha1": "99ec76214a29c359189fcbfb1d8e8f7a454a6289",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "99ec76214a29c359189fcbfb1d8e8f7a454a6289"
+   }
+  },
+  {
+   "path": "public/models/env/street/Sign_Triangle.glb",
+   "type": "character",
+   "name": "Sign_Triangle",
+   "bytes": 6864,
+   "git_blob_sha1": "937e285499b01e5daadafd1c3621fde10ca34edf",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "937e285499b01e5daadafd1c3621fde10ca34edf"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_3Way.glb",
+   "type": "character",
+   "name": "Street_3Way",
+   "bytes": 35824,
+   "git_blob_sha1": "4712f6e07a1484e3ed0b0d121cdbee1e1d879d71",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4712f6e07a1484e3ed0b0d121cdbee1e1d879d71"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_3Way_2.glb",
+   "type": "character",
+   "name": "Street_3Way_2",
+   "bytes": 12680,
+   "git_blob_sha1": "a16c23b99c33297beebcbff88c33ef2f8dc4bd84",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a16c23b99c33297beebcbff88c33ef2f8dc4bd84"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_4Way.glb",
+   "type": "character",
+   "name": "Street_4Way",
+   "bytes": 46480,
+   "git_blob_sha1": "b6889e483c2e33b7d47c1c87b6a21b9ef09fe74f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b6889e483c2e33b7d47c1c87b6a21b9ef09fe74f"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_4Way_2.glb",
+   "type": "character",
+   "name": "Street_4Way_2",
+   "bytes": 14604,
+   "git_blob_sha1": "58a45b413c6abb6c7d5e051866a8daddf7347f4a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "58a45b413c6abb6c7d5e051866a8daddf7347f4a"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Bridge.glb",
+   "type": "character",
+   "name": "Street_Bridge",
+   "bytes": 53300,
+   "git_blob_sha1": "446b6ebd3552ab179a7a0a6d93987a877ecd0a25",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "446b6ebd3552ab179a7a0a6d93987a877ecd0a25"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Bridge_Ramp.glb",
+   "type": "character",
+   "name": "Street_Bridge_Ramp",
+   "bytes": 83060,
+   "git_blob_sha1": "01917e35dd0379ebb328f9866cecd1ffbbaf034b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "01917e35dd0379ebb328f9866cecd1ffbbaf034b"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Bridge_Underpass.glb",
+   "type": "character",
+   "name": "Street_Bridge_Underpass",
+   "bytes": 45876,
+   "git_blob_sha1": "47beb45af58157752bbd5ac3b348d69fa56202f0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "47beb45af58157752bbd5ac3b348d69fa56202f0"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Bridge_Water.glb",
+   "type": "character",
+   "name": "Street_Bridge_Water",
+   "bytes": 54360,
+   "git_blob_sha1": "921d11622b0be5342f438019c96a4c65098f2984",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "921d11622b0be5342f438019c96a4c65098f2984"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Bridge_WaterRamp.glb",
+   "type": "character",
+   "name": "Street_Bridge_WaterRamp",
+   "bytes": 56972,
+   "git_blob_sha1": "86ee968f1af9ebd891b84d63d55a45a47d1dab4d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "86ee968f1af9ebd891b84d63d55a45a47d1dab4d"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Curve.glb",
+   "type": "character",
+   "name": "Street_Curve",
+   "bytes": 16228,
+   "git_blob_sha1": "05b09148e2aef46ce16d1e1ed2d393dca06e42c7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "05b09148e2aef46ce16d1e1ed2d393dca06e42c7"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Deadend.glb",
+   "type": "character",
+   "name": "Street_Deadend",
+   "bytes": 17728,
+   "git_blob_sha1": "023a88925832c3b78f0b5bb09c54027939e9d49e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "023a88925832c3b78f0b5bb09c54027939e9d49e"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Elevated.glb",
+   "type": "character",
+   "name": "Street_Elevated",
+   "bytes": 21088,
+   "git_blob_sha1": "a9b142924e8c5dffd00ddfe508f55bb075bdcff3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a9b142924e8c5dffd00ddfe508f55bb075bdcff3"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Elevated_Ramp.glb",
+   "type": "character",
+   "name": "Street_Elevated_Ramp",
+   "bytes": 22800,
+   "git_blob_sha1": "a806cca280c10744fd54b081e0c42fa880c4f99b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a806cca280c10744fd54b081e0c42fa880c4f99b"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Empty.glb",
+   "type": "character",
+   "name": "Street_Empty",
+   "bytes": 2336,
+   "git_blob_sha1": "dd4cc5ea82ade6b240a60488ad6a41ed29f801d0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "dd4cc5ea82ade6b240a60488ad6a41ed29f801d0"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Empty_Water.glb",
+   "type": "character",
+   "name": "Street_Empty_Water",
+   "bytes": 3876,
+   "git_blob_sha1": "9ea377f6b5bbf688fe3e24f50951d82b9c4ce632",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9ea377f6b5bbf688fe3e24f50951d82b9c4ce632"
+   }
+  },
+  {
+   "path": "public/models/env/street/Street_Straight.glb",
+   "type": "character",
+   "name": "Street_Straight",
+   "bytes": 19752,
+   "git_blob_sha1": "cbafa74a720219340c81c0004212e6ed569b05b2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cbafa74a720219340c81c0004212e6ed569b05b2"
+   }
+  },
+  {
+   "path": "public/models/env/street/Streetlight_Double.glb",
+   "type": "character",
+   "name": "Streetlight_Double",
+   "bytes": 135776,
+   "git_blob_sha1": "0cd6c7e944cfea7b53e979b4d02fe13e866f96e6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0cd6c7e944cfea7b53e979b4d02fe13e866f96e6"
+   }
+  },
+  {
+   "path": "public/models/env/street/Streetlight_Single.glb",
+   "type": "character",
+   "name": "Streetlight_Single",
+   "bytes": 58844,
+   "git_blob_sha1": "e4d712d8f72eb33f51351b138cee771dfde6486d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e4d712d8f72eb33f51351b138cee771dfde6486d"
+   }
+  },
+  {
+   "path": "public/models/env/street/Streetlight_Triple.glb",
+   "type": "character",
+   "name": "Streetlight_Triple",
+   "bytes": 152632,
+   "git_blob_sha1": "5bd011188ee1ada52ab5e348581b400df9f84b52",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5bd011188ee1ada52ab5e348581b400df9f84b52"
+   }
+  },
+  {
+   "path": "public/models/env/street/Streets_all.glb",
+   "type": "character",
+   "name": "Streets_all",
+   "bytes": 603628,
+   "git_blob_sha1": "d0ee33c394e003431847914d62656486adc574cf",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d0ee33c394e003431847914d62656486adc574cf"
+   }
+  },
+  {
+   "path": "public/models/env/street/TrafficLight.glb",
+   "type": "character",
+   "name": "TrafficLight",
+   "bytes": 27560,
+   "git_blob_sha1": "fa714f149bd26fee5c960af85436fa9aa78e7fd8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fa714f149bd26fee5c960af85436fa9aa78e7fd8"
+   }
+  },
+  {
+   "path": "public/models/env/street/TrafficLight_2.glb",
+   "type": "character",
+   "name": "TrafficLight_2",
+   "bytes": 30056,
+   "git_blob_sha1": "21a257fa55c5122394922787ef43efbfd1739246",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "env",
+    "models",
+    "public",
+    "street"
+   ],
+   "metrics": {
+    "git_blob_sha1": "21a257fa55c5122394922787ef43efbfd1739246"
+   }
+  },
+  {
+   "path": "public/models/gen/cart.glb",
+   "type": "character",
+   "name": "cart",
+   "bytes": 393412,
+   "git_blob_sha1": "3f8f47e3b187b9527e4effda1c8130a6fbe02eb0",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "gen",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3f8f47e3b187b9527e4effda1c8130a6fbe02eb0"
+   }
+  },
+  {
+   "path": "public/models/humanoid/Soldier_Female.glb",
+   "type": "character",
+   "name": "Soldier_Female",
+   "bytes": 1796096,
+   "git_blob_sha1": "7aa8536dc4f4298e90bdaa8a41f6087383083bcd",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7aa8536dc4f4298e90bdaa8a41f6087383083bcd"
+   }
+  },
+  {
+   "path": "public/models/humanoid/Soldier_Male.glb",
+   "type": "character",
+   "name": "Soldier_Male",
+   "bytes": 1587008,
+   "git_blob_sha1": "96782d74bdd2bd2e8aa8372c17dbd58e91b5a99d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "96782d74bdd2bd2e8aa8372c17dbd58e91b5a99d"
+   }
+  },
+  {
+   "path": "public/models/humanoid/Zombie_Female.glb",
+   "type": "character",
+   "name": "Zombie_Female",
+   "bytes": 1986996,
+   "git_blob_sha1": "80cbabf62701744c8bd7a4bab2b7ebbc3530520f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "80cbabf62701744c8bd7a4bab2b7ebbc3530520f"
+   }
+  },
+  {
+   "path": "public/models/humanoid/Zombie_Male.glb",
+   "type": "character",
+   "name": "Zombie_Male",
+   "bytes": 1691836,
+   "git_blob_sha1": "d7aa2a862427500d890ec5e42ec68eefaf51b4f6",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d7aa2a862427500d890ec5e42ec68eefaf51b4f6"
+   }
+  },
+  {
+   "path": "public/models/humanoid/drifter.glb",
+   "type": "character",
+   "name": "drifter",
+   "bytes": 6671540,
+   "git_blob_sha1": "e559be05679f6a28befed51e29ed420b681f1561",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e559be05679f6a28befed51e29ed420b681f1561"
+   }
+  },
+  {
+   "path": "public/models/humanoid/mannequin.glb",
+   "type": "character",
+   "name": "mannequin",
+   "bytes": 466644,
+   "git_blob_sha1": "23b0a5f841257e94bb4227784d6a53e147bd7e7f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "character",
+    "humanoid",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "23b0a5f841257e94bb4227784d6a53e147bd7e7f"
+   }
+  },
+  {
+   "path": "public/models/kaykit/Barbarian.glb",
+   "type": "character",
+   "name": "Barbarian",
+   "bytes": 3613268,
+   "git_blob_sha1": "66d312ab6dc02b35fb648e7585bfdddb4e02eeef",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "66d312ab6dc02b35fb648e7585bfdddb4e02eeef"
+   }
+  },
+  {
+   "path": "public/models/kaykit/Knight.glb",
+   "type": "character",
+   "name": "Knight",
+   "bytes": 3659532,
+   "git_blob_sha1": "717b56ca2b5ff5392679774725201ba03a3eefab",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "717b56ca2b5ff5392679774725201ba03a3eefab"
+   }
+  },
+  {
+   "path": "public/models/kaykit/Mage.glb",
+   "type": "character",
+   "name": "Mage",
+   "bytes": 3589240,
+   "git_blob_sha1": "c89f19f6e707f6e07e4632a08876bd6d0172b082",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c89f19f6e707f6e07e4632a08876bd6d0172b082"
+   }
+  },
+  {
+   "path": "public/models/kaykit/Rogue.glb",
+   "type": "character",
+   "name": "Rogue",
+   "bytes": 3616284,
+   "git_blob_sha1": "c8827661105eef7b2bfbef3bc676d41a47625733",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c8827661105eef7b2bfbef3bc676d41a47625733"
+   }
+  },
+  {
+   "path": "public/models/kaykit/Rogue_Hooded.glb",
+   "type": "character",
+   "name": "Rogue_Hooded",
+   "bytes": 3597652,
+   "git_blob_sha1": "5d2b1403240d5f9ffff12e02c007572038eca2a8",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5d2b1403240d5f9ffff12e02c007572038eca2a8"
+   }
+  },
+  {
+   "path": "public/models/kaykit/Skeleton_Mage.glb",
+   "type": "character",
+   "name": "Skeleton_Mage",
+   "bytes": 4761048,
+   "git_blob_sha1": "5f85aea26b4f33b88080d6eb57d25d1ae5d84d14",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5f85aea26b4f33b88080d6eb57d25d1ae5d84d14"
+   }
+  },
+  {
+   "path": "public/models/kaykit/Skeleton_Minion.glb",
+   "type": "character",
+   "name": "Skeleton_Minion",
+   "bytes": 4814296,
+   "git_blob_sha1": "3b7e7ee4f1c8dd6dd99ddad27824ef1dc52ff12d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3b7e7ee4f1c8dd6dd99ddad27824ef1dc52ff12d"
+   }
+  },
+  {
+   "path": "public/models/kaykit/Skeleton_Rogue.glb",
+   "type": "character",
+   "name": "Skeleton_Rogue",
+   "bytes": 4827024,
+   "git_blob_sha1": "182403932e4d4e00aa4182f2ac882ac27326dd19",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "182403932e4d4e00aa4182f2ac882ac27326dd19"
+   }
+  },
+  {
+   "path": "public/models/kaykit/Skeleton_Warrior.glb",
+   "type": "character",
+   "name": "Skeleton_Warrior",
+   "bytes": 4863620,
+   "git_blob_sha1": "769e85c9e4cee8d1bd0952ddb3e9d26293144581",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kaykit",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "769e85c9e4cee8d1bd0952ddb3e9d26293144581"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/banner_patternA_red.gltf.glb",
+   "type": "prop",
+   "name": "banner_patternA_red.gltf",
+   "bytes": 25164,
+   "git_blob_sha1": "e7185427cdfadf0c560b162bd5147acba99d8174",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e7185427cdfadf0c560b162bd5147acba99d8174"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/banner_red.gltf.glb",
+   "type": "prop",
+   "name": "banner_red.gltf",
+   "bytes": 24216,
+   "git_blob_sha1": "aa438c0140ed09f613e3334264d0df58e83f0575",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "aa438c0140ed09f613e3334264d0df58e83f0575"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/barrel_large.gltf.glb",
+   "type": "prop",
+   "name": "barrel_large.gltf",
+   "bytes": 44292,
+   "git_blob_sha1": "7a88d9bcca79d21b2033a1681b71577fe06e8717",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7a88d9bcca79d21b2033a1681b71577fe06e8717"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/barrel_small.gltf.glb",
+   "type": "prop",
+   "name": "barrel_small.gltf",
+   "bytes": 32060,
+   "git_blob_sha1": "327119c21a6e5c13ee7ffa0d02f408c0a09281fe",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "327119c21a6e5c13ee7ffa0d02f408c0a09281fe"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/barrel_small_stack.gltf.glb",
+   "type": "prop",
+   "name": "barrel_small_stack.gltf",
+   "bytes": 98092,
+   "git_blob_sha1": "8e34afa28ef8a9a3b8124e1c8bf961b61eb093e9",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "8e34afa28ef8a9a3b8124e1c8bf961b61eb093e9"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/barrier.gltf.glb",
+   "type": "prop",
+   "name": "barrier.gltf",
+   "bytes": 23292,
+   "git_blob_sha1": "94b189369d0685e9e054eaed18c2bd5dd5be4bb6",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "94b189369d0685e9e054eaed18c2bd5dd5be4bb6"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/box_large.gltf.glb",
+   "type": "prop",
+   "name": "box_large.gltf",
+   "bytes": 28740,
+   "git_blob_sha1": "ba2666dcffae6e59f6c36e592d84f0732f369b07",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ba2666dcffae6e59f6c36e592d84f0732f369b07"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/box_small.gltf.glb",
+   "type": "prop",
+   "name": "box_small.gltf",
+   "bytes": 28692,
+   "git_blob_sha1": "afe14e93cf5f5068e270184116eb6eab2ec4d7eb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "afe14e93cf5f5068e270184116eb6eab2ec4d7eb"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/column.gltf.glb",
+   "type": "prop",
+   "name": "column.gltf",
+   "bytes": 20260,
+   "git_blob_sha1": "a4b5779f50f006cb49524742d489b49ae2249c66",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a4b5779f50f006cb49524742d489b49ae2249c66"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/floor_tile_large.gltf.glb",
+   "type": "prop",
+   "name": "floor_tile_large.gltf",
+   "bytes": 28100,
+   "git_blob_sha1": "953468a2f75ae10a673f7f064ccea4b088628f53",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "953468a2f75ae10a673f7f064ccea4b088628f53"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/floor_tile_small.gltf.glb",
+   "type": "prop",
+   "name": "floor_tile_small.gltf",
+   "bytes": 20740,
+   "git_blob_sha1": "18fd07c66d68c040f3f24f0095fc63334307d865",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "18fd07c66d68c040f3f24f0095fc63334307d865"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/pillar.gltf.glb",
+   "type": "prop",
+   "name": "pillar.gltf",
+   "bytes": 25552,
+   "git_blob_sha1": "3b228d747c4ef1f9552743880906fc647dabcec3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3b228d747c4ef1f9552743880906fc647dabcec3"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/stairs.gltf.glb",
+   "type": "prop",
+   "name": "stairs.gltf",
+   "bytes": 43368,
+   "git_blob_sha1": "e780d3d62d3fb62055ded1f0c7aaf0e917f60e32",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e780d3d62d3fb62055ded1f0c7aaf0e917f60e32"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/stairs_wood.gltf.glb",
+   "type": "prop",
+   "name": "stairs_wood.gltf",
+   "bytes": 34632,
+   "git_blob_sha1": "1852cd6ec6994479d0a3f25090943c51ab35297c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1852cd6ec6994479d0a3f25090943c51ab35297c"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/stool.gltf.glb",
+   "type": "prop",
+   "name": "stool.gltf",
+   "bytes": 28528,
+   "git_blob_sha1": "cbac1e0ebbafad7dbc9761fbbeedc3cef801eb3e",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "cbac1e0ebbafad7dbc9761fbbeedc3cef801eb3e"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/table_medium.gltf.glb",
+   "type": "prop",
+   "name": "table_medium.gltf",
+   "bytes": 33832,
+   "git_blob_sha1": "eee20e6273e9fd1ecb4111bd74b5b298fc8bb12d",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "eee20e6273e9fd1ecb4111bd74b5b298fc8bb12d"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/table_small.gltf.glb",
+   "type": "prop",
+   "name": "table_small.gltf",
+   "bytes": 29908,
+   "git_blob_sha1": "f17e5b25518f59ce298c3a0ae43a77fd2d90da19",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f17e5b25518f59ce298c3a0ae43a77fd2d90da19"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/torch.gltf.glb",
+   "type": "prop",
+   "name": "torch.gltf",
+   "bytes": 29380,
+   "git_blob_sha1": "5fcf9a8ab8818adf2630e5260c50589593855da2",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5fcf9a8ab8818adf2630e5260c50589593855da2"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/torch_mounted.gltf.glb",
+   "type": "prop",
+   "name": "torch_mounted.gltf",
+   "bytes": 33220,
+   "git_blob_sha1": "5c3892703d75e029192aa63b9cbfb1c1f11efa01",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5c3892703d75e029192aa63b9cbfb1c1f11efa01"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/wall.gltf.glb",
+   "type": "prop",
+   "name": "wall.gltf",
+   "bytes": 53132,
+   "git_blob_sha1": "5bb502fe4392ee9813760794b583acbfa71814a3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5bb502fe4392ee9813760794b583acbfa71814a3"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/wall_arched.gltf.glb",
+   "type": "prop",
+   "name": "wall_arched.gltf",
+   "bytes": 69124,
+   "git_blob_sha1": "d049ace889b606edb5d638b9996aeb580f095387",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d049ace889b606edb5d638b9996aeb580f095387"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/wall_corner.gltf.glb",
+   "type": "prop",
+   "name": "wall_corner.gltf",
+   "bytes": 49212,
+   "git_blob_sha1": "e594aa8ebfedf0bb92ebc5d1603cd4a18ef3f637",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e594aa8ebfedf0bb92ebc5d1603cd4a18ef3f637"
+   }
+  },
+  {
+   "path": "public/models/kaykit/props/wall_gated.gltf.glb",
+   "type": "prop",
+   "name": "wall_gated.gltf",
+   "bytes": 46364,
+   "git_blob_sha1": "9213fa89f7e78d86271d159d8f5a0e1db0d0c86c",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "kaykit",
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9213fa89f7e78d86271d159d8f5a0e1db0d0c86c"
+   }
+  },
+  {
+   "path": "public/models/kenney/arms/weapon-spear.glb",
+   "type": "prop",
+   "name": "weapon-spear",
+   "bytes": 7168,
+   "git_blob_sha1": "9a4b4c18acc21174f7064267d2b7098786d5ca51",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "arms",
+    "kenney",
+    "models",
+    "prop",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9a4b4c18acc21174f7064267d2b7098786d5ca51"
+   }
+  },
+  {
+   "path": "public/models/kenney/arms/weapon-sword.glb",
+   "type": "prop",
+   "name": "weapon-sword",
+   "bytes": 9360,
+   "git_blob_sha1": "0825a24fec6ab815d4225bccbdaab15c1d792f55",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "arms",
+    "kenney",
+    "models",
+    "prop",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0825a24fec6ab815d4225bccbdaab15c1d792f55"
+   }
+  },
+  {
+   "path": "public/models/kenney/building-a.glb",
+   "type": "character",
+   "name": "building-a",
+   "bytes": 108936,
+   "git_blob_sha1": "0b56b4920f87b81168d5cd0ff98f90a04325d5e7",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0b56b4920f87b81168d5cd0ff98f90a04325d5e7"
+   }
+  },
+  {
+   "path": "public/models/kenney/building-skyscraper-a.glb",
+   "type": "character",
+   "name": "building-skyscraper-a",
+   "bytes": 111336,
+   "git_blob_sha1": "449484194633ce36e17d478f831dba88ac4049c3",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "449484194633ce36e17d478f831dba88ac4049c3"
+   }
+  },
+  {
+   "path": "public/models/kenney/low-detail-building-a.glb",
+   "type": "character",
+   "name": "low-detail-building-a",
+   "bytes": 14340,
+   "git_blob_sha1": "b1c9e7b6c8d164b23d371fd170fc2abfadaa55ed",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b1c9e7b6c8d164b23d371fd170fc2abfadaa55ed"
+   }
+  },
+  {
+   "path": "public/models/kenney/low-detail-building-b.glb",
+   "type": "character",
+   "name": "low-detail-building-b",
+   "bytes": 16336,
+   "git_blob_sha1": "32f18ea9736c9fc41e3bc41823cdf7233028c587",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "32f18ea9736c9fc41e3bc41823cdf7233028c587"
+   }
+  },
+  {
+   "path": "public/models/kenney/low-detail-building-c.glb",
+   "type": "character",
+   "name": "low-detail-building-c",
+   "bytes": 12284,
+   "git_blob_sha1": "3baf97c7b649168bb2146066a0890bb890e91278",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3baf97c7b649168bb2146066a0890bb890e91278"
+   }
+  },
+  {
+   "path": "public/models/kenney/low-detail-building-wide-a.glb",
+   "type": "character",
+   "name": "low-detail-building-wide-a",
+   "bytes": 12736,
+   "git_blob_sha1": "ac1c9f20b980498ff1ff5689ca8b515e6850b110",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ac1c9f20b980498ff1ff5689ca8b515e6850b110"
+   }
+  },
+  {
+   "path": "public/models/kenney/nature/fence_simple.glb",
+   "type": "character",
+   "name": "fence_simple",
+   "bytes": 5712,
+   "git_blob_sha1": "9b4839f428b9f5b8d9efd201232eae3753ed2874",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9b4839f428b9f5b8d9efd201232eae3753ed2874"
+   }
+  },
+  {
+   "path": "public/models/kenney/nature/flower_redA.glb",
+   "type": "character",
+   "name": "flower_redA",
+   "bytes": 7104,
+   "git_blob_sha1": "00e9c0627d4de09ec51cfd341fe688e0c85ee1ff",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "00e9c0627d4de09ec51cfd341fe688e0c85ee1ff"
+   }
+  },
+  {
+   "path": "public/models/kenney/nature/grass.glb",
+   "type": "character",
+   "name": "grass",
+   "bytes": 11496,
+   "git_blob_sha1": "d05a177e9eac864c1f3331b45ce49ab9d30544e0",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d05a177e9eac864c1f3331b45ce49ab9d30544e0"
+   }
+  },
+  {
+   "path": "public/models/kenney/nature/grass_large.glb",
+   "type": "character",
+   "name": "grass_large",
+   "bytes": 18504,
+   "git_blob_sha1": "c7c7557cea4e5877f03ccba676c5340d9bde6ced",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "c7c7557cea4e5877f03ccba676c5340d9bde6ced"
+   }
+  },
+  {
+   "path": "public/models/kenney/nature/plant_bush.glb",
+   "type": "character",
+   "name": "plant_bush",
+   "bytes": 4396,
+   "git_blob_sha1": "185be95ecccc59f8edc874587508c44b6a39431b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "185be95ecccc59f8edc874587508c44b6a39431b"
+   }
+  },
+  {
+   "path": "public/models/kenney/nature/rock_largeA.glb",
+   "type": "character",
+   "name": "rock_largeA",
+   "bytes": 7552,
+   "git_blob_sha1": "40e1365a43b706bd78c2658b48b189c9a35f8923",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "40e1365a43b706bd78c2658b48b189c9a35f8923"
+   }
+  },
+  {
+   "path": "public/models/kenney/nature/tree_default.glb",
+   "type": "character",
+   "name": "tree_default",
+   "bytes": 9428,
+   "git_blob_sha1": "13247443438a210c252d3324c511aba3cb3b392a",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "13247443438a210c252d3324c511aba3cb3b392a"
+   }
+  },
+  {
+   "path": "public/models/kenney/nature/tree_oak.glb",
+   "type": "character",
+   "name": "tree_oak",
+   "bytes": 14644,
+   "git_blob_sha1": "b136723ada4b5574b71f727120ab21fa579bf2fb",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "nature",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b136723ada4b5574b71f727120ab21fa579bf2fb"
+   }
+  },
+  {
+   "path": "public/models/kenney/pets/animal-cat.glb",
+   "type": "character",
+   "name": "animal-cat",
+   "bytes": 165164,
+   "git_blob_sha1": "91f9b1bccbe0aa4c4c563b298def62b4f8054dcc",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "pets",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "91f9b1bccbe0aa4c4c563b298def62b4f8054dcc"
+   }
+  },
+  {
+   "path": "public/models/kenney/pets/animal-dog.glb",
+   "type": "character",
+   "name": "animal-dog",
+   "bytes": 119544,
+   "git_blob_sha1": "61d4728b475498f38fd6232f7ff8d43f78c2934b",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "character",
+    "kenney",
+    "models",
+    "pets",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "61d4728b475498f38fd6232f7ff8d43f78c2934b"
+   }
+  },
+  {
+   "path": "public/models/props/BedDouble.glb",
+   "type": "prop",
+   "name": "BedDouble",
+   "bytes": 258208,
+   "git_blob_sha1": "90fce17d96a92a3dfd63f5b5a8d539e2eb93be0d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "90fce17d96a92a3dfd63f5b5a8d539e2eb93be0d"
+   }
+  },
+  {
+   "path": "public/models/props/BedTwin.glb",
+   "type": "prop",
+   "name": "BedTwin",
+   "bytes": 204632,
+   "git_blob_sha1": "4dac2f983628f52a28070d47636090f5f797d5e7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "4dac2f983628f52a28070d47636090f5f797d5e7"
+   }
+  },
+  {
+   "path": "public/models/props/Bookcase.glb",
+   "type": "prop",
+   "name": "Bookcase",
+   "bytes": 160856,
+   "git_blob_sha1": "9dc4faa333e4fdc7c46cf50a192dabd45979b3f5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9dc4faa333e4fdc7c46cf50a192dabd45979b3f5"
+   }
+  },
+  {
+   "path": "public/models/props/Bookcase_Books.glb",
+   "type": "prop",
+   "name": "Bookcase_Books",
+   "bytes": 589464,
+   "git_blob_sha1": "f77d70e7f791af60215f850399b6d8c43e642e9e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f77d70e7f791af60215f850399b6d8c43e642e9e"
+   }
+  },
+  {
+   "path": "public/models/props/Chair.glb",
+   "type": "prop",
+   "name": "Chair",
+   "bytes": 42052,
+   "git_blob_sha1": "89e1a5849b484eed37e5f6aa3186b0c247078bab",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "89e1a5849b484eed37e5f6aa3186b0c247078bab"
+   }
+  },
+  {
+   "path": "public/models/props/Closet.glb",
+   "type": "stage",
+   "name": "Closet",
+   "bytes": 162868,
+   "git_blob_sha1": "f9b89f6461457504394081b334ef0d4c1e34fc63",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "props",
+    "public",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f9b89f6461457504394081b334ef0d4c1e34fc63"
+   }
+  },
+  {
+   "path": "public/models/props/Desk.glb",
+   "type": "prop",
+   "name": "Desk",
+   "bytes": 135916,
+   "git_blob_sha1": "6c4e8d7143d4c261c367dac431ec22a1faa4e2fe",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "6c4e8d7143d4c261c367dac431ec22a1faa4e2fe"
+   }
+  },
+  {
+   "path": "public/models/props/Door1.glb",
+   "type": "prop",
+   "name": "Door1",
+   "bytes": 101576,
+   "git_blob_sha1": "efcffa221527c36f5c020ba7ac9390fa1635446e",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "efcffa221527c36f5c020ba7ac9390fa1635446e"
+   }
+  },
+  {
+   "path": "public/models/props/Door2.glb",
+   "type": "prop",
+   "name": "Door2",
+   "bytes": 55192,
+   "git_blob_sha1": "71536259b02f02335b335c6a84a003d541f86359",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "71536259b02f02335b335c6a84a003d541f86359"
+   }
+  },
+  {
+   "path": "public/models/props/Door3.glb",
+   "type": "prop",
+   "name": "Door3",
+   "bytes": 46136,
+   "git_blob_sha1": "bd35bd65910a264f14baf3f3c3477a0eddc2d0a8",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bd35bd65910a264f14baf3f3c3477a0eddc2d0a8"
+   }
+  },
+  {
+   "path": "public/models/props/NightStand.glb",
+   "type": "prop",
+   "name": "NightStand",
+   "bytes": 107636,
+   "git_blob_sha1": "d63961fc3abd8a6215594ed06d16013f9283658d",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d63961fc3abd8a6215594ed06d16013f9283658d"
+   }
+  },
+  {
+   "path": "public/models/props/OfficeChair.glb",
+   "type": "prop",
+   "name": "OfficeChair",
+   "bytes": 115760,
+   "git_blob_sha1": "d2e1f1c2acb886a54a3746a4d68b5aa7eaf09f38",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d2e1f1c2acb886a54a3746a4d68b5aa7eaf09f38"
+   }
+  },
+  {
+   "path": "public/models/props/ShortCloset.glb",
+   "type": "stage",
+   "name": "ShortCloset",
+   "bytes": 223944,
+   "git_blob_sha1": "b2035a4b41c7d0dbe51a86aed9e3c5a0516c1848",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "props",
+    "public",
+    "stage"
+   ],
+   "metrics": {
+    "git_blob_sha1": "b2035a4b41c7d0dbe51a86aed9e3c5a0516c1848"
+   }
+  },
+  {
+   "path": "public/models/props/Sofa.glb",
+   "type": "prop",
+   "name": "Sofa",
+   "bytes": 129812,
+   "git_blob_sha1": "9b96288abb21f287e6be26dbf8ba988637b5d500",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9b96288abb21f287e6be26dbf8ba988637b5d500"
+   }
+  },
+  {
+   "path": "public/models/props/Sofa2.glb",
+   "type": "prop",
+   "name": "Sofa2",
+   "bytes": 200528,
+   "git_blob_sha1": "2834e47dd9b2bd198bde15182b85914b0e53c530",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2834e47dd9b2bd198bde15182b85914b0e53c530"
+   }
+  },
+  {
+   "path": "public/models/props/Sofa3.glb",
+   "type": "prop",
+   "name": "Sofa3",
+   "bytes": 210980,
+   "git_blob_sha1": "d7b6582cdfac9cb2b2509fbce3b6c7c41a4b502b",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d7b6582cdfac9cb2b2509fbce3b6c7c41a4b502b"
+   }
+  },
+  {
+   "path": "public/models/props/Sofa_individual.glb",
+   "type": "prop",
+   "name": "Sofa_individual",
+   "bytes": 140544,
+   "git_blob_sha1": "3276534c44c6f06ff23007fbbc58ffa6097008ff",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3276534c44c6f06ff23007fbbc58ffa6097008ff"
+   }
+  },
+  {
+   "path": "public/models/props/Stool.glb",
+   "type": "prop",
+   "name": "Stool",
+   "bytes": 30508,
+   "git_blob_sha1": "2060c6a8d8eeb599147bb56c7e1f8aa96c09f5b7",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2060c6a8d8eeb599147bb56c7e1f8aa96c09f5b7"
+   }
+  },
+  {
+   "path": "public/models/props/Table.glb",
+   "type": "prop",
+   "name": "Table",
+   "bytes": 52156,
+   "git_blob_sha1": "a6e758ad0b784e9d36a43b5fadf6f271b02c47ea",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a6e758ad0b784e9d36a43b5fadf6f271b02c47ea"
+   }
+  },
+  {
+   "path": "public/models/props/Table2.glb",
+   "type": "prop",
+   "name": "Table2",
+   "bytes": 73616,
+   "git_blob_sha1": "3634233b1cf7e0051b9e993ca70f7d05486cf258",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "props",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3634233b1cf7e0051b9e993ca70f7d05486cf258"
+   }
+  },
+  {
+   "path": "public/models/weapons/Arrow.glb",
+   "type": "prop",
+   "name": "Arrow",
+   "bytes": 16828,
+   "git_blob_sha1": "36cd59c5908a6b0ff890fddc967a3dc38c96ec29",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "36cd59c5908a6b0ff890fddc967a3dc38c96ec29"
+   }
+  },
+  {
+   "path": "public/models/weapons/Axe.glb",
+   "type": "prop",
+   "name": "Axe",
+   "bytes": 63764,
+   "git_blob_sha1": "f3e800ffba303f8f57f0f2511e1aa4026c34558a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "f3e800ffba303f8f57f0f2511e1aa4026c34558a"
+   }
+  },
+  {
+   "path": "public/models/weapons/Axe_Double.glb",
+   "type": "prop",
+   "name": "Axe_Double",
+   "bytes": 101596,
+   "git_blob_sha1": "ca5c95baa599e2ff59c1b2ade231571d6536a05f",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ca5c95baa599e2ff59c1b2ade231571d6536a05f"
+   }
+  },
+  {
+   "path": "public/models/weapons/Axe_Small.glb",
+   "type": "prop",
+   "name": "Axe_Small",
+   "bytes": 54740,
+   "git_blob_sha1": "da2ae71651f7a21828b76d63e000c0455ca7e679",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "da2ae71651f7a21828b76d63e000c0455ca7e679"
+   }
+  },
+  {
+   "path": "public/models/weapons/Bow_Evil.glb",
+   "type": "prop",
+   "name": "Bow_Evil",
+   "bytes": 44556,
+   "git_blob_sha1": "625b6932b09ed1ad1c6395474c92a5bcef023538",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "625b6932b09ed1ad1c6395474c92a5bcef023538"
+   }
+  },
+  {
+   "path": "public/models/weapons/Bow_Golden.glb",
+   "type": "prop",
+   "name": "Bow_Golden",
+   "bytes": 45448,
+   "git_blob_sha1": "5a1f9dea8ee895006ef4e2493c09bdeb3cd0c61a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5a1f9dea8ee895006ef4e2493c09bdeb3cd0c61a"
+   }
+  },
+  {
+   "path": "public/models/weapons/Bow_Wooden.glb",
+   "type": "prop",
+   "name": "Bow_Wooden",
+   "bytes": 42668,
+   "git_blob_sha1": "ed8ba33364cdd631dc3b615c033867ccc144d5be",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "ed8ba33364cdd631dc3b615c033867ccc144d5be"
+   }
+  },
+  {
+   "path": "public/models/weapons/Bow_Wooden2.glb",
+   "type": "prop",
+   "name": "Bow_Wooden2",
+   "bytes": 39308,
+   "git_blob_sha1": "0a8bc695eeb35fb10754b24d3b529cc48a3ffc35",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "0a8bc695eeb35fb10754b24d3b529cc48a3ffc35"
+   }
+  },
+  {
+   "path": "public/models/weapons/Claymore.glb",
+   "type": "prop",
+   "name": "Claymore",
+   "bytes": 54980,
+   "git_blob_sha1": "7e2bc34db535a5983012c09930a1ffd3b1cce720",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7e2bc34db535a5983012c09930a1ffd3b1cce720"
+   }
+  },
+  {
+   "path": "public/models/weapons/Dagger.glb",
+   "type": "prop",
+   "name": "Dagger",
+   "bytes": 43740,
+   "git_blob_sha1": "2d2f3ff09a4c97879384f81ce03bd83ac068ed7c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "2d2f3ff09a4c97879384f81ce03bd83ac068ed7c"
+   }
+  },
+  {
+   "path": "public/models/weapons/Dagger_2.glb",
+   "type": "prop",
+   "name": "Dagger_2",
+   "bytes": 40368,
+   "git_blob_sha1": "bfa7f2fed8e3d3be18d7a5d6b7342a7fd3db2af1",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "bfa7f2fed8e3d3be18d7a5d6b7342a7fd3db2af1"
+   }
+  },
+  {
+   "path": "public/models/weapons/Hammer_Double.glb",
+   "type": "prop",
+   "name": "Hammer_Double",
+   "bytes": 105748,
+   "git_blob_sha1": "7b3f80d837776c7fd33fa99c6dec6229afc67f74",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "7b3f80d837776c7fd33fa99c6dec6229afc67f74"
+   }
+  },
+  {
+   "path": "public/models/weapons/Hammer_Small.glb",
+   "type": "prop",
+   "name": "Hammer_Small",
+   "bytes": 82540,
+   "git_blob_sha1": "9b6d6ebc4b9b98fc70c48c81c1478614d1e98c0a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "9b6d6ebc4b9b98fc70c48c81c1478614d1e98c0a"
+   }
+  },
+  {
+   "path": "public/models/weapons/Scythe.glb",
+   "type": "prop",
+   "name": "Scythe",
+   "bytes": 75252,
+   "git_blob_sha1": "be496056bbaaf22576ef77121bcd1402d8d8baa5",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "be496056bbaaf22576ef77121bcd1402d8d8baa5"
+   }
+  },
+  {
+   "path": "public/models/weapons/Shield_Celtic_Golden.glb",
+   "type": "prop",
+   "name": "Shield_Celtic_Golden",
+   "bytes": 47584,
+   "git_blob_sha1": "e8f8bb1e1103bff4377bb2032f6e68f69176d3d2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "e8f8bb1e1103bff4377bb2032f6e68f69176d3d2"
+   }
+  },
+  {
+   "path": "public/models/weapons/Shield_Heater.glb",
+   "type": "prop",
+   "name": "Shield_Heater",
+   "bytes": 97820,
+   "git_blob_sha1": "da6627ef6a41898013b944f330a30f413eb8985a",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "da6627ef6a41898013b944f330a30f413eb8985a"
+   }
+  },
+  {
+   "path": "public/models/weapons/Shield_Heater_2.glb",
+   "type": "prop",
+   "name": "Shield_Heater_2",
+   "bytes": 63424,
+   "git_blob_sha1": "3a46607aa4d38044cfb453ebc7d26bb01df3a65c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "3a46607aa4d38044cfb453ebc7d26bb01df3a65c"
+   }
+  },
+  {
+   "path": "public/models/weapons/Shield_Round.glb",
+   "type": "prop",
+   "name": "Shield_Round",
+   "bytes": 60448,
+   "git_blob_sha1": "1b2884b6a6ada7a4519d58accf9d7bc720ef5c54",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "1b2884b6a6ada7a4519d58accf9d7bc720ef5c54"
+   }
+  },
+  {
+   "path": "public/models/weapons/Shield_Round_2.glb",
+   "type": "prop",
+   "name": "Shield_Round_2",
+   "bytes": 69492,
+   "git_blob_sha1": "178a5aa7e51d086e0f57c589982ff11e4783ef5c",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "178a5aa7e51d086e0f57c589982ff11e4783ef5c"
+   }
+  },
+  {
+   "path": "public/models/weapons/Spear.glb",
+   "type": "prop",
+   "name": "Spear",
+   "bytes": 69892,
+   "git_blob_sha1": "32453de78544e74b4461b25482cd86b3252970ae",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "32453de78544e74b4461b25482cd86b3252970ae"
+   }
+  },
+  {
+   "path": "public/models/weapons/Sword.glb",
+   "type": "prop",
+   "name": "Sword",
+   "bytes": 48384,
+   "git_blob_sha1": "d79773820a686fd56c9c76eb38aeca2706adcb75",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d79773820a686fd56c9c76eb38aeca2706adcb75"
+   }
+  },
+  {
+   "path": "public/models/weapons/Sword_2.glb",
+   "type": "prop",
+   "name": "Sword_2",
+   "bytes": 54156,
+   "git_blob_sha1": "a291d99aff3ec173fa1ae4cca2e29607ee259aa2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "a291d99aff3ec173fa1ae4cca2e29607ee259aa2"
+   }
+  },
+  {
+   "path": "public/models/weapons/Sword_Big.glb",
+   "type": "prop",
+   "name": "Sword_Big",
+   "bytes": 50336,
+   "git_blob_sha1": "5485c518b599d6ef0cc8dea6a02e3cadca9849d2",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "5485c518b599d6ef0cc8dea6a02e3cadca9849d2"
+   }
+  },
+  {
+   "path": "public/models/weapons/Sword_Golden.glb",
+   "type": "prop",
+   "name": "Sword_Golden",
+   "bytes": 58220,
+   "git_blob_sha1": "283303c890ba2d081ecd9cc01cef541b541572b3",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "models",
+    "prop",
+    "public",
+    "weapons"
+   ],
+   "metrics": {
+    "git_blob_sha1": "283303c890ba2d081ecd9cc01cef541b541572b3"
+   }
+  },
+  {
+   "path": "public/motion/bank.json",
+   "type": "motion",
+   "name": "bank",
+   "bytes": 662551,
+   "git_blob_sha1": "fe190d31664de323228d7c2f779209729bac1849",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public"
+   ],
+   "metrics": {
+    "git_blob_sha1": "fe190d31664de323228d7c2f779209729bac1849"
+   }
+  },
+  {
+   "path": "public/motion/ual/AnimationLibrary_Godot_Standard.gltf",
+   "type": "motion",
+   "name": "AnimationLibrary_Godot_Standard",
+   "bytes": 2459987,
+   "git_blob_sha1": "d9e132ad1d41089f8f96488775829d220a4beb05",
+   "sha256": "UNKNOWN",
+   "license": "PROPRIETARY-TRIPPEDD",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public",
+    "ual"
+   ],
+   "metrics": {
+    "git_blob_sha1": "d9e132ad1d41089f8f96488775829d220a4beb05"
+   }
+  },
+  {
+   "path": "public/motion/ual/UAL1_Standard.glb",
+   "type": "motion",
+   "name": "UAL1_Standard",
+   "bytes": 7441024,
+   "git_blob_sha1": "70670eb48b48dee32cad2228820c51850fb1705e",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public",
+    "ual"
+   ],
+   "metrics": {
+    "git_blob_sha1": "70670eb48b48dee32cad2228820c51850fb1705e"
+   }
+  },
+  {
+   "path": "public/motion/ual/UAL2_Standard.glb",
+   "type": "motion",
+   "name": "UAL2_Standard",
+   "bytes": 7914300,
+   "git_blob_sha1": "563a38e4070ecb3de3e377a82202595d5420ff30",
+   "sha256": "UNKNOWN",
+   "license": "UNKNOWN-third-party (verify)",
+   "protected": true,
+   "tags": [
+    "motion",
+    "public",
+    "ual"
+   ],
+   "metrics": {
+    "git_blob_sha1": "563a38e4070ecb3de3e377a82202595d5420ff30"
+   }
+  }
+ ]
+}

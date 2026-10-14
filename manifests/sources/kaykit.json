@@ -1,0 +1,171 @@
+{
+ "description": "KayKit packs from official KayKit-Game-Assets GitHub (GLB/glTF subset); CC0",
+ "items": [
+  {
+   "source": "github",
+   "asset_id": "KayKit-Dungeon-Remastered-1.0",
+   "repo": "KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(\\.(glb|gltf|bin)$|textures?/.*\\.png$|LICEN[SC]E|README)",
+   "tags": [
+    "dungeon",
+    "fantasy"
+   ],
+   "authors": [
+    "Kay Lousberg (www.kaylousberg.com)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "repo LICENSE / License.txt (CC0 1.0); kaylousberg.itch.io asset license CC0",
+   "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  {
+   "source": "github",
+   "asset_id": "KayKit-City-Builder-Bits-1.0",
+   "repo": "KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(\\.(glb|gltf|bin)$|textures?/.*\\.png$|LICEN[SC]E|README)",
+   "tags": [
+    "city",
+    "roads"
+   ],
+   "authors": [
+    "Kay Lousberg (www.kaylousberg.com)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "repo LICENSE / License.txt (CC0 1.0); kaylousberg.itch.io asset license CC0",
+   "source_url": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0"
+  },
+  {
+   "source": "github",
+   "asset_id": "KayKit-Character-Pack-Skeletons-1.0",
+   "repo": "KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+   "kind": "pack",
+   "group": "characters",
+   "keep": "(\\.(glb|gltf|bin)$|textures?/.*\\.png$|LICEN[SC]E|README)",
+   "tags": [
+    "character",
+    "rigged",
+    "skeleton"
+   ],
+   "authors": [
+    "Kay Lousberg (www.kaylousberg.com)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "repo LICENSE / License.txt (CC0 1.0); kaylousberg.itch.io asset license CC0",
+   "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0"
+  },
+  {
+   "source": "github",
+   "asset_id": "KayKit-Restaurant-Bits-1.0",
+   "repo": "KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(\\.(glb|gltf|bin)$|textures?/.*\\.png$|LICEN[SC]E|README)",
+   "tags": [
+    "restaurant",
+    "interior",
+    "food"
+   ],
+   "authors": [
+    "Kay Lousberg (www.kaylousberg.com)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "repo LICENSE / License.txt (CC0 1.0); kaylousberg.itch.io asset license CC0",
+   "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0"
+  },
+  {
+   "source": "github",
+   "asset_id": "KayKit-Space-Base-Bits-1.0",
+   "repo": "KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(\\.(glb|gltf|bin)$|textures?/.*\\.png$|LICEN[SC]E|README)",
+   "tags": [
+    "space",
+    "sci-fi",
+    "base"
+   ],
+   "authors": [
+    "Kay Lousberg (www.kaylousberg.com)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "repo LICENSE / License.txt (CC0 1.0); kaylousberg.itch.io asset license CC0",
+   "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0"
+  },
+  {
+   "source": "github",
+   "asset_id": "KayKit-Prototype-Bits-1.0",
+   "repo": "KayKit-Game-Assets/KayKit-Prototype-Bits-1.0",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(\\.(glb|gltf|bin)$|textures?/.*\\.png$|LICEN[SC]E|README)",
+   "tags": [
+    "prototype",
+    "blockout"
+   ],
+   "authors": [
+    "Kay Lousberg (www.kaylousberg.com)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "repo LICENSE / License.txt (CC0 1.0); kaylousberg.itch.io asset license CC0",
+   "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0"
+  },
+  {
+   "source": "github",
+   "asset_id": "KayKit-Halloween-Bits-1.0",
+   "repo": "KayKit-Game-Assets/KayKit-Halloween-Bits-1.0",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(\\.(glb|gltf|bin)$|textures?/.*\\.png$|LICEN[SC]E|README)",
+   "tags": [
+    "halloween",
+    "horror"
+   ],
+   "authors": [
+    "Kay Lousberg (www.kaylousberg.com)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "repo LICENSE / License.txt (CC0 1.0); kaylousberg.itch.io asset license CC0",
+   "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0"
+  },
+  {
+   "source": "github",
+   "asset_id": "KayKit-Furniture-Bits-1.0",
+   "repo": "KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(\\.(glb|gltf|bin)$|textures?/.*\\.png$|LICEN[SC]E|README)",
+   "tags": [
+    "furniture",
+    "interior"
+   ],
+   "authors": [
+    "Kay Lousberg (www.kaylousberg.com)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "repo LICENSE / License.txt (CC0 1.0); kaylousberg.itch.io asset license CC0",
+   "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0"
+  },
+  {
+   "source": "github",
+   "asset_id": "KayKit-Medieval-Hexagon-Pack-1.0",
+   "repo": "KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "kind": "pack",
+   "group": "env/model",
+   "keep": "(\\.(glb|gltf|bin)$|textures?/.*\\.png$|LICEN[SC]E|README)",
+   "tags": [
+    "medieval",
+    "hex",
+    "terrain"
+   ],
+   "authors": [
+    "Kay Lousberg (www.kaylousberg.com)"
+   ],
+   "license": "CC0-1.0",
+   "license_evidence": "repo LICENSE / License.txt (CC0 1.0); kaylousberg.itch.io asset license CC0",
+   "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0"
+  }
+ ]
+}
