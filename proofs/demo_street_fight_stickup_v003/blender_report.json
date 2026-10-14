@@ -1,0 +1,46 @@
+{
+ "scene": "demo_street_fight_stickup",
+ "characters": [
+  {
+   "name": "Stick-Up",
+   "glb": "/workspace/vten-main-audit/public/models/STICKUP.glb",
+   "height_m_raw": 2.0,
+   "bind_health": {
+    "mean_lever_m": 0.195,
+    "pct_over_40cm": 3.3,
+    "samples": 1805,
+    "verdict": "OK"
+   },
+   "scale": 0.925,
+   "rest_facing": [
+    1.0,
+    0.0
+   ],
+   "auto_face_deg": -90.0,
+   "retarget": {
+    "frames": 241,
+    "scale": 0.0567,
+    "out_range": [
+     1,
+     241
+    ],
+    "unmapped_semantic": [
+     "spine2"
+    ],
+    "auto_yaw_deg": 0.0,
+    "clip": "/workspace/oss-anim-staging/cmu-mocap-bvh/bvh/014/14_01.bvh",
+    "source_range": [
+     240,
+     1440
+    ],
+    "step": 5
+   }
+  }
+ ],
+ "warnings": [],
+ "frames": [
+  1,
+  240
+ ],
+ "engine": "CYCLES"
+}

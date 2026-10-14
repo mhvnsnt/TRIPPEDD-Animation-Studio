@@ -1,0 +1,65 @@
+{
+ "file": "/workspace/studio-pipeline/renders/demo_street_fight_stickup/v003/demo_street_fight_stickup.mp4",
+ "sha256": "2877e5a773b881b9a56c1d819a6721d44f00b2daaee5a4093ee4d4aa3184b872",
+ "bytes": 17828624,
+ "duration_s": 10.0,
+ "video": {
+  "codec_name": "h264",
+  "width": 960,
+  "height": 540,
+  "r_frame_rate": "24/1",
+  "nb_frames": "240",
+  "pix_fmt": "yuv420p"
+ },
+ "audio": {
+  "codec_name": "aac",
+  "sample_rate": "48000",
+  "channels": 2
+ },
+ "loudness": {
+  "integrated_lufs": -14.8,
+  "true_peak_dbfs": -0.9
+ },
+ "check_frames": [
+  {
+   "t": 0.833,
+   "path": "/workspace/studio-pipeline/renders/demo_street_fight_stickup/v003/demo_street_fight_stickup_proof/check_00_000.83s.png",
+   "sha256": "293df8b5498cbe77030c7ea6f52fc6b2cfca76610a7591919af777d52c7e32d3",
+   "bytes": 728433
+  },
+  {
+   "t": 2.5,
+   "path": "/workspace/studio-pipeline/renders/demo_street_fight_stickup/v003/demo_street_fight_stickup_proof/check_01_002.50s.png",
+   "sha256": "3e08be8ec300cfae770c9861ea3335d687281d2a46f4158a0475b79ec95e6d4a",
+   "bytes": 705582
+  },
+  {
+   "t": 4.167,
+   "path": "/workspace/studio-pipeline/renders/demo_street_fight_stickup/v003/demo_street_fight_stickup_proof/check_02_004.17s.png",
+   "sha256": "afa6914dbb896b6e5408a45a3ad87b9c45824d8331a4b246d4d37902074cc2cb",
+   "bytes": 735582
+  },
+  {
+   "t": 5.833,
+   "path": "/workspace/studio-pipeline/renders/demo_street_fight_stickup/v003/demo_street_fight_stickup_proof/check_03_005.83s.png",
+   "sha256": "76075fc4634b1ed9e11e5d5c69708ead97d769c96e74a24bd255971bca1c9913",
+   "bytes": 760901
+  },
+  {
+   "t": 7.5,
+   "path": "/workspace/studio-pipeline/renders/demo_street_fight_stickup/v003/demo_street_fight_stickup_proof/check_04_007.50s.png",
+   "sha256": "5624d2816ba0576dba0812e332095093517a3e600a610951bedf406a46f4b70e",
+   "bytes": 711396
+  },
+  {
+   "t": 9.167,
+   "path": "/workspace/studio-pipeline/renders/demo_street_fight_stickup/v003/demo_street_fight_stickup_proof/check_05_009.17s.png",
+   "sha256": "753bbe395359f7591f73aa24130dd5642e7e6d31588df162e08ef8f1c6126644",
+   "bytes": 642656
+  }
+ ],
+ "contact_sheet": "/workspace/studio-pipeline/renders/demo_street_fight_stickup/v003/demo_street_fight_stickup_proof/contact_sheet.jpg",
+ "contact_sheet_sha256": "2da806e5db95ee959698e2d477fb1cb5bb61077434c932912328a4428445d280",
+ "byte_verification": "PASS",
+ "visual_qc": "QC_PENDING"
+}

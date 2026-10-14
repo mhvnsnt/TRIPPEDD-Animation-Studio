@@ -1,0 +1,155 @@
+[
+ {
+  "kind": "hdri",
+  "ref": "library:env/hdri/polyhaven/cobblestone_street_night/cobblestone_street_night_2k.hdr",
+  "path": "/workspace/studio-pipeline/library/env/hdri/polyhaven/cobblestone_street_night/cobblestone_street_night_2k.hdr",
+  "sha256": "e3c95d049ea26dc5d54b24a2904bfdd1929fac65d655e83328dfb958715e779a"
+ },
+ {
+  "kind": "texture-set",
+  "ref": "library:env/texture/polyhaven/asphalt_01",
+  "path": "/workspace/studio-pipeline/library/env/texture/polyhaven/asphalt_01",
+  "sha256": null
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Street_4Lane.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Street_4Lane.gltf",
+  "sha256": "ac7c9b2043a7f9f7c8f0230965db056b8a58d04d568ca329ca0ebd29a46d8f1c"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Street_4Lane.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Street_4Lane.gltf",
+  "sha256": "ac7c9b2043a7f9f7c8f0230965db056b8a58d04d568ca329ca0ebd29a46d8f1c"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/polyhaven/street_lamp_02/street_lamp_02_1k.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/polyhaven/street_lamp_02/street_lamp_02_1k.gltf",
+  "sha256": "3a8a42486c5dc4538a8b44aeeef502c64a1c9d0d42fa5610e37886c355337ff8"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/polyhaven/Barrel_01/Barrel_01_1k.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/polyhaven/Barrel_01/Barrel_01_1k.gltf",
+  "sha256": "e084945dedd6a3379c6f3e97842cac89df7169797707e123a5e5b42c135d6888"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/polyhaven/Barrel_02/Barrel_02_1k.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/polyhaven/Barrel_02/Barrel_02_1k.gltf",
+  "sha256": "82204368af4d7211c440e7ebcd30979f48ba349d4439f3bf0212f86d4ba5d9d8"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/polyhaven/cardboard_box_01/cardboard_box_01_1k.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/polyhaven/cardboard_box_01/cardboard_box_01_1k.gltf",
+  "sha256": "6038bcc5bba5a08a5f6643a265977e37e3d14553e62981e144c33a89f10b78e1"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/polyhaven/utility_box_02/utility_box_02_1k.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/polyhaven/utility_box_02/utility_box_02_1k.gltf",
+  "sha256": "d3f87ce0852709498602f6a096be99a9e13f0ac2619f99edcebad9e89f9faf00"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/polyhaven/exterior_aircon_unit/exterior_aircon_unit_1k.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/polyhaven/exterior_aircon_unit/exterior_aircon_unit_1k.gltf",
+  "sha256": "f19d85c76948903047c2846068aeaa376d5e956a410675268cb6cb6aac5d97c2"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/polyhaven/WetFloorSign_01/WetFloorSign_01_1k.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/polyhaven/WetFloorSign_01/WetFloorSign_01_1k.gltf",
+  "sha256": "ba5b10d2de7bb60b77dc3e44a96446181a078e35597947a490a4b6de906059e4"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Sidewalk_Straight_3m.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Sidewalk_Straight_3m.gltf",
+  "sha256": "ecfc8c7c7b802afd0a6171409d05abc887162c2030e9d012bc89549f33e76c5f"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Brick_Window_Square_Single.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Brick_Window_Square_Single.gltf",
+  "sha256": "64b21d1bbe6a320095c69bd521d2e2c0f7f7586fe86c73765ff89607664625b4"
+ },
+ {
+  "kind": "set-piece",
+  "ref": "library:env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Brick_Plain_3.gltf",
+  "path": "/workspace/studio-pipeline/library/env/model/itch/downtown-city-megakit/Exports/glTF (Godot)/Brick_Plain_3.gltf",
+  "sha256": "bc86dfb9e5bb4d6fa4e7c38fd541a5b82ce8d9eb99557ce6228b480c68552bba"
+ },
+ {
+  "kind": "character",
+  "ref": "box:vten-main-audit/public/models/STICKUP.glb",
+  "path": "/workspace/vten-main-audit/public/models/STICKUP.glb",
+  "sha256": "6c5fc8a41298e60e03e33a27986185ee91408c8184b84655397f669482ba89df"
+ },
+ {
+  "kind": "clip",
+  "ref": [
+   "box:oss-anim-staging/cmu-mocap-bvh/bvh/014/14_01.bvh",
+   "library:motion/cmu/github_files/cmu-014/14_01.bvh"
+  ],
+  "path": "/workspace/oss-anim-staging/cmu-mocap-bvh/bvh/014/14_01.bvh",
+  "sha256": "8eb8626892235ec66f815e7950cbba9e3d9a01a8556dd36c56a336fcab81952e"
+ },
+ {
+  "kind": "vfx",
+  "ref": "library:vfx/kenney/smoke-particles/PNG/White puff/whitePuff00.png",
+  "path": "/workspace/studio-pipeline/library/vfx/kenney/smoke-particles/PNG/White puff/whitePuff00.png",
+  "sha256": "33f894c2279bee9f77874dbfa3c0e9f071a0ee5e1a7065dcc40196029d699f58"
+ },
+ {
+  "kind": "vfx",
+  "ref": "library:vfx/kenney/smoke-particles/PNG/White puff/whitePuff05.png",
+  "path": "/workspace/studio-pipeline/library/vfx/kenney/smoke-particles/PNG/White puff/whitePuff05.png",
+  "sha256": "a2953f2f27bc5a52ee835fc9614ed68bbe3204cc2894d3ce505747db42c22121"
+ },
+ {
+  "kind": "vfx",
+  "ref": "library:vfx/kenney/smoke-particles/PNG/White puff/whitePuff10.png",
+  "path": "/workspace/studio-pipeline/library/vfx/kenney/smoke-particles/PNG/White puff/whitePuff10.png",
+  "sha256": "615585e00afc6b0f3126d9755397ad343756811d599f1d0a758afa63a420dd4d"
+ },
+ {
+  "kind": "vfx",
+  "ref": "library:vfx/kenney/particle-pack/PNG (Transparent)/flare_01.png",
+  "path": "/workspace/studio-pipeline/library/vfx/kenney/particle-pack/PNG (Transparent)/flare_01.png",
+  "sha256": "254f5bd4f0548612bf29305d27899efdee8cb8d8306292761ebbddebd3e57935"
+ },
+ {
+  "kind": "music",
+  "ref": "library:audio/music/oga/boss-battle-2-symphonic-metal/boss_battle_#2_metal_pack/boss_battle_#2_metal_opening.wav",
+  "path": "/workspace/studio-pipeline/library/audio/music/oga/boss-battle-2-symphonic-metal/boss_battle_#2_metal_pack/boss_battle_#2_metal_opening.wav",
+  "sha256": "485326bbc833a9255d8080279d7f8a4448ee7ded569baff03276f0ee497886bd"
+ },
+ {
+  "kind": "sfx",
+  "ref": "library:audio/sfx/oga/scifi-city-ambient-loop/busy_cyberworld.ogg",
+  "path": "/workspace/studio-pipeline/library/audio/sfx/oga/scifi-city-ambient-loop/busy_cyberworld.ogg",
+  "sha256": "db06a538d562b031771f791fe1f5798037030f97dc13d94664b1d7087018ac51"
+ },
+ {
+  "kind": "sfx",
+  "ref": [
+   "box:oss-anim-staging/audio/kenney/impact-sounds/extracted/Audio/impactPunch_heavy_004.ogg",
+   "library:audio/sfx/kenney/impact-sounds/Audio/impactPunch_heavy_004.ogg"
+  ],
+  "path": "/workspace/oss-anim-staging/audio/kenney/impact-sounds/extracted/Audio/impactPunch_heavy_004.ogg",
+  "sha256": "f4c0c3eb8ab6517583b8218ed03f28923d1b687379aab4c1d5a6d4c10cf8e500"
+ },
+ {
+  "kind": "sfx",
+  "ref": [
+   "box:oss-anim-staging/audio/kenney/impact-sounds/extracted/Audio/impactPunch_heavy_000.ogg",
+   "library:audio/sfx/kenney/impact-sounds/Audio/impactPunch_heavy_000.ogg"
+  ],
+  "path": "/workspace/oss-anim-staging/audio/kenney/impact-sounds/extracted/Audio/impactPunch_heavy_000.ogg",
+  "sha256": "b33a8f14068aec24ec69ba85e5e87fdc41228975f6a1a3e44a6e7d6fc3d9f8d8"
+ }
+]
