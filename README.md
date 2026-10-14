@@ -43,7 +43,28 @@ Needs Blender 4.2 LTS (`STUDIO_BLENDER=/path/to/blender`), ffmpeg/ffprobe, pytho
 | `entrance.yaml` | wrestler walk-on toward camera: pyro sparks, strobes, smoke, lower third |
 
 ## Library at a glance
-@@STATS@@
+28924 cataloged assets (2026-10-08T00:37:56-0400). Run `find_asset.py --stats` for live numbers.
+
+| type | count |
+|---|---:|
+| character | 997 |
+| clip-baked | 456 |
+| clip-pack | 23 |
+| font | 106 |
+| hdri | 129 |
+| mocap | 1552 |
+| model | 4511 |
+| motion | 3331 |
+| music | 51 |
+| prop | 289 |
+| rigged-model | 10 |
+| set | 1 |
+| sfx | 1535 |
+| stage | 769 |
+| texture-set | 212 |
+| ui-sprite | 2992 |
+| vfx-sprite | 11831 |
+| video | 129 |
 
 ## Layout
 `manifests/` source manifests (+ `core.json`) · `library/` fetched assets (gitignored) · `catalog/` catalog + repo indexes · `retarget/` · `render/` (Blender scene builder, three.js quick-pass archive) ·
