@@ -1,0 +1,12 @@
+# third-party binaries are fetched, never committed (fetch_assets.py rebuilds library/)
+library/
+renders/
+logs/
+.venv/
+tools/node/node_modules/
+catalog/.hash_cache.json
+_tmp/
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
