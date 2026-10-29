@@ -1,0 +1,1843 @@
+{
+ "schema": "trippedd.reference-source-kit/v1",
+ "id": "gumball",
+ "title": "Gumball Flash puppet archive (house-style source kit)",
+ "built": "2026-10-29",
+ "status": "REFERENCE_ONLY",
+ "source_repo": "mhvnsnt/cn-gigaleak-gumball",
+ "source_repo_main_commit": "9da915b4cc4c67c963395679c83e011e8555203d",
+ "license": {
+  "status": "UNKNOWN",
+  "evidence": [
+   "No LICENSE file exists anywhere in mhvnsnt/cn-gigaleak-gumball (recursive git tree of main checked 2026-10-29).",
+   "TRIPPEDD-Animation-Studio/AGENTS.md: only CC0 / CC-BY / MIT / Apache / BSD / OFL / CMU free-use may go to production; unclear sources go to _reference_only/ and are never fetched into library/.",
+   "Source repo README.md: 'Production materials from the Cartoon Network gigaleak (October 2026). For study purposes only.' No license stated.",
+   "Every Gumball release body repeats 'Study only' / no license terms."
+  ],
+  "production_use": "PROHIBITED - reference/study only; must not appear in a shipped render or product.",
+  "redistribution": "DO_NOT_REDISTRIBUTE - the router fetches into a local cache for the account holder's own study only.",
+  "derivative_rule": "Per WORKING-METHOD.md (all four repos): source material is a construction kit - rig systems, conventions, pipelines. Proprietary characters, character names, logos and branding are replaced with original TRIPPEDD material."
+ },
+ "summary": "Four release packages + the in-tree production guides. The verified .fla counts are 62 (Gumball_S2_Rigs.zip, central directory parsed), 71 (CN-Leaks-001-gumball.zip, release-body reported), 138 (Gumball_leaks.rar interior, torrent listing). The '2,419 rigs' figure that circulated in a 2026-10-29 repo audit is REFUTED - see count_correction.",
+ "count_correction": {
+  "reported_elsewhere": "2,419 Gumball FLA rigs (mhvnsnt/agent-ops wizard-gang-real-anim-repo-audit-2026-10-29.md, attributed to gumball-leak-v1 as a 'pull-record interior census')",
+  "verdict": "REFUTED - do not use the 2,419 figure.",
+  "why": "gumball-leak-v1's archive has 1,893 entries TOTAL in its torrent listing (138 .fla), so it cannot contain 2,419 .fla. The dedicated FLA archive (Gumball Flash.rar) has 255 entries total per Internet Archive metadata. The S2 rigs zip has 62 .fla in its parsed central directory."
+ },
+ "routes": [
+  {
+   "id": "gumball-s2-rigs-zip",
+   "kind": "github_release_assets",
+   "required": true,
+   "description": "The headline S2 puppet package: Gumball_S2_Rigs.zip from DRAFT release untagged-1676e192ae8c72e95791. Central directory parsed 2026-10-29: 132 entries - 62 .fla, 53 .swf, 8 .jpg, 8 .db, 1 .png; 780,668,303 B uncompressed. 14 of the .fla are ORIGINAL_PUPPET masters; the rest are shot cleanup/key-animation scene files and support parts.",
+   "repo": "mhvnsnt/cn-gigaleak-gumball",
+   "release": {
+    "release_id": 412768250,
+    "tag_name": "untagged-1676e192ae8c72e95791",
+    "release_name": "Gumball S2 Rigs \u2014 gigaleak pull v1",
+    "draft": true,
+    "prerelease": false,
+    "html_url": "https://github.com/mhvnsnt/cn-gigaleak-gumball/releases/tag/untagged-1676e192ae8c72e95791",
+    "asset_count": 2,
+    "total_bytes": 2395533875
+   },
+   "assets": [
+    {
+     "asset_id": 641213637,
+     "name": "Gumball_S2_Rigs.zip",
+     "bytes": 685983662,
+     "sha256": "b0fc20ccdf20e1db5733a13ad0fe231c10b62988d9f5464459ad4d41c8648809",
+     "state": "uploaded"
+    }
+   ],
+   "destination_subdir": "gumball/s2-rigs",
+   "interior_catalog": {
+    "entry_count": 132,
+    "extension_counts": {
+     ".fla": 62,
+     ".png": 1,
+     ".jpg": 8,
+     ".swf": 53,
+     ".db": 8
+    },
+    "uncompressed_bytes": 780668303,
+    "original_puppet_fla_count": 14,
+    "original_puppet_fla": [
+     "GB200_HECTOR_ORIGINAL_PUPPET_V001_CS3.fla",
+     "GB200_ORIGINAL_PUPPET_ANAIS_VERSION_002 (8).fla",
+     "GB200_ORIGINAL_PUPPET_ANAIS_VERSION_002.fla",
+     "GB200_ORIGINAL_PUPPET_DAD_VERSION_003.fla",
+     "GB200_ORIGINAL_PUPPET_DAD_VERSION_004.fla",
+     "GB200_ORIGINAL_PUPPET_DARWIN_Version002 (9).fla",
+     "GB200_ORIGINAL_PUPPET_DARWIN_Version002.fla",
+     "GB200_ORIGINAL_PUPPET_DARWIN_Version002_CS5.fla",
+     "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_001_CS3.fla",
+     "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_004.fla",
+     "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_006.fla",
+     "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_008.fla",
+     "GB200_ORIGINAL_PUPPET_MOM_VERSION_002 (10).fla",
+     "GB200_ORIGINAL_PUPPET_MOM_VERSION_002.fla"
+    ],
+    "entries": [
+     {
+      "path": "Carrie_Ghost.fla",
+      "compressed_bytes": 909961,
+      "uncompressed_bytes": 968704,
+      "method": 8,
+      "local_header_offset": 0
+     },
+     {
+      "path": "dad_1-01.png",
+      "compressed_bytes": 364379,
+      "uncompressed_bytes": 407793,
+      "method": 8,
+      "local_header_offset": 910007
+     },
+     {
+      "path": "GB200_DARWIN_HURT_BACK_KICK_SC159_FINAL.fla",
+      "compressed_bytes": 2163602,
+      "uncompressed_bytes": 2492914,
+      "method": 8,
+      "local_header_offset": 1274428
+     },
+     {
+      "path": "GB200_DARWIN_HURT_BACK_KICK_SC159_FINAL.jpg",
+      "compressed_bytes": 309240,
+      "uncompressed_bytes": 480811,
+      "method": 8,
+      "local_header_offset": 3438103
+     },
+     {
+      "path": "GB200_DARWIN_HURT_BACK_KICK_SC159_FINAL.swf",
+      "compressed_bytes": 63407,
+      "uncompressed_bytes": 63407,
+      "method": 0,
+      "local_header_offset": 3747416
+     },
+     {
+      "path": "GB200_DARWIN_HURT_HIMSELF_SC161_FINAL.fla",
+      "compressed_bytes": 2476751,
+      "uncompressed_bytes": 2732165,
+      "method": 8,
+      "local_header_offset": 3810896
+     },
+     {
+      "path": "GB200_DARWIN_HURT_HIMSELF_SC161_FINAL.jpg",
+      "compressed_bytes": 404079,
+      "uncompressed_bytes": 569561,
+      "method": 8,
+      "local_header_offset": 6287718
+     },
+     {
+      "path": "GB200_DARWIN_HURT_HIMSELF_SC161_FINAL.swf",
+      "compressed_bytes": 62684,
+      "uncompressed_bytes": 62684,
+      "method": 0,
+      "local_header_offset": 6691868
+     },
+     {
+      "path": "GB200_GUMBALL_HURT_FACEKICK_SC155_FINAL.fla",
+      "compressed_bytes": 542583,
+      "uncompressed_bytes": 687674,
+      "method": 8,
+      "local_header_offset": 6754623
+     },
+     {
+      "path": "GB200_GUMBALL_HURT_FACEKICK_SC155_FINAL.jpg",
+      "compressed_bytes": 329381,
+      "uncompressed_bytes": 501677,
+      "method": 8,
+      "local_header_offset": 7297279
+     },
+     {
+      "path": "GB200_GUMBALL_HURT_FACEKICK_SC155_FINAL.swf",
+      "compressed_bytes": 64262,
+      "uncompressed_bytes": 64262,
+      "method": 0,
+      "local_header_offset": 7626733
+     },
+     {
+      "path": "GB200_GUMBALL_HURT_FLOOR_SC160_FINAL.fla",
+      "compressed_bytes": 993608,
+      "uncompressed_bytes": 1124677,
+      "method": 8,
+      "local_header_offset": 7691068
+     },
+     {
+      "path": "GB200_GUMBALL_HURT_FLOOR_SC160_FINAL.jpg",
+      "compressed_bytes": 322381,
+      "uncompressed_bytes": 493368,
+      "method": 8,
+      "local_header_offset": 8684746
+     },
+     {
+      "path": "GB200_GUMBALL_HURT_FLOOR_SC160_FINAL.swf",
+      "compressed_bytes": 62903,
+      "uncompressed_bytes": 62903,
+      "method": 0,
+      "local_header_offset": 9007197
+     },
+     {
+      "path": "GB200_GUMBALL_HURT_HIMSELF_SC158_FINAL.fla",
+      "compressed_bytes": 1795787,
+      "uncompressed_bytes": 1982222,
+      "method": 8,
+      "local_header_offset": 9070170
+     },
+     {
+      "path": "GB200_GUMBALL_HURT_HIMSELF_SC158_FINAL.jpg",
+      "compressed_bytes": 403325,
+      "uncompressed_bytes": 564758,
+      "method": 8,
+      "local_header_offset": 10866029
+     },
+     {
+      "path": "GB200_GUMBALL_HURT_HIMSELF_SC158_FINAL.swf",
+      "compressed_bytes": 63827,
+      "uncompressed_bytes": 63827,
+      "method": 0,
+      "local_header_offset": 11269426
+     },
+     {
+      "path": "GB200_HECTOR_ORIGINAL_PUPPET_V001_CS3.fla",
+      "compressed_bytes": 321347,
+      "uncompressed_bytes": 1512448,
+      "method": 8,
+      "local_header_offset": 11333325
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_ANAIS_VERSION_002 (8).fla",
+      "compressed_bytes": 1611992,
+      "uncompressed_bytes": 1774769,
+      "method": 8,
+      "local_header_offset": 11654743
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_ANAIS_VERSION_002.fla",
+      "compressed_bytes": 1615334,
+      "uncompressed_bytes": 1774830,
+      "method": 8,
+      "local_header_offset": 13266812
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_ANAIS_VERSION_002.swf",
+      "compressed_bytes": 84483,
+      "uncompressed_bytes": 84483,
+      "method": 0,
+      "local_header_offset": 14882219
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_DAD_VERSION_003.fla",
+      "compressed_bytes": 738044,
+      "uncompressed_bytes": 769114,
+      "method": 8,
+      "local_header_offset": 14966775
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_DAD_VERSION_003.swf",
+      "compressed_bytes": 90663,
+      "uncompressed_bytes": 90663,
+      "method": 0,
+      "local_header_offset": 15704890
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_DAD_VERSION_004.fla",
+      "compressed_bytes": 1763660,
+      "uncompressed_bytes": 1799182,
+      "method": 8,
+      "local_header_offset": 15795624
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_DARWIN_Version002 (9).fla",
+      "compressed_bytes": 1978852,
+      "uncompressed_bytes": 2117057,
+      "method": 8,
+      "local_header_offset": 17559355
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_DARWIN_Version002.fla",
+      "compressed_bytes": 1879664,
+      "uncompressed_bytes": 2009984,
+      "method": 8,
+      "local_header_offset": 19538284
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_DARWIN_Version002.swf",
+      "compressed_bytes": 90542,
+      "uncompressed_bytes": 90542,
+      "method": 0,
+      "local_header_offset": 21418021
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_DARWIN_Version002_CS5.fla",
+      "compressed_bytes": 1987897,
+      "uncompressed_bytes": 2116596,
+      "method": 8,
+      "local_header_offset": 21508636
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_DARWIN_Version002_CS5.swf",
+      "compressed_bytes": 90573,
+      "uncompressed_bytes": 90573,
+      "method": 0,
+      "local_header_offset": 23496610
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_001_CS3.fla",
+      "compressed_bytes": 569734,
+      "uncompressed_bytes": 2736640,
+      "method": 8,
+      "local_header_offset": 23587260
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_004.fla",
+      "compressed_bytes": 1647260,
+      "uncompressed_bytes": 1740807,
+      "method": 8,
+      "local_header_offset": 24157073
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_004.swf",
+      "compressed_bytes": 96116,
+      "uncompressed_bytes": 96116,
+      "method": 0,
+      "local_header_offset": 25804408
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_006.fla",
+      "compressed_bytes": 1649766,
+      "uncompressed_bytes": 1743233,
+      "method": 8,
+      "local_header_offset": 25900599
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_006.swf",
+      "compressed_bytes": 96032,
+      "uncompressed_bytes": 96032,
+      "method": 0,
+      "local_header_offset": 27550440
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_008.fla",
+      "compressed_bytes": 1646833,
+      "uncompressed_bytes": 1740533,
+      "method": 8,
+      "local_header_offset": 27646547
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_008.swf",
+      "compressed_bytes": 95970,
+      "uncompressed_bytes": 95970,
+      "method": 0,
+      "local_header_offset": 29293455
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_MOM_VERSION_002 (10).fla",
+      "compressed_bytes": 2030799,
+      "uncompressed_bytes": 2159087,
+      "method": 8,
+      "local_header_offset": 29389500
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_MOM_VERSION_002.fla",
+      "compressed_bytes": 2030983,
+      "uncompressed_bytes": 2157945,
+      "method": 8,
+      "local_header_offset": 31420375
+     },
+     {
+      "path": "GB200_ORIGINAL_PUPPET_MOM_VERSION_002.swf",
+      "compressed_bytes": 127558,
+      "uncompressed_bytes": 127558,
+      "method": 0,
+      "local_header_offset": 33451429
+     },
+     {
+      "path": "GB202REMOTE_Sc094_Clean_V023_STN.fla",
+      "compressed_bytes": 21270996,
+      "uncompressed_bytes": 22851853,
+      "method": 8,
+      "local_header_offset": 33579058
+     },
+     {
+      "path": "GB202REMOTE_Sc094_Clean_V023_STN.swf",
+      "compressed_bytes": 2481905,
+      "uncompressed_bytes": 2481905,
+      "method": 0,
+      "local_header_offset": 54850120
+     },
+     {
+      "path": "GB202REMOTE_Sc103_V0024_cleanup_LW (12).swf",
+      "compressed_bytes": 358476,
+      "uncompressed_bytes": 358476,
+      "method": 0,
+      "local_header_offset": 57332091
+     },
+     {
+      "path": "GB202REMOTE_Sc103_V0024_cleanup_LW.fla",
+      "compressed_bytes": 31606233,
+      "uncompressed_bytes": 34013120,
+      "method": 8,
+      "local_header_offset": 57690640
+     },
+     {
+      "path": "GB202REMOTE_Sc103_V0024_cleanup_LW.swf",
+      "compressed_bytes": 358476,
+      "uncompressed_bytes": 358476,
+      "method": 0,
+      "local_header_offset": 89296941
+     },
+     {
+      "path": "GB202REMOTE_Sc108_Clean_V001_STN.fla",
+      "compressed_bytes": 6125857,
+      "uncompressed_bytes": 7579430,
+      "method": 8,
+      "local_header_offset": 89655485
+     },
+     {
+      "path": "GB202REMOTE_Sc108_Clean_V001_STN.swf",
+      "compressed_bytes": 2424888,
+      "uncompressed_bytes": 2424888,
+      "method": 0,
+      "local_header_offset": 95781408
+     },
+     {
+      "path": "GB202REMOTE_Sc144_KeyAnim_V050_clean_MS.fla",
+      "compressed_bytes": 13753136,
+      "uncompressed_bytes": 16699580,
+      "method": 8,
+      "local_header_offset": 98206362
+     },
+     {
+      "path": "GB202REMOTE_Sc144_KeyAnim_V050_clean_MS.swf",
+      "compressed_bytes": 2914181,
+      "uncompressed_bytes": 2914181,
+      "method": 0,
+      "local_header_offset": 111959571
+     },
+     {
+      "path": "GB202REMOTE_Sc147_KeyAnim_V012_clean_WL_RTK.fla",
+      "compressed_bytes": 16076392,
+      "uncompressed_bytes": 18046957,
+      "method": 8,
+      "local_header_offset": 114873825
+     },
+     {
+      "path": "GB202REMOTE_Sc147_KeyAnim_V012_clean_WL_RTK.swf",
+      "compressed_bytes": 10917220,
+      "uncompressed_bytes": 10917220,
+      "method": 0,
+      "local_header_offset": 130950294
+     },
+     {
+      "path": "GB202REMOTE_Sc160_CLean_V003_jf.fla",
+      "compressed_bytes": 18939640,
+      "uncompressed_bytes": 20530289,
+      "method": 8,
+      "local_header_offset": 141867591
+     },
+     {
+      "path": "GB202REMOTE_Sc160_CLean_V003_jf.swf",
+      "compressed_bytes": 37216,
+      "uncompressed_bytes": 37216,
+      "method": 0,
+      "local_header_offset": 160807296
+     },
+     {
+      "path": "GB204PHONE_Sc154_Clean_V007_KR.fla",
+      "compressed_bytes": 8031201,
+      "uncompressed_bytes": 9832311,
+      "method": 8,
+      "local_header_offset": 160844577
+     },
+     {
+      "path": "GB204PHONE_Sc154_Clean_V007_KR.swf",
+      "compressed_bytes": 2352108,
+      "uncompressed_bytes": 2352108,
+      "method": 0,
+      "local_header_offset": 168875842
+     },
+     {
+      "path": "GB206JOB_Sc019_V007_Clean_MB.fla",
+      "compressed_bytes": 2969947,
+      "uncompressed_bytes": 3756513,
+      "method": 8,
+      "local_header_offset": 171228014
+     },
+     {
+      "path": "GB206JOB_Sc019_V007_Clean_MB.swf",
+      "compressed_bytes": 254610,
+      "uncompressed_bytes": 254610,
+      "method": 0,
+      "local_header_offset": 174198023
+     },
+     {
+      "path": "GB206JOB_Sc119_V004_clean_AO.fla",
+      "compressed_bytes": 2832026,
+      "uncompressed_bytes": 3542764,
+      "method": 8,
+      "local_header_offset": 174452695
+     },
+     {
+      "path": "GB206JOB_Sc119_V004_clean_AO.swf",
+      "compressed_bytes": 1045737,
+      "uncompressed_bytes": 1045737,
+      "method": 0,
+      "local_header_offset": 177284783
+     },
+     {
+      "path": "GB209_BANANA_GB+D_BILBOQUET_SC162_FINAL.fla",
+      "compressed_bytes": 3113583,
+      "uncompressed_bytes": 3363262,
+      "method": 8,
+      "local_header_offset": 178330582
+     },
+     {
+      "path": "GB209_BANANA_GB+D_BILBOQUET_SC162_FINAL.jpg",
+      "compressed_bytes": 577345,
+      "uncompressed_bytes": 729871,
+      "method": 8,
+      "local_header_offset": 181444238
+     },
+     {
+      "path": "GB209_BANANA_GB+D_BILBOQUET_SC162_FINAL.swf",
+      "compressed_bytes": 67304,
+      "uncompressed_bytes": 67304,
+      "method": 0,
+      "local_header_offset": 182021656
+     },
+     {
+      "path": "GB209_DESTROYED_FACE_GUMBALL_V002.fla",
+      "compressed_bytes": 1619199,
+      "uncompressed_bytes": 2026552,
+      "method": 8,
+      "local_header_offset": 182089033
+     },
+     {
+      "path": "GB209_DESTROYED_FACE_GUMBALL_V002.jpg",
+      "compressed_bytes": 347135,
+      "uncompressed_bytes": 469232,
+      "method": 8,
+      "local_header_offset": 183708299
+     },
+     {
+      "path": "GB209_DESTROYED_FACE_GUMBALL_V002.swf",
+      "compressed_bytes": 68212,
+      "uncompressed_bytes": 68212,
+      "method": 0,
+      "local_header_offset": 184055501
+     },
+     {
+      "path": "GB209_GB+DRW_CRASHED_TOP_SHOT_V002.fla",
+      "compressed_bytes": 2202597,
+      "uncompressed_bytes": 2618781,
+      "method": 8,
+      "local_header_offset": 184123780
+     },
+     {
+      "path": "GB209_GB+DRW_CRASHED_TOP_SHOT_V002.jpg",
+      "compressed_bytes": 358249,
+      "uncompressed_bytes": 513629,
+      "method": 8,
+      "local_header_offset": 186326445
+     },
+     {
+      "path": "GB209_GB+DRW_CRASHED_TOP_SHOT_V002.swf",
+      "compressed_bytes": 67220,
+      "uncompressed_bytes": 67220,
+      "method": 0,
+      "local_header_offset": 186684762
+     },
+     {
+      "path": "GB211TREASURE_Sc105_V013_clean_GD.fla",
+      "compressed_bytes": 15437529,
+      "uncompressed_bytes": 19202798,
+      "method": 8,
+      "local_header_offset": 186752050
+     },
+     {
+      "path": "GB211TREASURE_Sc105_V013_clean_GD.swf",
+      "compressed_bytes": 482449,
+      "uncompressed_bytes": 483405,
+      "method": 8,
+      "local_header_offset": 202189646
+     },
+     {
+      "path": "GB211TREASURE_Sc117_V004_RTK_MO.fla",
+      "compressed_bytes": 7468049,
+      "uncompressed_bytes": 10096316,
+      "method": 8,
+      "local_header_offset": 202672162
+     },
+     {
+      "path": "GB211TREASURE_Sc117_V004_RTK_MO.swf",
+      "compressed_bytes": 516776,
+      "uncompressed_bytes": 516776,
+      "method": 0,
+      "local_header_offset": 210140276
+     },
+     {
+      "path": "GB211TREASURE_Sc122_V002_clean_MS.fla",
+      "compressed_bytes": 6531076,
+      "uncompressed_bytes": 7757352,
+      "method": 8,
+      "local_header_offset": 210657117
+     },
+     {
+      "path": "GB211TREASURE_Sc122_V002_clean_MS.swf",
+      "compressed_bytes": 444952,
+      "uncompressed_bytes": 444952,
+      "method": 0,
+      "local_header_offset": 217188260
+     },
+     {
+      "path": "GB214WORDS_Sc054_V011_Clean_STN.fla",
+      "compressed_bytes": 9545237,
+      "uncompressed_bytes": 11356953,
+      "method": 8,
+      "local_header_offset": 217633279
+     },
+     {
+      "path": "GB214WORDS_Sc054_V011_Clean_STN.swf",
+      "compressed_bytes": 5312625,
+      "uncompressed_bytes": 5312625,
+      "method": 0,
+      "local_header_offset": 227178581
+     },
+     {
+      "path": "GB214WORDS_Sc055_V012_Clean_MB.fla",
+      "compressed_bytes": 3846448,
+      "uncompressed_bytes": 4587189,
+      "method": 8,
+      "local_header_offset": 232491271
+     },
+     {
+      "path": "GB214WORDS_Sc055_V012_Clean_MB.swf",
+      "compressed_bytes": 2226868,
+      "uncompressed_bytes": 2226868,
+      "method": 0,
+      "local_header_offset": 236337783
+     },
+     {
+      "path": "GB214WORDS_Sc056_V021_Clean_STN.fla",
+      "compressed_bytes": 9211450,
+      "uncompressed_bytes": 10672538,
+      "method": 8,
+      "local_header_offset": 238564715
+     },
+     {
+      "path": "GB214WORDS_Sc056_V021_Clean_STN.swf",
+      "compressed_bytes": 4410634,
+      "uncompressed_bytes": 4410634,
+      "method": 0,
+      "local_header_offset": 247776230
+     },
+     {
+      "path": "GB214WORDS_Sc057_V036_clean_MUI.fla",
+      "compressed_bytes": 15692725,
+      "uncompressed_bytes": 17408799,
+      "method": 8,
+      "local_header_offset": 252186929
+     },
+     {
+      "path": "GB214WORDS_Sc057_V036_clean_MUI.swf",
+      "compressed_bytes": 5280679,
+      "uncompressed_bytes": 5280679,
+      "method": 0,
+      "local_header_offset": 267879719
+     },
+     {
+      "path": "GB214WORDS_Sc058_V005_clean_ST.fla",
+      "compressed_bytes": 4259583,
+      "uncompressed_bytes": 4589757,
+      "method": 8,
+      "local_header_offset": 273160463
+     },
+     {
+      "path": "GB214WORDS_Sc058_V005_clean_ST.swf",
+      "compressed_bytes": 497139,
+      "uncompressed_bytes": 497139,
+      "method": 0,
+      "local_header_offset": 277420110
+     },
+     {
+      "path": "GB214WORDS_Sc059_V001_clean_RR.fla",
+      "compressed_bytes": 7549724,
+      "uncompressed_bytes": 8518344,
+      "method": 8,
+      "local_header_offset": 277917313
+     },
+     {
+      "path": "GB214WORDS_Sc059_V001_clean_RR.swf",
+      "compressed_bytes": 2649192,
+      "uncompressed_bytes": 2649192,
+      "method": 0,
+      "local_header_offset": 285467101
+     },
+     {
+      "path": "GB214WORDS_Sc060_V003_SFX_AC.fla",
+      "compressed_bytes": 7244715,
+      "uncompressed_bytes": 7965210,
+      "method": 8,
+      "local_header_offset": 288116357
+     },
+     {
+      "path": "GB214WORDS_Sc060_V003_SFX_AC.swf",
+      "compressed_bytes": 1673361,
+      "uncompressed_bytes": 1673361,
+      "method": 0,
+      "local_header_offset": 295361134
+     },
+     {
+      "path": "GB214WORDS_Sc061_V012_Clean_MB.fla",
+      "compressed_bytes": 7139928,
+      "uncompressed_bytes": 8038999,
+      "method": 8,
+      "local_header_offset": 297034557
+     },
+     {
+      "path": "GB214WORDS_Sc061_V012_Clean_MB.swf",
+      "compressed_bytes": 2564912,
+      "uncompressed_bytes": 2564912,
+      "method": 0,
+      "local_header_offset": 304174549
+     },
+     {
+      "path": "GB214WORDS_Sc062_V010_clean_LB.fla",
+      "compressed_bytes": 7397659,
+      "uncompressed_bytes": 8026145,
+      "method": 8,
+      "local_header_offset": 306739525
+     },
+     {
+      "path": "GB214WORDS_Sc062_V010_clean_LB.swf",
+      "compressed_bytes": 361122,
+      "uncompressed_bytes": 361122,
+      "method": 0,
+      "local_header_offset": 314137248
+     },
+     {
+      "path": "GB214WORDS_Sc063_V016_Clean_MB.fla",
+      "compressed_bytes": 5847873,
+      "uncompressed_bytes": 6787195,
+      "method": 8,
+      "local_header_offset": 314498434
+     },
+     {
+      "path": "GB214WORDS_Sc063_V016_Clean_MB.swf",
+      "compressed_bytes": 2022355,
+      "uncompressed_bytes": 2022355,
+      "method": 0,
+      "local_header_offset": 320346371
+     },
+     {
+      "path": "GB214WORDS_Sc099_V006_CLEAN_HS_FR_157.fla",
+      "compressed_bytes": 20633672,
+      "uncompressed_bytes": 24399276,
+      "method": 8,
+      "local_header_offset": 322368790
+     },
+     {
+      "path": "GB214WORDS_Sc099_V006_CLEAN_HS_FR_157.swf",
+      "compressed_bytes": 6299234,
+      "uncompressed_bytes": 6299234,
+      "method": 0,
+      "local_header_offset": 343002533
+     },
+     {
+      "path": "GB218Flakers_Sc002_KeyAnim_V004.fla",
+      "compressed_bytes": 13699138,
+      "uncompressed_bytes": 14565056,
+      "method": 8,
+      "local_header_offset": 349301838
+     },
+     {
+      "path": "GB218Flakers_Sc002_KeyAnim_V004.swf",
+      "compressed_bytes": 1705106,
+      "uncompressed_bytes": 1705106,
+      "method": 0,
+      "local_header_offset": 363001041
+     },
+     {
+      "path": "GB218Flakers_Sc117_KeyAnim_V007.fla",
+      "compressed_bytes": 50288346,
+      "uncompressed_bytes": 51767121,
+      "method": 8,
+      "local_header_offset": 364706212
+     },
+     {
+      "path": "GB218Flakers_Sc117_KeyAnim_V007.swf",
+      "compressed_bytes": 2392288,
+      "uncompressed_bytes": 2392288,
+      "method": 0,
+      "local_header_offset": 414994623
+     },
+     {
+      "path": "GB219WATCH_Sc075_V007_Clean_HS.fla",
+      "compressed_bytes": 11906904,
+      "uncompressed_bytes": 12404293,
+      "method": 8,
+      "local_header_offset": 417386976
+     },
+     {
+      "path": "GB219WATCH_Sc075_V007_Clean_HS.swf",
+      "compressed_bytes": 395327,
+      "uncompressed_bytes": 395327,
+      "method": 0,
+      "local_header_offset": 429293944
+     },
+     {
+      "path": "GB219WATCH_Sc076_Clean_V012_KR.fla",
+      "compressed_bytes": 16750925,
+      "uncompressed_bytes": 17324746,
+      "method": 8,
+      "local_header_offset": 429689335
+     },
+     {
+      "path": "GB219WATCH_Sc076_Clean_V012_KR.swf",
+      "compressed_bytes": 4902236,
+      "uncompressed_bytes": 4902236,
+      "method": 0,
+      "local_header_offset": 446440324
+     },
+     {
+      "path": "GB219WATCH_Sc077_KeyAnim_V002.swf",
+      "compressed_bytes": 339037,
+      "uncompressed_bytes": 339037,
+      "method": 0,
+      "local_header_offset": 451342624
+     },
+     {
+      "path": "GB219WATCH_Sc078_KeyAnim_V003.swf",
+      "compressed_bytes": 662598,
+      "uncompressed_bytes": 662598,
+      "method": 0,
+      "local_header_offset": 451681724
+     },
+     {
+      "path": "GB219WATCH_Sc111_KeyAnim_V002.fla",
+      "compressed_bytes": 36774336,
+      "uncompressed_bytes": 47459397,
+      "method": 8,
+      "local_header_offset": 452344385
+     },
+     {
+      "path": "GB219WATCH_Sc111_KeyAnim_V002.swf",
+      "compressed_bytes": 1982142,
+      "uncompressed_bytes": 1982142,
+      "method": 0,
+      "local_header_offset": 489118784
+     },
+     {
+      "path": "GB2215APOLOGY_Sc142_V005_Clean_JA.fla",
+      "compressed_bytes": 7581659,
+      "uncompressed_bytes": 8298260,
+      "method": 8,
+      "local_header_offset": 491100989
+     },
+     {
+      "path": "GB2215APOLOGY_Sc142_V005_Clean_JA.swf",
+      "compressed_bytes": 149841,
+      "uncompressed_bytes": 149848,
+      "method": 8,
+      "local_header_offset": 498682715
+     },
+     {
+      "path": "GB2215APOLOGY_Sc144_V002_CLEAN_MO.fla",
+      "compressed_bytes": 4415961,
+      "uncompressed_bytes": 4920442,
+      "method": 8,
+      "local_header_offset": 498832623
+     },
+     {
+      "path": "GB2215APOLOGY_Sc144_V002_CLEAN_MO.swf",
+      "compressed_bytes": 95736,
+      "uncompressed_bytes": 95736,
+      "method": 0,
+      "local_header_offset": 503248651
+     },
+     {
+      "path": "GB2215APOLOGY_Sc146_V004_CLEAN_MO.fla",
+      "compressed_bytes": 10406760,
+      "uncompressed_bytes": 11931193,
+      "method": 8,
+      "local_header_offset": 503344454
+     },
+     {
+      "path": "GB2215APOLOGY_Sc146_V004_CLEAN_MO.swf",
+      "compressed_bytes": 2730649,
+      "uncompressed_bytes": 2730649,
+      "method": 0,
+      "local_header_offset": 513751281
+     },
+     {
+      "path": "GB2215APOLOGY_TEST_EXPORT.fla",
+      "compressed_bytes": 4915072,
+      "uncompressed_bytes": 5627182,
+      "method": 8,
+      "local_header_offset": 516481997
+     },
+     {
+      "path": "GB222Bumpkin_Sc035_KeyAnim_V007.swf",
+      "compressed_bytes": 8722389,
+      "uncompressed_bytes": 8722389,
+      "method": 0,
+      "local_header_offset": 521397128
+     },
+     {
+      "path": "GB222Bumpkin_Sc089_KeyAnim_V008.fla",
+      "compressed_bytes": 50366097,
+      "uncompressed_bytes": 63909731,
+      "method": 8,
+      "local_header_offset": 530119582
+     },
+     {
+      "path": "GB222Bumpkin_Sc089_KeyAnim_V008.swf",
+      "compressed_bytes": 6946928,
+      "uncompressed_bytes": 6946928,
+      "method": 0,
+      "local_header_offset": 580485744
+     },
+     {
+      "path": "GB222Bumpkin_Sc090_KeyAnim_V012.fla",
+      "compressed_bytes": 65640159,
+      "uncompressed_bytes": 81421346,
+      "method": 8,
+      "local_header_offset": 587432737
+     },
+     {
+      "path": "GB222Bumpkin_Sc090_KeyAnim_V012.swf",
+      "compressed_bytes": 11481897,
+      "uncompressed_bytes": 11481897,
+      "method": 0,
+      "local_header_offset": 653072961
+     },
+     {
+      "path": "Gumball-em_V06.fla",
+      "compressed_bytes": 2377236,
+      "uncompressed_bytes": 3259904,
+      "method": 8,
+      "local_header_offset": 664554923
+     },
+     {
+      "path": "Ocho_Spider.fla",
+      "compressed_bytes": 6342,
+      "uncompressed_bytes": 50176,
+      "method": 8,
+      "local_header_offset": 666932207
+     },
+     {
+      "path": "Penny_PeanutAntlers.fla",
+      "compressed_bytes": 28323,
+      "uncompressed_bytes": 136192,
+      "method": 8,
+      "local_header_offset": 666938594
+     },
+     {
+      "path": "RECOVER_GB202REMOTE_Sc160_CLean_V003_jf.fla",
+      "compressed_bytes": 18933479,
+      "uncompressed_bytes": 20539852,
+      "method": 8,
+      "local_header_offset": 666966970
+     },
+     {
+      "path": "Tobias_SportyPuff.fla",
+      "compressed_bytes": 19283,
+      "uncompressed_bytes": 146432,
+      "method": 8,
+      "local_header_offset": 685900522
+     },
+     {
+      "path": "_Thumbs (1).db",
+      "compressed_bytes": 6547,
+      "uncompressed_bytes": 10752,
+      "method": 8,
+      "local_header_offset": 685919856
+     },
+     {
+      "path": "_Thumbs (2).db",
+      "compressed_bytes": 5614,
+      "uncompressed_bytes": 9728,
+      "method": 8,
+      "local_header_offset": 685926447
+     },
+     {
+      "path": "_Thumbs (3).db",
+      "compressed_bytes": 5910,
+      "uncompressed_bytes": 10240,
+      "method": 8,
+      "local_header_offset": 685932105
+     },
+     {
+      "path": "_Thumbs (4).db",
+      "compressed_bytes": 7319,
+      "uncompressed_bytes": 11264,
+      "method": 8,
+      "local_header_offset": 685938059
+     },
+     {
+      "path": "_Thumbs (5).db",
+      "compressed_bytes": 5956,
+      "uncompressed_bytes": 10240,
+      "method": 8,
+      "local_header_offset": 685945422
+     },
+     {
+      "path": "_Thumbs (6).db",
+      "compressed_bytes": 5223,
+      "uncompressed_bytes": 9728,
+      "method": 8,
+      "local_header_offset": 685951422
+     },
+     {
+      "path": "_Thumbs (7).db",
+      "compressed_bytes": 5555,
+      "uncompressed_bytes": 9728,
+      "method": 8,
+      "local_header_offset": 685956689
+     },
+     {
+      "path": "_Thumbs.db",
+      "compressed_bytes": 5755,
+      "uncompressed_bytes": 9728,
+      "method": 8,
+      "local_header_offset": 685962288
+     }
+    ]
+   }
+  },
+  {
+   "id": "gumball-cnleaks-001",
+   "kind": "github_release_assets",
+   "required": false,
+   "description": "Companion CN-Leaks chunk 001 zip on the same DRAFT release. Release body: 876 files, 71 .fla, MD5 9ba3ee3421d267dc4479e1a7f4e8f459 for the 1,709,550,213 B zip; contains the S2 original puppets plus Foster's turnarounds and other shows' files. Interior NOT independently parsed in this lane - counts are release-body reported.",
+   "repo": "mhvnsnt/cn-gigaleak-gumball",
+   "release": {
+    "release_id": 412768250,
+    "tag_name": "untagged-1676e192ae8c72e95791",
+    "release_name": "Gumball S2 Rigs \u2014 gigaleak pull v1",
+    "draft": true,
+    "prerelease": false,
+    "html_url": "https://github.com/mhvnsnt/cn-gigaleak-gumball/releases/tag/untagged-1676e192ae8c72e95791",
+    "asset_count": 2,
+    "total_bytes": 2395533875
+   },
+   "assets": [
+    {
+     "asset_id": 640772406,
+     "name": "CN-Leaks-001-gumball.zip",
+     "bytes": 1709550213,
+     "sha256": "f33dc420f08a5b137adecac3915e049b14d66e70adb7b2527847bd90b9cdce58",
+     "state": "uploaded"
+    }
+   ],
+   "destination_subdir": "gumball/cnleaks-001",
+   "expected_md5": "9ba3ee3421d267dc4479e1a7f4e8f459"
+  },
+  {
+   "id": "gumball-flash-rar",
+   "kind": "github_release_assets",
+   "required": false,
+   "description": "Gumball Flash.rar split into 4 release assets (gumball-flash-v1). Release body: complete FLA source archive, 1.94 GB, SHA1 a526fdedf6560f02b810ca086b16fb8fac70b8ad. Internet Archive metadata for item gumball-flash records 255 total entries for the .rar; the .fla subset was NOT separately counted - UNKNOWN. Run the router with --assemble to rebuild and SHA1-verify the .rar.",
+   "repo": "mhvnsnt/cn-gigaleak-gumball",
+   "release": {
+    "release_id": 414995766,
+    "tag_name": "gumball-flash-v1",
+    "release_name": "Gumball Flash Sources \u2014 gigaleak pull v1",
+    "draft": false,
+    "prerelease": false,
+    "html_url": "https://github.com/mhvnsnt/cn-gigaleak-gumball/releases/tag/gumball-flash-v1",
+    "asset_count": 4,
+    "total_bytes": 1940020461
+   },
+   "assets": [
+    {
+     "asset_id": 649368616,
+     "name": "gflash-part-aa",
+     "bytes": 524288000,
+     "sha256": "67fd79620c18f0565dc7c8bdaab64ef2b88bc81f1a55eb244251ec448e9f7f7b",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 649402259,
+     "name": "gflash-part-ab",
+     "bytes": 524288000,
+     "sha256": "b4104dc1cce09e2e2a9f2ddb041682d97454c4a433cdaa5b3631aaf775f680d8",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 649522467,
+     "name": "gflash-part-ac",
+     "bytes": 524288000,
+     "sha256": "8804a591028f6ef81057aedadbb75985a0cbdaea969dd6c570e19c8586a2252f",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 649549461,
+     "name": "gflash-part-ad",
+     "bytes": 367156461,
+     "sha256": "f381c0780337d80fea45d0e30f45a3c3849c14aea3d3906d643d40ea89c9e3b2",
+     "state": "uploaded"
+    }
+   ],
+   "destination_subdir": "gumball/flash-rar",
+   "assembly": {
+    "output_filename": "Gumball Flash.rar",
+    "assembled_bytes": 1940020461,
+    "expected_sha1": "a526fdedf6560f02b810ca086b16fb8fac70b8ad",
+    "expected_sha256": null,
+    "note": "Expected SHA1 is release-body reported; verify after assembly."
+   }
+  },
+  {
+   "id": "gumball-leak-rar",
+   "kind": "github_release_assets",
+   "required": false,
+   "very_large": true,
+   "description": "The full 43.5 GB Gumball_leaks.rar, split into 86 release assets on DRAFT release gumball-leak-v1 (85 parts of 508,559,360 B + final part 288,971,145 B = 43,516,516,745 B by live API sum). Interior per the item's torrent listing: 1,893 entries - 138 .fla, 109 .swf, 48 .png (remainder: .ai/.jpg/.psd/.eps and other show-art files). Pull ONLY on explicit request; the router refuses this route without --confirm-large. No assembled hash is published - UNKNOWN; verify parts against per-asset SHA-256.",
+   "repo": "mhvnsnt/cn-gigaleak-gumball",
+   "release": {
+    "release_id": 413855063,
+    "tag_name": "gumball-leak-v1",
+    "release_name": "Gumball Gigaleak \u2014 Full 43.52GB",
+    "draft": true,
+    "prerelease": false,
+    "html_url": "https://github.com/mhvnsnt/cn-gigaleak-gumball/releases/tag/untagged-57735a11d4f2b049501e",
+    "asset_count": 86,
+    "total_bytes": 43516516745
+   },
+   "assets": [
+    {
+     "asset_id": 644162575,
+     "name": "gumball-part-aa",
+     "bytes": 508559360,
+     "sha256": "6b5c218bf2eed964b98364cce0e39f14cb9b710dae7fe668c8fa6bfbf82f7433",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 644570891,
+     "name": "gumball-part-ab",
+     "bytes": 508559360,
+     "sha256": "f886c9499b918ea52dcc9600d2a5b97845d8f932b553df3f898fbeb2623439a3",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 644888879,
+     "name": "gumball-part-ac",
+     "bytes": 508559360,
+     "sha256": "ff67dc9fc069f18d25858846761df95cb7a191d851ac06c76368c1b26c4d0e07",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645077117,
+     "name": "gumball-part-ad",
+     "bytes": 508559360,
+     "sha256": "cc07541ad3815b2eb12cd5d9537df2bcce4ab15446699bef202dd8a209db4b60",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645342583,
+     "name": "gumball-part-ae",
+     "bytes": 508559360,
+     "sha256": "b132f5c77698c15e2ca6e602e204590e1fdebc8c8fe5f786aed9cf9423dd7b1a",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645460642,
+     "name": "gumball-part-af",
+     "bytes": 508559360,
+     "sha256": "69fe899d93606c8c690fa904f3e28d110d5a29816976f38d3481f2ced9437659",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645522074,
+     "name": "gumball-part-ag",
+     "bytes": 508559360,
+     "sha256": "79e6cf60331313fde18b35de4968ca4a1861b97891bff9dcaa0475ae1032cb45",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645542388,
+     "name": "gumball-part-ah",
+     "bytes": 508559360,
+     "sha256": "b2424fedddac7eeac4e558442711b2118eba4e61a4f5049ee9480a89b017404e",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645560602,
+     "name": "gumball-part-ai",
+     "bytes": 508559360,
+     "sha256": "51684567349c21c6db37e30d742c712ede0886ff3f09187d51984cec469a1a94",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645585933,
+     "name": "gumball-part-aj",
+     "bytes": 508559360,
+     "sha256": "3aee1ea4a572b1acc71910cf69106492dc3c128f674d0c33ce23d11eb0d06398",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645620045,
+     "name": "gumball-part-ak",
+     "bytes": 508559360,
+     "sha256": "86c329fd6115caeb7260574adaa72f00f120e156a25e05e639a3458be3828c5a",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645649361,
+     "name": "gumball-part-al",
+     "bytes": 508559360,
+     "sha256": "138a10fc48ba6eb4830e2cdb1f63bf0fbee7c315d3f0b25b0b2020efb33701f7",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645758803,
+     "name": "gumball-part-am",
+     "bytes": 508559360,
+     "sha256": "734953c5fad30f194bedd3428c5603045f5412ea637f197c82772b138f8df8ca",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645790119,
+     "name": "gumball-part-an",
+     "bytes": 508559360,
+     "sha256": "1d4c22339687ff2c54b39c3a993032bdf5c5b32fe83a3acb2833e142dc2fbeba",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645818476,
+     "name": "gumball-part-ao",
+     "bytes": 508559360,
+     "sha256": "b90a2ea657f2490184f8f307920c09f54b790b8ae84aa88478168fb90731908b",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645866482,
+     "name": "gumball-part-ap",
+     "bytes": 508559360,
+     "sha256": "cb582f1d869c8973e4ede5777e721a13a071482692d0a66e28090d888d23fd0e",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645918466,
+     "name": "gumball-part-aq",
+     "bytes": 508559360,
+     "sha256": "b7ea0509d2c6f747d75b86ceaa33294af460f5dad511d51b2abed8a7a95d3a23",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 645981376,
+     "name": "gumball-part-ar",
+     "bytes": 508559360,
+     "sha256": "5e4e94c262461b61b6962abc39ef1b55cd4a3f303f2a7db6ab6dbfcd63b3b785",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 646104451,
+     "name": "gumball-part-as",
+     "bytes": 508559360,
+     "sha256": "b2c170037f4fefeac45f363d3d3f4400412e6af7aacfe925d9145f45d6045450",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 647051228,
+     "name": "gumball-part-at",
+     "bytes": 508559360,
+     "sha256": "26a43dced1b2e1552a7e32f12394525252f040768205b001e7ab36ab54ff888a",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 647214498,
+     "name": "gumball-part-au",
+     "bytes": 508559360,
+     "sha256": "9fe570450baf08e03fabd8b15c245f38b8e88a325d8eef8a927c1debb1453bdd",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 647872069,
+     "name": "gumball-part-av",
+     "bytes": 508559360,
+     "sha256": "5a4a5be692ab120fd81d2130faea3154ccf3541368ac3ee1cb389ec0d7a1f791",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 649177269,
+     "name": "gumball-part-aw",
+     "bytes": 508559360,
+     "sha256": "d5b7d1c2eb4a4893cc0f10ea50a76c931bfb5464564b46f2ec119e7f2e61a703",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 649932531,
+     "name": "gumball-part-ax",
+     "bytes": 508559360,
+     "sha256": "9b9663a3a9f110bba3aa70d4194974c5d270f8d202d536e984f511c28e5294ba",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 650505460,
+     "name": "gumball-part-ay",
+     "bytes": 508559360,
+     "sha256": "26121f01c24c28fb79cd2bea8d72167bf68732f7fd0e9194b7fc0f4e56f53963",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 651820614,
+     "name": "gumball-part-az",
+     "bytes": 508559360,
+     "sha256": "d82fe1c280ce95a4c78ae09213236e52f79fe3263d94be34a261d14ba9a61f38",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 651983547,
+     "name": "gumball-part-ba",
+     "bytes": 508559360,
+     "sha256": "f4d71e5e70c83d89b8a091868c6121d57254f056d7071d766bac97c8e5783cd1",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655145951,
+     "name": "gumball-part-bb",
+     "bytes": 508559360,
+     "sha256": "7c4c836b866e220b2807dcadffc6cafdd3dfbdee3ec57d53ba18f4f5c4a028d8",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655199197,
+     "name": "gumball-part-bc",
+     "bytes": 508559360,
+     "sha256": "2a58cbccc26382a96e60f536b8557b0c778e691cf07a5bd721d02af1675e1bba",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655222989,
+     "name": "gumball-part-bd",
+     "bytes": 508559360,
+     "sha256": "f1291e4eadc1fc28175e478280f91d9b7e9a9b3935eeb566cf935efc0d2a9f79",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655249747,
+     "name": "gumball-part-be",
+     "bytes": 508559360,
+     "sha256": "34599c66cc6045270ee6bc3951dac4e7525006ac236472d05942e87639e28e3b",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655275370,
+     "name": "gumball-part-bf",
+     "bytes": 508559360,
+     "sha256": "73bc9285b3b137bf4af7c041536e232561b73d2b2d670b01e6fd89a1bc06f446",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655283314,
+     "name": "gumball-part-bg",
+     "bytes": 508559360,
+     "sha256": "0d5893ae894178a995322829f3d476cff179971b86773d1c04f57e8a211e5d3d",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655313786,
+     "name": "gumball-part-bh",
+     "bytes": 508559360,
+     "sha256": "f90aa25fca461695495095715f33b0aaaac2a101c1cde3a4ddb3dbe04ad08c96",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655370024,
+     "name": "gumball-part-bi",
+     "bytes": 508559360,
+     "sha256": "a666024968efee9e61d0b62ee2898c1adc209d9c073d172d6efdaf367c1a289c",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655382967,
+     "name": "gumball-part-bj",
+     "bytes": 508559360,
+     "sha256": "ac32840cc131fb064fda5c0a565877677eb155d6e091ea5068b275f7f23cddbd",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655402106,
+     "name": "gumball-part-bk",
+     "bytes": 508559360,
+     "sha256": "c6e9958acc017d9d5887deb7b8a562e09e74732ebe29849dd307f6780d541dfd",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655412324,
+     "name": "gumball-part-bl",
+     "bytes": 508559360,
+     "sha256": "ee82517cc258567ff083921c63fc1dd2eacc879dcdaef4fca801d80c7cd7beb1",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655433776,
+     "name": "gumball-part-bm",
+     "bytes": 508559360,
+     "sha256": "102ca8e68f55627ce17dd1c2f7be866b4917719c847074f9e576baff693b0381",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655456863,
+     "name": "gumball-part-bn",
+     "bytes": 508559360,
+     "sha256": "53dec59f8e7966eb44ec545c79bc0399d212270d886014b114edfcb6aa299cec",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655485554,
+     "name": "gumball-part-bo",
+     "bytes": 508559360,
+     "sha256": "7fe25aed399a55d0c7e48962c0cd12a6e48238435f52aa7d8262bf00dc93dc8a",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655519395,
+     "name": "gumball-part-bp",
+     "bytes": 508559360,
+     "sha256": "05fc1c04979fb14909a3816f1dba3fc219c85e00c4294c46f6d140cb4ec950f6",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655554870,
+     "name": "gumball-part-bq",
+     "bytes": 508559360,
+     "sha256": "bd7ba9934720c71f0c32f8e335616f947f99c5af335b8b3bc0d2d06981be1c7c",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655570797,
+     "name": "gumball-part-br",
+     "bytes": 508559360,
+     "sha256": "5b1b93f1f177fafd5c7e77b239891d7cc3884d1c3a5c5e60f7e2687db329cba2",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655587745,
+     "name": "gumball-part-bs",
+     "bytes": 508559360,
+     "sha256": "1bbc552e38bcf3c33063dcb9f6a48a17a97f1f0695bc98ed0226f34a03f805da",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655612214,
+     "name": "gumball-part-bt",
+     "bytes": 508559360,
+     "sha256": "28d3758bda0f0323940309b7f30b25106cd9b041d5834b79f0fa2316106a45b9",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655634063,
+     "name": "gumball-part-bu",
+     "bytes": 508559360,
+     "sha256": "5eb2177554bb49878db8dd8f13e618ddfd80c56a50f54f18065cb7c66531f1ef",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655660324,
+     "name": "gumball-part-bv",
+     "bytes": 508559360,
+     "sha256": "9598a2c197723e5f8e4d5400256a54943aea353e19399b8f41eec452a08b43ac",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655673154,
+     "name": "gumball-part-bw",
+     "bytes": 508559360,
+     "sha256": "169ae0f9fa096236c2c4646f64e46b885639e6470d51c6f9117165db8bebc6df",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655692100,
+     "name": "gumball-part-bx",
+     "bytes": 508559360,
+     "sha256": "3342b17ef042e64e16a83c34c33f20686d9950a6517125818160b0675ce8daa0",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655705864,
+     "name": "gumball-part-by",
+     "bytes": 508559360,
+     "sha256": "41defdcf9d6ebbfe9998ce3a2f0e98f014d1352ddc49d63a6cc9eec07096ff03",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655724505,
+     "name": "gumball-part-bz",
+     "bytes": 508559360,
+     "sha256": "48cb94867f639ca49672a348c5ada45bfc58d635547b6d3cd65e303e0ff874a7",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655743718,
+     "name": "gumball-part-ca",
+     "bytes": 508559360,
+     "sha256": "bb77ad7d0d65507e768ce3cc5913a45e5238170e4e5f726992f3c57224d77989",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655768470,
+     "name": "gumball-part-cb",
+     "bytes": 508559360,
+     "sha256": "c5bc467310418dc298b5e7d0ee7f2d2624bb69a13c6d4b48cc0e6f6ca57546fc",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655799662,
+     "name": "gumball-part-cc",
+     "bytes": 508559360,
+     "sha256": "efd304d160115eea51eceb14434d259af6ce6bf52b3eb7a1ed99228241e981ca",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655826026,
+     "name": "gumball-part-cd",
+     "bytes": 508559360,
+     "sha256": "9565a54319f628aae608e5a01d74bba8a6e0a40949a0d0b878892a3256024436",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655853021,
+     "name": "gumball-part-ce",
+     "bytes": 508559360,
+     "sha256": "caa57e89c6c48becff680ddfcc2c8bdcc7590fc1f1fa6daf5bf2addb17753c75",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655909077,
+     "name": "gumball-part-cf",
+     "bytes": 508559360,
+     "sha256": "a15b477164bd288cbe843b50b76105847050b426e7edc1d547d9652a3a7ff07d",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655933913,
+     "name": "gumball-part-cg",
+     "bytes": 508559360,
+     "sha256": "397af1e17e3fd7320f19f2d8f124a9bf2d2325218ed64b9e3de5052516ef6378",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655957077,
+     "name": "gumball-part-ch",
+     "bytes": 508559360,
+     "sha256": "c3af8e25181b8d50824e308f518b31c851c128814beae1532140020db0866684",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 655979045,
+     "name": "gumball-part-ci",
+     "bytes": 508559360,
+     "sha256": "5bdd83f5d962efb428e26019d268b314c8d46100b0fa470797d64f2ecd339ea7",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656004543,
+     "name": "gumball-part-cj",
+     "bytes": 508559360,
+     "sha256": "d673be21d76dfd38e5339ae5bbe6faefb415a08b3d9d64d7af63150107f8413a",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656038390,
+     "name": "gumball-part-ck",
+     "bytes": 508559360,
+     "sha256": "d192dee673ec513486afdc0e5388d3496caf808a6b31dc9eed7ba072ff6266bf",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656051086,
+     "name": "gumball-part-cl",
+     "bytes": 508559360,
+     "sha256": "4718d9aacdccee2c604636223377f355a3fd04923fc3e094d37559ffaf0b154d",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656075765,
+     "name": "gumball-part-cm",
+     "bytes": 508559360,
+     "sha256": "6a9ae7a02e331e7b6fb9d1b660a5969b8ab78d8db6f1b4cb6cc0c5ad4baf6080",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656090945,
+     "name": "gumball-part-cn",
+     "bytes": 508559360,
+     "sha256": "8bad55960b7f74c0fd59407f931b0346d82fd07538d31e02114e37bb13b1a7e1",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656115842,
+     "name": "gumball-part-co",
+     "bytes": 508559360,
+     "sha256": "9f96f1d8f6d20f11bd1ee601bc1e44d97058cb162de0f0a55feb0d79b0ff66fd",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656136308,
+     "name": "gumball-part-cp",
+     "bytes": 508559360,
+     "sha256": "7076ee09ec300ea12316b1cf6a8a65f961d84c1f9cfa996942981ae209e99125",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656158232,
+     "name": "gumball-part-cq",
+     "bytes": 508559360,
+     "sha256": "1f4f3cb685f227884b8fe74f0381f7cb9ce776fb1c1edf79010207819fbacd32",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656176606,
+     "name": "gumball-part-cr",
+     "bytes": 508559360,
+     "sha256": "c60b246de720c3f5b585f897cf9d0551312eb62eac84b3a742dc2c57b54ab75d",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656193334,
+     "name": "gumball-part-cs",
+     "bytes": 508559360,
+     "sha256": "2d1432554f0efa1efab1471a0e2b39ee38c3d29835f23f17144d7a4baca4a2b6",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656209069,
+     "name": "gumball-part-ct",
+     "bytes": 508559360,
+     "sha256": "c8378b0a8641ae3de262b920c4bef5e8e1060abb31503df9dfd2d84582acbf90",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656232987,
+     "name": "gumball-part-cu",
+     "bytes": 508559360,
+     "sha256": "9c9a902e226489a2d9a989ceadb9e2de5e550cad1af22c10150329cefb921f96",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656279827,
+     "name": "gumball-part-cv",
+     "bytes": 508559360,
+     "sha256": "2f740c0b9690138ee9a58fbc713482d126008145255f37b0dd0629a028b518eb",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656315089,
+     "name": "gumball-part-cw",
+     "bytes": 508559360,
+     "sha256": "c4db4c54bb81cb6bdbf6dfebf81d3dfc9bd8c6d2bb55fb1b199da6c3ce733c76",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656331808,
+     "name": "gumball-part-cx",
+     "bytes": 508559360,
+     "sha256": "3c18df56ded854a07ff8d377ebb0ff8ae2c3bf6a51b085993ffb683319571765",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656349619,
+     "name": "gumball-part-cy",
+     "bytes": 508559360,
+     "sha256": "46fb29326c9ec564e83991f04be64503801e03fd8d9538886d664b59e37b0031",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656365972,
+     "name": "gumball-part-cz",
+     "bytes": 508559360,
+     "sha256": "c2a68a7795a148fce5ca3531c7d5ac0fac964ef201e3f5805a96b528c6a8273c",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656380997,
+     "name": "gumball-part-da",
+     "bytes": 508559360,
+     "sha256": "5852c744d4da67afb30b812d51ab47eb783921a5085424d5044f7276774ad6b5",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656399087,
+     "name": "gumball-part-db",
+     "bytes": 508559360,
+     "sha256": "042b7b19cf9575ee78172ff68ae2f069d9c5c065cacc487a288a0126a82e0555",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656417499,
+     "name": "gumball-part-dc",
+     "bytes": 508559360,
+     "sha256": "e256d7b272bffc1211779ba76cf019c0b6376e1cd1f4bcf0a19912184c2b0b74",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656434208,
+     "name": "gumball-part-dd",
+     "bytes": 508559360,
+     "sha256": "07f693645f6ccb9131b3c9510ff82648c45770875594204c1873024d69fcc8ef",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656452122,
+     "name": "gumball-part-de",
+     "bytes": 508559360,
+     "sha256": "7995618f679134c6f954a89c9196520fe608c535a2b82005bc06ec97a2eaeae9",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656471445,
+     "name": "gumball-part-df",
+     "bytes": 508559360,
+     "sha256": "dd55ea77a699a6ee7c263ba55fb227060aae36791357ef91d94570c2401a4986",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656500268,
+     "name": "gumball-part-dg",
+     "bytes": 508559360,
+     "sha256": "8dacd791934f9766ed58af0a804b18564b31b82c85f648b448d42b1b31e15e9d",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 656526622,
+     "name": "gumball-part-dh",
+     "bytes": 288971145,
+     "sha256": "9b7743ee2054950f085d3d8044fe91475c5949a528a5a44c2a5fafc4b0d5bbd9",
+     "state": "uploaded"
+    }
+   ],
+   "destination_subdir": "gumball/leak-rar",
+   "assembly": {
+    "output_filename": "Gumball_leaks.rar",
+    "assembled_bytes": 43516516745,
+    "expected_sha256": null,
+    "expected_sha1": null,
+    "note": "No expected hash published for the reassembled .rar - UNKNOWN."
+   }
+  },
+  {
+   "id": "gumball-guides-tree",
+   "kind": "github_repo_files",
+   "required": false,
+   "description": "Production guides that live in the source repo tree on main (not in releases): character composition guide, colour palettes, 2012 production guide (text), show bible (text). SHA-256 computed from the raw files on 2026-10-29.",
+   "repo": "mhvnsnt/cn-gigaleak-gumball",
+   "ref": "main",
+   "files": [
+    {
+     "path": "AWG_Colour_Palettes_001.pdf",
+     "bytes": 237673,
+     "sha256": "12cdeb7eb25e6d81d3de4641d4b267b987af197182662797e01ac3a173488f8c"
+    },
+    {
+     "path": "COMPGUIDE_CHARACTERS.PDF",
+     "bytes": 2242511,
+     "sha256": "1043bf898c98d80611053f6e1f46ace87d8e2d0571e577bdcd9ff798e148d935"
+    },
+    {
+     "path": "GUMBALL_GUIDE_2012_HR_text.pdf",
+     "bytes": 5493889,
+     "sha256": "5bc51cb397f491e33ef6509959187d52a09e0623491fca7e379d8a97597bcea8"
+    },
+    {
+     "path": "Gumball_Bible_text.pdf",
+     "bytes": 11392220,
+     "sha256": "2626326d8b1d2569a8d3af8928b607e951368f5575c9eb0efddb9a0db1d9aa8d"
+    }
+   ],
+   "destination_subdir": "gumball/guides"
+  },
+  {
+   "id": "gumball-bibles-release",
+   "kind": "github_release_assets",
+   "required": false,
+   "description": "Optional: gumball-bibles-v1 release - full show bible PDF (109,925,672 B), 2012 production guide PDF (60,519,559 B) and EPUB (23,560,377 B). Higher-resolution versions of the in-tree text guides.",
+   "repo": "mhvnsnt/cn-gigaleak-gumball",
+   "release": {
+    "release_id": 410731126,
+    "tag_name": "gumball-bibles-v1",
+    "release_name": "Gumball Bibles and Guides",
+    "draft": false,
+    "prerelease": false,
+    "html_url": "https://github.com/mhvnsnt/cn-gigaleak-gumball/releases/tag/gumball-bibles-v1",
+    "asset_count": 3,
+    "total_bytes": 194005608
+   },
+   "assets": [
+    {
+     "asset_id": 634118889,
+     "name": "Gumball_Bible.pdf",
+     "bytes": 109925672,
+     "sha256": "bfb0d06127a95b4fe6f5dd196489520015440c0276391a1adaf0588b02f9166d",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 644017337,
+     "name": "GUMBALL_GUIDE_2012_HR.epub",
+     "bytes": 23560377,
+     "sha256": "175e00b19b6c6b9995dbee11caaf3d714196e88c45544356a1bc5a1b909ffb79",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 634118901,
+     "name": "GUMBALL_GUIDE_2012_HR.pdf",
+     "bytes": 60519559,
+     "sha256": "0b466f2ec4ec42c0bb5e6bb1be80b5e487c012f7f1978ba1914d99dbaa2acf0f",
+     "state": "uploaded"
+    }
+   ],
+   "destination_subdir": "gumball/bibles"
+  }
+ ],
+ "construction_facts": {
+  "format": "CS3-era binary .fla (OLE2 compound); dissected by UTF-16 string/structure extraction + OLE stream listing",
+  "dissected_puppets": [
+   {
+    "file": "GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_001_CS3.fla",
+    "uncompressed_bytes": 2736640,
+    "sha256_of_extracted_copy": "78ff2596e1dafd46236e627fd47f4c10c48c406178bda67eace9a6c63a07be40",
+    "ole_streams": 54
+   },
+   {
+    "file": "GB200_HECTOR_ORIGINAL_PUPPET_V001_CS3.fla",
+    "uncompressed_bytes": 1512448,
+    "sha256_of_extracted_copy": "a5bd7a977a82f292f5b7875c526ce97581f5f97a596b9d8aefb90625c45e88c7",
+    "ole_streams": 62
+   }
+  ],
+  "naming_system": "GB<season/ep block>_<CHARCODE>_<VIEW>_<PART>, versioned puppet folders (_V001); COMP suffix = nested composition (HEADCOMP, BODYCOMP, EYESCOMP) containing sub-parts",
+  "view_packs": [
+   "FRONT",
+   "FRONTVIEW",
+   "3.4BACK",
+   "BACK",
+   "BACKVIEW",
+   "Flopped_"
+  ],
+  "mouth_eye_libraries": "Mouth and eye sets are named, numbered expression LIBRARIES organised per head variant (standard head vs big-cheek head), with hold poses (MOUTH_HOLD_POSE) and a standalone CLEAN_PUPILS symbol; usage notes are embedded as doc strings inside the .fla itself",
+  "eye_expression_names_sample": [
+   "ANGRY_EYES_01",
+   "CLOSED_EYES",
+   "CLOSED_EYES_ANGRY_HOLD_01",
+   "CLOSED_EYES_DESPERATE_03",
+   "CRYING_EYES_01",
+   "CUTE_EYES_01",
+   "EYES_CLOSED_SQUASH_01",
+   "EXT_EYES_HAPPY_01",
+   "SCARED_EYES_01",
+   "SNEEKY_EYES_01",
+   "STANDARD_EYES_01"
+  ]
+ },
+ "unknowns": [
+  "License / terms of use: UNKNOWN (no license stated in repo or releases).",
+  "Gumball Flash.rar .fla subset count: UNKNOWN (255 total entries per Internet Archive metadata; per-extension interior census not performed).",
+  "CN-Leaks-001-gumball.zip interior counts (876 files / 71 .fla): release-body reported, not independently parsed in this lane.",
+  "Gumball_leaks.rar reassembled hash: UNKNOWN (none published); per-part SHA-256 from the GitHub API are the verification anchor.",
+  "Full nested-archive census of the 43.5 GB leak set: NOT performed (would settle residual doubt but cannot raise the verified per-archive ceilings).",
+  "Original authorship of individual puppet files: UNKNOWN beyond in-file doc strings (layout-approval notes inside the puppets)."
+ ]
+}

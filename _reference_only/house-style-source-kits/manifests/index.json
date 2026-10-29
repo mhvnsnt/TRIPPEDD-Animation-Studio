@@ -1,0 +1,42 @@
+{
+ "schema": "trippedd.reference-source-kit-index/v1",
+ "built": "2026-10-29",
+ "status": "REFERENCE_ONLY",
+ "kits": [
+  {
+   "id": "smiling-friends",
+   "manifest": "smiling-friends.json",
+   "source_repo": "mhvnsnt/cn-gigaleak-cartoon-vault",
+   "routes": [
+    "smiling-friends-fla",
+    "smiling-friends-zip"
+   ]
+  },
+  {
+   "id": "frankie-foster",
+   "manifest": "frankie-foster.json",
+   "source_repo": "mhvnsnt/cn-gigaleak-fosters-home",
+   "routes": [
+    "frankie-puppet-fla",
+    "fosters-flash-sources",
+    "fosters-model-turns-001"
+   ]
+  },
+  {
+   "id": "gumball",
+   "manifest": "gumball.json",
+   "source_repo": "mhvnsnt/cn-gigaleak-gumball",
+   "routes": [
+    "gumball-s2-rigs-zip",
+    "gumball-cnleaks-001",
+    "gumball-flash-rar",
+    "gumball-leak-rar",
+    "gumball-guides-tree",
+    "gumball-bibles-release"
+   ]
+  }
+ ],
+ "router": "../route_sources.py",
+ "default_cache": "~/.cache/trippedd-studio/reference-source-kits",
+ "rule": "Manifests and docs only in git. Source binaries are NEVER committed to this repo; the router fetches them into a local cache on request and verifies size + SHA-256 against these manifests."
+}

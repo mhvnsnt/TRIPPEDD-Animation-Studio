@@ -1,0 +1,357 @@
+{
+ "schema": "trippedd.reference-source-kit/v1",
+ "id": "frankie-foster",
+ "title": "Frankie Foster production puppet rig .fla (house-style source kit)",
+ "built": "2026-10-29",
+ "status": "REFERENCE_ONLY",
+ "source_repo": "mhvnsnt/cn-gigaleak-fosters-home",
+ "source_repo_main_commit": "265ff955076655406ccbdce1a8120ffe347be7f7",
+ "license": {
+  "status": "UNKNOWN",
+  "evidence": [
+   "No LICENSE file exists anywhere in mhvnsnt/cn-gigaleak-fosters-home (recursive git tree of main checked 2026-10-29).",
+   "TRIPPEDD-Animation-Studio/AGENTS.md: only CC0 / CC-BY / MIT / Apache / BSD / OFL / CMU free-use may go to production; unclear sources go to _reference_only/ and are never fetched into library/.",
+   "Source repo README.md: 'Production materials from the Cartoon Network gigaleak (October 2026). For study purposes only.' No license stated.",
+   "Release frankie-rig-fla-v1 body identifies the file as coming from the public CNleaks Internet Archive mirror; no license stated."
+  ],
+  "production_use": "PROHIBITED - reference/study only; must not appear in a shipped render or product.",
+  "redistribution": "DO_NOT_REDISTRIBUTE - the router fetches into a local cache for the account holder's own study only.",
+  "derivative_rule": "Per WORKING-METHOD.md (all four repos): source material is a construction kit - rig systems, conventions, pipelines. Proprietary characters, character names, logos and branding are replaced with original TRIPPEDD material."
+ },
+ "summary": "One loose production puppet rig .fla (asset name pds3hx.fla) in a DRAFT release, plus two supporting Foster's Flash packages: the CN-dot-com Flash sources zip (7 character .fla + SWFs/docs) and the FOSTERS-001 model-turnaround archive (604 files, 20 .fla per its release body).",
+ "routes": [
+  {
+   "id": "frankie-puppet-fla",
+   "kind": "github_release_assets",
+   "required": true,
+   "description": "The Frankie Foster puppet rig itself: loose asset pds3hx.fla in DRAFT release frankie-rig-fla-v1. Draft releases need an authenticated gh session with repo access - the router uses the releases API by asset ID, which works for drafts; the tag URL does not resolve for drafts.",
+   "repo": "mhvnsnt/cn-gigaleak-fosters-home",
+   "release": {
+    "release_id": 416043176,
+    "tag_name": "frankie-rig-fla-v1",
+    "release_name": "Frankie Foster puppet rig .fla - CNleaks loose file v1",
+    "draft": true,
+    "prerelease": false,
+    "html_url": "https://github.com/mhvnsnt/cn-gigaleak-fosters-home/releases/tag/untagged-c143113f9aff5019af8b",
+    "asset_count": 1,
+    "total_bytes": 18385408
+   },
+   "assets": [
+    {
+     "asset_id": 651528239,
+     "name": "pds3hx.fla",
+     "bytes": 18385408,
+     "sha256": "2cb5f107f76943ee97d12ae848ff0f45ea3556ce09cd95f8d40b167e58e52e31",
+     "state": "uploaded"
+    }
+   ],
+   "destination_subdir": "frankie-foster/puppet"
+  },
+  {
+   "id": "fosters-flash-sources",
+   "kind": "github_release_assets",
+   "required": false,
+   "description": "Supporting package: fosters-flash-v1, one zip of CN-dot-com Flash animation sources for 7 other Foster's characters (no Frankie file inside). Interior central directory was read 2026-10-29: 37 entries, 209,211,912 B uncompressed - 7 .fla, 15 .swf, 8 .jpg, 7 .doc. Two .jpg entries (8663_048.jpg, 8663_049.jpg) are 0 bytes in the central directory - flagged, not explained.",
+   "repo": "mhvnsnt/cn-gigaleak-fosters-home",
+   "release": {
+    "release_id": 415142348,
+    "tag_name": "fosters-flash-v1",
+    "release_name": "Fosters Flash source files 2026-10-16",
+    "draft": false,
+    "prerelease": false,
+    "html_url": "https://github.com/mhvnsnt/cn-gigaleak-fosters-home/releases/tag/fosters-flash-v1",
+    "asset_count": 1,
+    "total_bytes": 90993866
+   },
+   "assets": [
+    {
+     "asset_id": 647848596,
+     "name": "default.tmp-fosters-flash.zip",
+     "bytes": 90993866,
+     "sha256": "b26260ece4561d118902e047574d0abae1346b8ca6c9cafce646f405701da4f9",
+     "state": "uploaded"
+    }
+   ],
+   "destination_subdir": "frankie-foster/flash-sources",
+   "interior_catalog": {
+    "entry_count": 37,
+    "uncompressed_bytes": 209211912,
+    "extension_counts": {
+     ".fla": 7,
+     ".swf": 15,
+     ".jpg": 8,
+     ".doc": 7
+    },
+    "entries": [
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Berry/Berry_fin_v01.swf",
+      "bytes": 880896
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Berry/Berry_fin_v02_opt.swf",
+      "bytes": 505915
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Berry/Berry_v20.fla",
+      "bytes": 19509760
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Bloo/Final_Bloo_Revised4.FLA",
+      "bytes": 36470272
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Bloo/Final_Bloo_Revised4.swf",
+      "bytes": 1059367
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Bloo/Final_Bloo_Revised4_opt.swf",
+      "bytes": 470605
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Cheese/Cheese_fin_v05.swf",
+      "bytes": 856680
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Cheese/Cheese_fin_v05_opt.swf",
+      "bytes": 596978
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Cheese/Cheese_v24.fla",
+      "bytes": 22719488
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Cheese/Cheese_v24.swf",
+      "bytes": 769724
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Coco/XCoco_Final_8.fla",
+      "bytes": 33836544
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Coco/XCoco_Final_8.swf",
+      "bytes": 3848975
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Coco/XCoco_Final_8_opt.swf",
+      "bytes": 991055
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Ivan/XIvan_Final.4.fla",
+      "bytes": 28956160
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Ivan/XIvan_Final.4.swf",
+      "bytes": 1054987
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Ivan/XIvan_Final.4_opt.swf",
+      "bytes": 703485
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/UnclePockets/XPockets_FINAL-01.fla",
+      "bytes": 24117248
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/UnclePockets/XPockets_FINAL-01.swf",
+      "bytes": 1437750
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/UnclePockets/XPockets_FINAL-01_opt.swf",
+      "bytes": 714015
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Wilt/Wilt_fin_v02.swf",
+      "bytes": 838410
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Wilt/Wilt_fin_v02_opt.swf",
+      "bytes": 646030
+     },
+     {
+      "path": "flash/FOSTERS/CN DOT COM FLASH ANIMATIONS/Wilt/Wilt_v33.fla",
+      "bytes": 13177856
+     },
+     {
+      "path": "images/FOSTERS/FOSTERS 3D/Fosters Toy Picts/8663_042.jpg",
+      "bytes": 2580318
+     },
+     {
+      "path": "images/FOSTERS/FOSTERS 3D/Fosters Toy Picts/8663_043.jpg",
+      "bytes": 2560379
+     },
+     {
+      "path": "images/FOSTERS/FOSTERS 3D/Fosters Toy Picts/8663_044.jpg",
+      "bytes": 2550231
+     },
+     {
+      "path": "images/FOSTERS/FOSTERS 3D/Fosters Toy Picts/8663_045.jpg",
+      "bytes": 2564960
+     },
+     {
+      "path": "images/FOSTERS/FOSTERS 3D/Fosters Toy Picts/8663_046.jpg",
+      "bytes": 2560480
+     },
+     {
+      "path": "images/FOSTERS/FOSTERS 3D/Fosters Toy Picts/8663_047.jpg",
+      "bytes": 2097152
+     },
+     {
+      "path": "images/FOSTERS/FOSTERS 3D/Fosters Toy Picts/8663_048.jpg",
+      "bytes": 0
+     },
+     {
+      "path": "images/FOSTERS/FOSTERS 3D/Fosters Toy Picts/8663_049.jpg",
+      "bytes": 0
+     },
+     {
+      "path": "docs/FOSTERS/CN DOT COM FLASH ANIMATIONS/Berry/Beery Frames.doc",
+      "bytes": 19456
+     },
+     {
+      "path": "docs/FOSTERS/CN DOT COM FLASH ANIMATIONS/Bloo/Bloo Frames.doc",
+      "bytes": 19456
+     },
+     {
+      "path": "docs/FOSTERS/CN DOT COM FLASH ANIMATIONS/Cheese/Cheese Frames.doc",
+      "bytes": 19456
+     },
+     {
+      "path": "docs/FOSTERS/CN DOT COM FLASH ANIMATIONS/Coco/Coco Frames 1.doc",
+      "bytes": 19456
+     },
+     {
+      "path": "docs/FOSTERS/CN DOT COM FLASH ANIMATIONS/Ivan/Ivan Frames.doc",
+      "bytes": 19456
+     },
+     {
+      "path": "docs/FOSTERS/CN DOT COM FLASH ANIMATIONS/UnclePockets/Uncle Pockets Frames.doc",
+      "bytes": 19456
+     },
+     {
+      "path": "docs/FOSTERS/CN DOT COM FLASH ANIMATIONS/Wilt/Wilt Frames.doc",
+      "bytes": 19456
+     }
+    ]
+   }
+  },
+  {
+   "id": "fosters-model-turns-001",
+   "kind": "github_release_assets",
+   "required": false,
+   "description": "Supporting package: FOSTERS-001 model-turnaround archive, split into 3 release assets. Release body: source zip FOSTERS-20261011T213542Z-1-001.zip, 604 files, 20 .fla Flash turnarounds (incl. the Frankie turnaround set). Interior was NOT independently parsed in this lane - the 604/20 figures are release-body reported. Run the router with --assemble to rebuild the zip.",
+   "repo": "mhvnsnt/cn-gigaleak-fosters-home",
+   "release": {
+    "release_id": 415216527,
+    "tag_name": "fosters-001-cowchicken-v1",
+    "release_name": "FOSTERS-001 \u2014 Foster's Main Model Turns (cow-chicken)",
+    "draft": true,
+    "prerelease": false,
+    "html_url": "https://github.com/mhvnsnt/cn-gigaleak-fosters-home/releases/tag/untagged-491389bfa41aa046ad28",
+    "asset_count": 3,
+    "total_bytes": 1252329554
+   },
+   "assets": [
+    {
+     "asset_id": 648282181,
+     "name": "cnfosters001-part-aa",
+     "bytes": 419430400,
+     "sha256": "1a81cb8370c77bda8ea990dd1eebaf1238c728b80d70ca88b5c3dff9562c4798",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 648328530,
+     "name": "cnfosters001-part-ab",
+     "bytes": 419430400,
+     "sha256": "209d59f5c450de926c84f4f6dc7a9ba05b5a3d4883ad1335732c0d9722334218",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 648343289,
+     "name": "cnfosters001-part-ac",
+     "bytes": 413468754,
+     "sha256": "f5ac07cd6d37ada753dade26146c3884d2ef32882e78245f407872817ea4e1e5",
+     "state": "uploaded"
+    }
+   ],
+   "destination_subdir": "frankie-foster/model-turns-001",
+   "assembly": {
+    "output_filename": "FOSTERS-20261011T213542Z-1-001.zip",
+    "assembled_bytes": 1252329554,
+    "expected_sha256": null,
+    "expected_md5": null,
+    "note": "No expected hash is published for the reassembled zip - UNKNOWN. Verify the parts against their per-asset SHA-256 instead."
+   }
+  }
+ ],
+ "construction_facts": {
+  "format": "Binary .fla (OLE2 compound document) - pre-XFL Flash era format; no XFL XML inside",
+  "file": "pds3hx.fla",
+  "bytes": 18385408,
+  "sha256": "2cb5f107f76943ee97d12ae848ff0f45ea3556ce09cd95f8d40b167e58e52e31",
+  "md5": "81a240319f85a851c84ad0a42780c493",
+  "md5_check": "Local copy MD5 equals the MD5 published in the release body and equals the Internet Archive server copy (per release body).",
+  "ole_streams_total": 607,
+  "release_body_reported": "3/4, front, and side view turnarounds (mouths, arms, hair, chin, ears, eyes); 294 st-frankie symbols",
+  "string_evidence_2026_10_29": {
+   "method": "UTF-16LE string extraction from the local byte-identical copy (SHA-256 matches the release asset digest)",
+   "view_codes": {
+    "34": "three-quarter",
+    "34bv": "three-quarter back view",
+    "sv": "side view",
+    "bv": "back view stock"
+   },
+   "composition_suffixes": [
+    "headcomp",
+    "bodycomp",
+    "mouthcomp / mouth comp",
+    "hair comp",
+    "hairback comp",
+    "chin happy comp",
+    "chin sad comp",
+    "mouth happy comp",
+    "mouth sad comp",
+    "jacketcomp"
+   ],
+   "stock_prefix": "st-frankie-... = stock library parts; c###s###-frankie-... = shot-specific builds",
+   "pose_library_example": "frankie-armscrossed-00 .. frankie-armscrossed-19 (20 numbered stock poses)",
+   "part_vocabulary_sample": [
+    "mouth",
+    "chin",
+    "hair",
+    "hairspike",
+    "hairclip",
+    "ponytail",
+    "hoodfront",
+    "hoodback",
+    "ear",
+    "eyeL/eyeR",
+    "browR",
+    "nose",
+    "neck",
+    "arm L/arm R",
+    "armcrease",
+    "handL/handR",
+    "jacket",
+    "shirt",
+    "skirt",
+    "tummy",
+    "leg",
+    "foot",
+    "shoe",
+    "teeth"
+   ]
+  }
+ },
+ "not_routed": [
+  "fosters-cnleaks-main-v1 (DRAFT, 80 assets, 8,170,145,861 B) - multi-show CNleaks collection (Foster's + Duck Dodgers + Looney Tunes Show + Garfield + Robot Chicken); Frankie-specific content is not isolated in it, so it is not part of this kit's routes.",
+  "fosters-complete-v1 (8 assets, 3,402,743,036 B) and fosters-7z-v1 (16 assets, 5,729,867,930 B) - whole-show archives; the requested rig is isolated in frankie-rig-fla-v1, so the broad archives stay unrouted."
+ ],
+ "unknowns": [
+  "License / terms of use: UNKNOWN (no license stated in repo or releases).",
+  "Flash authoring version of pds3hx.fla: UNKNOWN (OLE2 binary; no XFL metadata).",
+  "Full layer/timeline parse of the Frankie rig: NOT DONE in this lane - the construction facts above are release-body statements plus OLE stream counts and string evidence, not a layer-by-layer dissection.",
+  "The release body's '294 st-frankie symbols' vs 607 total OLE streams (599 named 'Symbol *'): different metrics from different parsers; the 294 figure is source-reported, not independently reproduced.",
+  "Two 0-byte .jpg entries inside fosters-flash-v1's zip: cause UNKNOWN (empty in the source zip's central directory).",
+  "FOSTERS-001 interior counts (604 files / 20 .fla): release-body reported, not independently parsed in this lane."
+ ]
+}
