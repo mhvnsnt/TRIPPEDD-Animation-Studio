@@ -14,7 +14,7 @@ permissions:
   pull-requests: read
 jobs:
   deletion-guard:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, trippedd-animation-studio]
     steps:
       - uses: actions/checkout@v4
         with:
