@@ -1,0 +1,9 @@
+{
+  "name": "TRIPPEDD-Animation-Studio",
+  "kind": "show",
+  "method": "https://github.com/mhvnsnt/Bannon-game/blob/main/m-spawn/SPAWN_METHOD.md",
+  "builders": "https://github.com/mhvnsnt/Bannon-game/tree/main/m-spawn/vendor",
+  "live_branch": "main",
+  "character_folders": [],
+  "asset_folders": []
+}

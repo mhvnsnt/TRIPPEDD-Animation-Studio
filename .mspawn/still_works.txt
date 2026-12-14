@@ -1,0 +1,2 @@
+# One command per line. Each must pass before a change lands.
+test -f .mspawn/MSPAWN.md
