@@ -19,6 +19,10 @@ On 2026-10-17, commit cd3bf38 ("DXMMII limb system", PR mhvnsnt/western-heart#22
 This repo is the single source of truth for TRIPPEDD 3D animation / CGI production (assets catalog, fetchers,
 retargeting, shot renderer, post, proof). Consumer repos vendor it at `vendor/animation-studio/`.
 
+## PRE-MADE PARTS FIRST
+
+PRE-MADE PARTS FIRST (Mars, 2026-11-20): Don't hand-build what already exists and works well. Before decoding, decrypting, reverse-engineering, or building anything from scratch, go get the pre-made part from wherever it already exists and work FROM it. Sources: commercial games, open source, closed-source teardowns (study from public sources, rebuild equivalents), the fan translation / ROM hacking scene, the modding community, fan-made tools and docs, decompilations (decomps) and recompilations (recomps), community knowledge (Xentax/ZenHAX, TCRF, wikis, FAQs, archive.org). Like building a machine: you don't build a battery or a cog from scratch, you order the pre-made part and keep building. Spend the work on the innovative parts, not on re-doing what's already well-built. Only build from scratch what nobody has already built.
+
 ## Before you make any video, kit, or animation
 1. **Read `docs/playbooks/`** (index: `docs/playbooks/README.md`) - pick the playbook for the job.
 2. **The media proof standard (`docs/playbooks/media-proof-standard.md`) is mandatory.** Nothing is "done" until the
