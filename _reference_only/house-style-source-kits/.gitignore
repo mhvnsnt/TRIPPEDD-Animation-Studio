@@ -1,0 +1,10 @@
+# Belt-and-braces: if route_sources.py is ever run with --allow-repo-output
+# pointed into this folder, the fetched source binaries still stay out of git.
+# Source binaries are NEVER committed to this repo (see README.md).
+cache/
+downloads/
+*.fla
+*.rar
+*.zip
+*.part
+.route-receipt.json

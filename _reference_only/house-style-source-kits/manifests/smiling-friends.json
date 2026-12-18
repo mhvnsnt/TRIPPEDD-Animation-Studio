@@ -1,0 +1,284 @@
+{
+ "schema": "trippedd.reference-source-kit/v1",
+ "id": "smiling-friends",
+ "title": "Smiling Friends - Charlie + Pim production FLA rigs (house-style source kit)",
+ "built": "2026-10-29",
+ "status": "REFERENCE_ONLY",
+ "source_repo": "mhvnsnt/cn-gigaleak-cartoon-vault",
+ "source_repo_main_commit": "44d9a81191590f0e7915496c18a5c8d296f069c4",
+ "license": {
+  "status": "UNKNOWN",
+  "evidence": [
+   "No LICENSE file exists anywhere in mhvnsnt/cn-gigaleak-cartoon-vault (recursive git tree of main checked 2026-10-29).",
+   "TRIPPEDD-Animation-Studio/AGENTS.md: only CC0 / CC-BY / MIT / Apache / BSD / OFL / CMU free-use may go to production; unclear sources go to _reference_only/ and are never fetched into library/.",
+   "Source repo README.md: the files are gigaleak production files mirrored from archive.org; no license or terms are stated.",
+   "Release tv-gigaleak-fla-v1 body: '12 Flash source files from cartoon-network_20261014 (Cartoon Network.zip/FLA Files/). None in the CNleaks torrent.' No license stated."
+  ],
+  "production_use": "PROHIBITED - reference/study only; must not appear in a shipped render or product.",
+  "redistribution": "DO_NOT_REDISTRIBUTE - the router fetches into a local cache for the account holder's own study only.",
+  "derivative_rule": "Per WORKING-METHOD.md (all four repos): source material is a construction kit - rig systems, conventions, pipelines. Proprietary characters, character names, logos and branding are replaced with original TRIPPEDD material."
+ },
+ "summary": "Two loose production .fla rigs (Charlie, Pim) from Adobe Animate 22.0 XFL sources, plus the same pair inside an in-tree zip. Construction was parsed directly from the XFL library XML on 2026-10-29 (see kit README).",
+ "routes": [
+  {
+   "id": "smiling-friends-fla",
+   "kind": "github_release_assets",
+   "required": true,
+   "description": "The two loose Smiling Friends rig .fla assets from release tv-gigaleak-fla-v1 (the release holds 12 assets; only these 2 are Smiling Friends rigs - the other 10 are unrelated Unsorted files and are NOT routed).",
+   "repo": "mhvnsnt/cn-gigaleak-cartoon-vault",
+   "release": {
+    "release_id": 417571632,
+    "tag_name": "tv-gigaleak-fla-v1",
+    "release_name": "TV Gigaleak FLA Files v1",
+    "draft": false,
+    "prerelease": false,
+    "html_url": "https://github.com/mhvnsnt/cn-gigaleak-cartoon-vault/releases/tag/tv-gigaleak-fla-v1",
+    "asset_count": 12,
+    "total_bytes": 241583416
+   },
+   "assets": [
+    {
+     "asset_id": 657071342,
+     "name": "SmileFriends.Charlie.fla",
+     "bytes": 82390,
+     "sha256": "4fc151c5bde20ff92e61d5f7e8b5d8492f2eb8332149d5ed0b2c72c0e2c63c53",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657072097,
+     "name": "SmileFriends.PimRigUpdate.fla",
+     "bytes": 296483,
+     "sha256": "0d23c0b60a1ff4feed2fc6ee783ecf6c12a97a65b15b0822dceb67301a2d8a0b",
+     "state": "uploaded"
+    }
+   ],
+   "destination_subdir": "smiling-friends/fla"
+  },
+  {
+   "id": "smiling-friends-zip",
+   "kind": "github_repo_file",
+   "required": false,
+   "description": "In-tree alternate copy: smiling-friends/smiling-friends.zip on main. Central directory (read 2026-10-29): 3 entries - smiling-friends.tar.gz (374,334 B), PimRigUpdate.fla (296,483 B), Charlie.fla (82,390 B). The two .fla sizes match the release assets exactly. The nested tar.gz was not unpacked in this lane - its contents are UNKNOWN beyond the central-directory record.",
+   "repo": "mhvnsnt/cn-gigaleak-cartoon-vault",
+   "ref": "main",
+   "path": "smiling-friends/smiling-friends.zip",
+   "bytes": 748767,
+   "sha256": "91bcdb866f2b923db1287a1523a442b62c9232759a3e0a3a604eed2281fa4b66",
+   "destination_subdir": "smiling-friends/zip"
+  }
+ ],
+ "release_appendix": {
+  "note": "Every asset on release tv-gigaleak-fla-v1, for the record. Only the two Smiling Friends rigs are routed.",
+  "release": {
+   "release_id": 417571632,
+   "tag_name": "tv-gigaleak-fla-v1",
+   "release_name": "TV Gigaleak FLA Files v1",
+   "draft": false,
+   "prerelease": false,
+   "html_url": "https://github.com/mhvnsnt/cn-gigaleak-cartoon-vault/releases/tag/tv-gigaleak-fla-v1",
+   "created_at": "2026-10-17T19:41:07Z",
+   "published_at": "2026-10-19T17:43:46Z",
+   "target_commitish": "main",
+   "body": "12 Flash source files from cartoon-network_20261014 (Cartoon Network.zip/FLA Files/). None in the CNleaks torrent. Range-extracted, zero local disk.",
+   "asset_count": 12,
+   "total_bytes": 241583416,
+   "assets": [
+    {
+     "asset_id": 657071342,
+     "name": "SmileFriends.Charlie.fla",
+     "bytes": 82390,
+     "sha256": "4fc151c5bde20ff92e61d5f7e8b5d8492f2eb8332149d5ed0b2c72c0e2c63c53",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657072097,
+     "name": "SmileFriends.PimRigUpdate.fla",
+     "bytes": 296483,
+     "sha256": "0d23c0b60a1ff4feed2fc6ee783ecf6c12a97a65b15b0822dceb67301a2d8a0b",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657073179,
+     "name": "Unsorted.AB112-LINE-UP.alien.1.fla",
+     "bytes": 9369088,
+     "sha256": "4fb1134d83110b0a3ab8506d930e32971e11811908baa73a1ef1f6fcbc006411",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657075259,
+     "name": "Unsorted.AB112-LINE-UP.earth.1.1.fla",
+     "bytes": 8441344,
+     "sha256": "e605630081481337aaae526230968e94af2a5cbdea677a4851ee1d4afc05d06d",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657076977,
+     "name": "Unsorted.BOSS_101A_BG_079.fla",
+     "bytes": 9474836,
+     "sha256": "332881e1371229e025273774416d6be9b350fc8a7c56f3b81675abd766177029",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657079552,
+     "name": "Unsorted.BOSS_113A_CH_021.fla",
+     "bytes": 19393901,
+     "sha256": "c81aa227e0d72da59e46c6bd7df6f8c57b418ddeddef45010301f06b1b933e82",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657082397,
+     "name": "Unsorted.BOSS_113A_CH_065.fla",
+     "bytes": 10112170,
+     "sha256": "ecfbc9c0536cecded9b8a0dfab9d4b41d638f4003d1ed2ae56123b374e3e30cb",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657085961,
+     "name": "Unsorted.BOSS_113C_BG_001.fla",
+     "bytes": 20119958,
+     "sha256": "5ce686e780963b393f7f3e6b57babf91d94e6b7deaf95cc69b564933d794c36f",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657102057,
+     "name": "Unsorted.ch_max.fla",
+     "bytes": 57402049,
+     "sha256": "5c9b533bab43fff26e6a981788c126eabe55c6cddf66472019279d91653778a6",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657112794,
+     "name": "Unsorted.ch_ruby.fla",
+     "bytes": 44128963,
+     "sha256": "d24d1230c9b20d3b5af158cd85d9d7dbecc821eb0f437379c8e49f4169b7f819",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657091704,
+     "name": "Unsorted.DIME01_ENG_POSTER_01.1.fla",
+     "bytes": 48647930,
+     "sha256": "b806c7e7ca1f9460e52e58cfa8ba33ba58be4c446bdf99a4d4822f73b7a264b4",
+     "state": "uploaded"
+    },
+    {
+     "asset_id": 657117540,
+     "name": "Unsorted.yyo_spl_act_flipflopfoo.fla",
+     "bytes": 14114304,
+     "sha256": "7afc912df1ef96d731ba27befe26705c94074a2e27b91ccf4cafb8ef05182ed9",
+     "state": "uploaded"
+    }
+   ]
+  }
+ },
+ "construction_facts": {
+  "format": "Adobe Animate 22.0 XFL (each .fla is a ZIP of XFL XML; Animate writes a non-standard central directory - entries were walked by local file header and decompressed individually)",
+  "stage": "1920x1080, one scene layer holding ONE instance of the master symbol",
+  "charlie": {
+   "file": "SmileFriends.Charlie.fla",
+   "bytes": 82390,
+   "sha256": "4fc151c5bde20ff92e61d5f7e8b5d8492f2eb8332149d5ed0b2c72c0e2c63c53",
+   "xfl_entries": 29,
+   "library_symbols": 18,
+   "animate_build": "Animate Windows 22.0 build 179",
+   "master_symbol": "Charlie",
+   "master_layers_top_to_bottom": [
+    "front_arm",
+    "body_move",
+    "body_mask",
+    "body_thingies",
+    "body",
+    "head",
+    "body_back",
+    "legs",
+    "back_arm"
+   ],
+   "head_symbol": "Charlie Head",
+   "head_layers": [
+    "rbrow",
+    "lbrow",
+    "lpupil",
+    "rpupil",
+    "mouth",
+    "face_scalp",
+    "hat",
+    "pubes"
+   ],
+   "swap_library_keyframes": {
+    "Mouth": 25,
+    "Legs": 10,
+    "Back Arm": 3,
+    "Front Arm": 2,
+    "Left Brow": 3,
+    "Right Brow": 3,
+    "Body": 1,
+    "Hat": 1,
+    "Face Scalp": 1,
+    "Left Pupil": 1,
+    "Right Pupil": 1
+   },
+   "mouth_labels": []
+  },
+  "pim": {
+   "file": "SmileFriends.PimRigUpdate.fla",
+   "bytes": 296483,
+   "sha256": "0d23c0b60a1ff4feed2fc6ee783ecf6c12a97a65b15b0822dceb67301a2d8a0b",
+   "xfl_entries": 29,
+   "library_symbols": 17,
+   "animate_build": "Animate Windows 22.0 build 217",
+   "master_symbol": "Pim",
+   "master_layers_top_to_bottom": [
+    "head",
+    "Larm",
+    "body",
+    "legs",
+    "Rarm"
+   ],
+   "library_folder": "PimAssets/",
+   "head_symbol": "Pim Head",
+   "head_domlayer_entries": 15,
+   "head_layers": [
+    "LpupilPARENT",
+    "RpupilPARENT",
+    "Leye (folder)",
+    "lidL",
+    "LeyeMASK",
+    "pupilL",
+    "eyeL",
+    "Reye (folder)",
+    "lidR",
+    "ReyeMASK",
+    "pupilR",
+    "eyeR",
+    "mouth",
+    "scalp",
+    "dingle"
+   ],
+   "swap_library_keyframes": {
+    "Mouth": 28,
+    "Legs": 11,
+    "Front Arm": 6,
+    "Back Hand": 6,
+    "Left Lid": 3,
+    "Right Lid": 3,
+    "Left Pupil": 3,
+    "Right Pupil": 3,
+    "Scalp": 2,
+    "Body": "2 layers (fatbaby, shirt)"
+   },
+   "mouth_labels": [
+    "bonus"
+   ],
+   "legs_labels": [
+    "standing",
+    "walk start",
+    "walk end"
+   ]
+  }
+ },
+ "unknowns": [
+  "License / terms of use: UNKNOWN (no license stated in repo or release).",
+  "Original authorship of the two rig files: UNKNOWN (not recorded in repo, release, or XFL metadata beyond 'Adobe Animate' creatorInfo).",
+  "Contents of the nested smiling-friends.tar.gz inside the in-tree zip: UNKNOWN (not unpacked in this lane).",
+  "Whether the release assets and the zip copies are byte-identical: sizes and CRC32 match; the release assets' SHA-256 are recorded, the zip members' SHA-256 were not computed (zip stores CRC32 only in this record)."
+ ]
+}
